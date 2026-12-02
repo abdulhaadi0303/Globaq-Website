@@ -6,12 +6,14 @@ import MobileMenu from "./MobileMenu";
 
 import Logo from "../assets/Logo.webp";
 
+const desktopNavMinWidth = 1300;
+
 function Head() {
-  const [isMobile, setIsMobile] = useState(window.innerWidth < 1150);
+  const [isMobile, setIsMobile] = useState(window.innerWidth < desktopNavMinWidth);
 
   useEffect(() => {
     const handleResize = () => {
-      setIsMobile(window.innerWidth < 1150);
+      setIsMobile(window.innerWidth < desktopNavMinWidth);
     };
 
     window.addEventListener("resize", handleResize);
@@ -31,7 +33,7 @@ function HeaderContent({ isMobile }) {
     <div>
       <div className="flex items-center justify-between w-full min-w-[96vw] max-w-[100vw] mb-2 px-4">
         {/* Left: Mobile menu + Logo */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 sm:gap-4">
           {isMobile && (
             <div className="flex justify-start">
               <MobileMenu />
@@ -58,14 +60,14 @@ function HeaderContent({ isMobile }) {
         )}
 
           {/* Right side: Partner Button */}
-            <div className="flex justify-end ml-4 sm:ml-8">
+            <div className="flex justify-end ml-2 sm:ml-8">
               <Link
                 to="/Partner"
                 className={`relative text-white bg-gradient-to-r from-orange-500 to-orange-600 
                   hover:from-orange-600 hover:to-orange-700 hover:scale-[1.02] active:scale-[0.98]
                   border-2 border-orange-600 hover:border-orange-700 rounded-lg 
                   shadow-lg hover:shadow-xl transition-all duration-300 ease-in-out
-                  px-6 py-3 md:mr-10 mb-2 text-sm sm:text-base font-semibold whitespace-nowrap
+                  px-3 py-2 sm:px-6 sm:py-3 md:mr-10 mb-2 text-sm sm:text-base font-semibold whitespace-nowrap
                   before:absolute before:inset-0 before:rounded-lg before:bg-white before:opacity-0 
                   hover:before:opacity-5 before:transition-opacity before:duration-300
                   ring-2 ring-orange-300 ring-opacity-0 hover:ring-opacity-30

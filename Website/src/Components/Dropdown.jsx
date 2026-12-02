@@ -1,7 +1,8 @@
 /* eslint-disable react/prop-types -- Menu data and internal handlers are supplied by this navigation module. */
 import { useEffect, useId, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import dropdownData from "./data.jsx";
+import { BLOG_PATH } from "./Blog/blog";
 
 function Dropdown({ title, items, route }) {
   const [isOpen, setIsOpen] = useState(false);
@@ -266,6 +267,12 @@ function DropdownMenu() {
               route={dropdown.route}
             />
           ))}
+          <NavLink
+            to={BLOG_PATH}
+            className="text-base font-bold text-gray-800 hover:text-orange-600 aria-[current=page]:text-orange-700 transition duration-300"
+          >
+            Blog
+          </NavLink>
         </div>
 
         {/* Row 2: Remaining dropdowns */}

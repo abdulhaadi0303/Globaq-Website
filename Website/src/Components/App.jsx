@@ -1,3 +1,4 @@
+import { lazy, Suspense, useLayoutEffect, useRef } from "react";
 import { BrowserRouter, Navigate, Routes, Route, Outlet } from "react-router-dom";
 
 import Header from "./Header";
@@ -11,6 +12,7 @@ import ScrollToTop from "./ScrollToTop.jsx";
 import Partner from "./Partner.jsx";
 import ServicesPage from "./ServicesPage.jsx";
 import Schema from "./Schema";
+import { BLOG_PATH } from "./Blog/blog";
 
 import "./styles/App.css";
 
@@ -52,12 +54,28 @@ import SupportforAccreditationProcess from "./Pages/Laboratory Quality Managemen
 import ISOThirdPartyAudits from "./Pages/Audit Assistance/ISOThirdPartyAudits";
 import ISOInternalAudits from "./Pages/Audit Assistance/ISOInternalAudits";
 
+const BlogIndex = lazy(() => import("./Blog/BlogIndex"));
+const BlogArticle = lazy(() => import("./Blog/BlogArticle"));
+
 function Layout() {
+  const layoutRef = useRef(null);
+  const headerRef = useRef(null);
+
+  useLayoutEffect(() => {
+    const header = headerRef.current;
+    const layout = layoutRef.current;
+    const updateHeaderHeight = () => layout.style.setProperty("--site-header-height", `${header.offsetHeight}px`);
+    updateHeaderHeight();
+    const observer = new ResizeObserver(updateHeaderHeight);
+    observer.observe(header);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="layout-container">
+    <div className="layout-container" ref={layoutRef}>
       <Schema />
 
-      <div className="fixed-header">
+      <div className="fixed-header" ref={headerRef}>
         <Header />
       </div>
 
@@ -87,6 +105,8 @@ function App() {
           <Route path="/ContactUs" element={<ContactUs />} />
           <Route path="/Partner" element={<Partner />} />
           <Route path="/ThanksPage" element={<ThanksPage />} />
+          <Route path={BLOG_PATH} element={<Suspense fallback={null}><BlogIndex /></Suspense>} />
+          <Route path={`${BLOG_PATH}:slug/`} element={<Suspense fallback={null}><BlogArticle /></Suspense>} />
 
           {/* Existing 12 Homepage Service Pages */}
           <Route

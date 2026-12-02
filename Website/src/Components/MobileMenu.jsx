@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import "./styles/MobileMenu.css";
 import { useState } from "react";
 import dropdownData from "./data.jsx";
+import { BLOG_PATH } from "./Blog/blog";
 
 const unstyledButton = {
   background: "none",
@@ -131,6 +132,9 @@ function MobileMenu() {
           </Link>
           <Link to="/Aboutus" onClick={closeMenu}>
             About Us
+          </Link>
+          <Link to={BLOG_PATH} onClick={closeMenu}>
+            Blog
           </Link>
           {dropdownData.map((dropdown, index) => (
             <MobileDropdown

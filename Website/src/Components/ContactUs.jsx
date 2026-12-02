@@ -47,7 +47,7 @@ const ContactForm = () => {
       };
 
       // Your Google Apps Script Web App URL
-      const response = await fetch('https://script.google.com/macros/s/AKfycby8-Pn9OlGjzNkp7l8qOqb5QMxtw46f_55oUtHWVins95nKM10O6InmHWD7-J1MDhIEKA/exec', {
+      const response = await fetch('https://script.google.com/macros/s/AKfycbwE8OvJzRHpStCyzSRL7wdUza42T0CsQrIu4vIqfVVCR6jvAeSPkhs1F-yDW694bjyD/exec', {
         method: 'POST',
         body: JSON.stringify(submissionData),
         headers: {

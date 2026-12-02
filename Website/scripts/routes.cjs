@@ -8,11 +8,15 @@
  * not here — this file only tracks which routes exist and how they
  * should appear in the sitemap.
  */
+const blogPosts = require('../src/Components/Blog/posts.json');
+
 module.exports = [
   { path: '/', priority: 1.0 },
   { path: '/AboutUs', priority: 0.8 },
   { path: '/ContactUs', priority: 0.8 },
   { path: '/Partner', priority: 0.6 },
+  { path: '/blog/', priority: 0.8 },
+  ...blogPosts.map(({ slug }) => ({ path: `/blog/${slug}/`, priority: 0.7 })),
 
 
   { path: '/services/management-system-audits-saudi-arabia/',priority: 0.9,},

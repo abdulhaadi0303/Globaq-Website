@@ -1,5 +1,6 @@
 import { FaEnvelope, FaMapMarkerAlt, FaPhone, FaFacebook, FaTwitter, FaLinkedin, FaInstagram } from "react-icons/fa";
 import { Link } from "react-router-dom";
+import { BLOG_PATH } from "./Blog/blog";
 
 function Footer() {
     return (
@@ -76,6 +77,15 @@ function Footer() {
                                 >
                                     <div className="w-2 h-2 bg-orange-400 rounded-full mr-3 scale-0 group-hover:scale-100 transition-transform duration-300"></div>
                                     <span className="group-hover:translate-x-1 transition-transform duration-300">About Us</span>
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    to={BLOG_PATH}
+                                    className="flex items-center text-gray-300 hover:text-orange-400 transition-all duration-300 group"
+                                >
+                                    <div className="w-2 h-2 bg-orange-400 rounded-full mr-3 scale-0 group-hover:scale-100 transition-transform duration-300"></div>
+                                    <span className="group-hover:translate-x-1 transition-transform duration-300">Blog</span>
                                 </Link>
                             </li>
                             <li>
