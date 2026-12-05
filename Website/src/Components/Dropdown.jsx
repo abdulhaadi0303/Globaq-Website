@@ -1,23 +1,18 @@
 /* eslint-disable react/prop-types -- Menu data and internal handlers are supplied by this navigation module. */
 import { useEffect, useId, useRef, useState } from "react";
-import { Link, NavLink, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import dropdownData from "./data.jsx";
-import { BLOG_PATH } from "./Blog/blog";
+import { getNavigationCurrent, headerLinks } from "./navigation";
 
-function Dropdown({ title, items, route }) {
+const activeLinkStyle = "[&[aria-current]]:text-orange-700";
+
+function Dropdown({ title, items, route, current }) {
   const [isOpen, setIsOpen] = useState(false);
   const closeTimer = useRef(null);
-  const navigate = useNavigate();
   const menuId = useId();
   const hasInlineSubmenus = items?.some((item) => item.inlineSubmenu);
 
   useEffect(() => () => clearTimeout(closeTimer.current), []);
-
-  const handleClick = (item) => {
-    if (item.route) {
-      navigate(`/${item.route}`);
-    }
-  };
 
   const handleMouseEnter = () => {
     clearTimeout(closeTimer.current);
@@ -28,7 +23,7 @@ function Dropdown({ title, items, route }) {
     const dropdown = event.currentTarget;
     clearTimeout(closeTimer.current);
     closeTimer.current = setTimeout(() => {
-      if (!hasInlineSubmenus || !dropdown.contains(document.activeElement)) setIsOpen(false);
+      if (!dropdown.contains(document.activeElement)) setIsOpen(false);
     }, 150);
   };
 
@@ -48,34 +43,31 @@ function Dropdown({ title, items, route }) {
       className="relative group"
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      onBlur={hasInlineSubmenus ? handleBlur : undefined}
+      onBlur={handleBlur}
     >
       <div className="cursor-pointer text-base font-bold text-gray-800 hover:text-orange-500 transition duration-300 flex items-center">
-          {route ? (
-            <Link
-              to={`/${route.replace(/^\/+/, "")}`}
-              onClick={() => setIsOpen(false)}
-            >
-              {title}
-            </Link>
-          ) : (
-            <span>{title}</span>
-          )}
-
-        {hasInlineSubmenus ? (
-          <button
-            type="button"
-            className="ml-1 inline-flex items-center justify-center rounded p-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-orange-500"
-            aria-label={`Toggle ${title} menu`}
-            aria-expanded={isOpen}
-            aria-controls={menuId}
-            onClick={handleToggle}
+        {route && (
+          <Link
+            to={`/${route.replace(/^\/+/, "")}`}
+            aria-current={current}
+            className={activeLinkStyle}
+            onClick={() => setIsOpen(false)}
           >
-            <DropdownArrow open={isOpen} />
-          </button>
-        ) : (
-          <DropdownArrow open={isOpen} className="ml-1" />
+            {title}
+          </Link>
         )}
+        <button
+          type="button"
+          className={`flex items-center gap-1 text-left rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-orange-500 ${route ? "ml-1 p-1" : activeLinkStyle}`}
+          aria-label={route ? `Toggle ${title} menu` : undefined}
+          aria-current={route ? undefined : current}
+          aria-expanded={isOpen}
+          aria-controls={menuId}
+          onClick={handleToggle}
+        >
+          {!route && title}
+          <DropdownArrow open={isOpen} />
+        </button>
       </div>
 
       {isOpen && (
@@ -95,7 +87,7 @@ function Dropdown({ title, items, route }) {
               <DropdownItem
                 key={index}
                 item={item}
-                handleClick={handleClick}
+                onNavigate={() => setIsOpen(false)}
                 isLast={index === items.length - 1}
               />
             )
@@ -170,12 +162,13 @@ function InlineDropdownItem({ item, isLast, onNavigate }) {
   );
 }
 
-function DropdownItem({ item, handleClick, isLast }) {
+function DropdownItem({ item, onNavigate, isLast }) {
   const [isSubOpen, setIsSubOpen] = useState(false);
   const [subTimeout, setSubTimeout] = useState(null);
 
   const hasSubItems = item.subItems && item.subItems.length > 0;
   if (!item?.label) return null;
+  const Item = item.route ? Link : "div";
 
   const onEnter = () => {
     if (subTimeout) clearTimeout(subTimeout);
@@ -189,11 +182,12 @@ function DropdownItem({ item, handleClick, isLast }) {
 
   return (
     <div className="relative" onMouseEnter={onEnter} onMouseLeave={onLeave}>
-      <div
+      <Item
+        to={item.route ? `/${item.route}` : undefined}
         className={`px-5 py-3 text-base font-medium flex justify-between items-center text-gray-800 bg-white border-b border-gray-200 hover:bg-orange-50 hover:text-orange-600 transition-colors duration-200 ${
           isLast ? "border-b-0" : ""
         }`}
-        onClick={() => handleClick(item)}
+        onClick={item.route ? onNavigate : undefined}
         style={{ cursor: item.route || hasSubItems ? "pointer" : "default" }}
       >
         <span>{item.label}</span>
@@ -210,20 +204,21 @@ function DropdownItem({ item, handleClick, isLast }) {
             />
           </svg>
         )}
-      </div>
+      </Item>
 
       {hasSubItems && isSubOpen && (
         <div className="absolute top-0 left-full ml-1 bg-white shadow-xl rounded-lg min-w-[250px] z-[9999] py-2 border border-gray-300">
           {item.subItems.map((subItem, idx) => (
-            <div
+            <Link
               key={idx}
-              className={`px-5 py-3 text-base font-medium text-gray-800 bg-white border-b border-gray-200 hover:bg-orange-50 hover:text-orange-600 cursor-pointer ${
+              to={`/${subItem.route}`}
+              className={`block px-5 py-3 text-base font-medium text-gray-800 bg-white border-b border-gray-200 hover:bg-orange-50 hover:text-orange-600 cursor-pointer ${
                 idx === item.subItems.length - 1 ? "border-b-0" : ""
               }`}
-              onClick={() => handleClick(subItem)}
+              onClick={onNavigate}
             >
               {subItem.label}
-            </div>
+            </Link>
           ))}
         </div>
       )}
@@ -231,63 +226,45 @@ function DropdownItem({ item, handleClick, isLast }) {
   );
 }
 
+function HeaderLink({ item, pathname }) {
+  return (
+    <Link
+      to={item.route}
+      aria-current={getNavigationCurrent(pathname, item)}
+      className={`text-base font-bold text-gray-800 hover:text-orange-600 transition duration-300 ${activeLinkStyle}`}
+    >
+      {item.label}
+    </Link>
+  );
+}
+
 function DropdownMenu() {
-  // You can adjust the index to balance dropdowns across rows
+  const { pathname } = useLocation();
   const row1Dropdowns = dropdownData.slice(0, 2);
   const row2Dropdowns = dropdownData.slice(2);
 
   return (
-    <div className="w-full px-4 pb-3 mr-10">
-      <div className="grid grid-rows-2 gap-y-4 w-full">
+    <nav className="w-full px-3 pb-3" aria-label="Main navigation">
+      <div className="mx-auto grid w-max max-w-full grid-rows-2 gap-y-4">
         {/* Row 1: Static links + some dropdowns */}
-        <div className="flex gap-6 flex-wrap items-center">
-          <Link
-            to="/"
-            className="text-base font-bold text-gray-800 hover:text-orange-500 transition duration-300"
-          >
-            Home
-          </Link>
-          <Link
-            to="/AboutUs"
-            className="text-base font-bold text-gray-800 hover:text-orange-500 transition duration-300"
-          >
-            About Us
-          </Link>
-          {/* <Link
-            to="/our-message"
-            className="text-base font-bold text-gray-900 hover:text-orange-500 transition duration-300"
-          >
-            Our Message
-          </Link> */}
-          {row1Dropdowns.map((dropdown, index) => (
-            <Dropdown
-              key={index}
-              title={dropdown.title}
-              items={dropdown.items}
-              route={dropdown.route}
-            />
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          <HeaderLink item={headerLinks.home} pathname={pathname} />
+          <HeaderLink item={headerLinks.about} pathname={pathname} />
+          {row1Dropdowns.map((dropdown) => (
+            <Dropdown key={dropdown.title} {...dropdown} current={getNavigationCurrent(pathname, dropdown)} />
           ))}
-          <NavLink
-            to={BLOG_PATH}
-            className="text-base font-bold text-gray-800 hover:text-orange-600 aria-[current=page]:text-orange-700 transition duration-300"
-          >
-            Blog
-          </NavLink>
+          <HeaderLink item={headerLinks.blog} pathname={pathname} />
+          <HeaderLink item={headerLinks.contact} pathname={pathname} />
         </div>
 
         {/* Row 2: Remaining dropdowns */}
-        <div className="flex gap-6 flex-wrap items-center">
-          {row2Dropdowns.map((dropdown, index) => (
-            <Dropdown
-              key={index}
-              title={dropdown.title}
-              items={dropdown.items}
-              route={dropdown.route}
-            />
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          {row2Dropdowns.map((dropdown) => (
+            <Dropdown key={dropdown.title} {...dropdown} current={getNavigationCurrent(pathname, dropdown)} />
           ))}
         </div>
       </div>
-    </div>
+    </nav>
   );
 }
 

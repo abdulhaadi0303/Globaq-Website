@@ -90,6 +90,15 @@
   background: var(--bright-orange);
 }
 
+.mobile-menu nav [aria-current] {
+  color: #ffc18f;
+  font-weight: 700;
+}
+
+.mobile-menu nav a[aria-current]:hover {
+  color: var(--white);
+}
+
 /* Dropdown Menu */
 .mobile-dropdown {
   color: var(--white);

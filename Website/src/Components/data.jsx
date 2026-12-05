@@ -4,6 +4,7 @@ const dropdownData = [
   {
     title: "Management System Audits",
     route: "services/management-system-audits-saudi-arabia/",
+    activeRoutes: ["services/ms-audits"],
     items: [
       {
         label: "Vendor Assessment",
@@ -23,6 +24,7 @@ const dropdownData = [
   {
     title: "Trainings",
     route: "services/trainings/",
+    activeRoutes: ["Trainings"],
     items: [
       {
         label: "ISO Training Courses",
@@ -52,6 +54,7 @@ const dropdownData = [
   // 3- ISO Consultancy
   {
     title: "ISO Consultancy", route: "ISOConsultancy",
+    activeRoutes: ["services/iso-consultancy"],
     items: [
       "ISO/IEC 17025:2017",
       "ISO/IEC 17020:2012",
@@ -73,6 +76,7 @@ const dropdownData = [
   // 4 - Lab Quality Management System Services
   {
     title: "Laboratory Management Services (17025)",
+    activeRoutes: ["services/laboratory-management-services", "LaboratoryQualityManagementSystemServices"],
     items: [
       { label: "Consultancy" , route: "LaboratoryQualityManagementSystemServices/Consultancy" },
       {
@@ -98,6 +102,7 @@ const dropdownData = [
   // 5- Audit Assistance
   {
     title: "Audit Assistance",
+    activeRoutes: ["services/audit-assistance", "AuditAssistance"],
     items: [
       { label: "ISO Internal Audits", route: "AuditAssistance/ISOInternalAudits"},
       { label: "ISO Third party audit", route: "AuditAssistance/ISOThirdPartyAudits" },

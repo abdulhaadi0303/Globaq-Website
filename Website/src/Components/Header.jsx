@@ -1,8 +1,9 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 
 import DropdownMenu from "./Dropdown"; // renamed for clarity
 import MobileMenu from "./MobileMenu";
+import { getNavigationCurrent } from "./navigation";
 
 import Logo from "../assets/Logo.webp";
 
@@ -28,7 +29,10 @@ function Head() {
   );
 }
 
+// eslint-disable-next-line react/prop-types -- Only Head supplies its responsive navigation state.
 function HeaderContent({ isMobile }) {
+  const { pathname } = useLocation();
+
   return (
     <div>
       <div className="flex items-center justify-between w-full min-w-[96vw] max-w-[100vw] mb-2 px-4">
@@ -54,7 +58,7 @@ function HeaderContent({ isMobile }) {
 
         {/* Center: Dropdown Navigation */}
         {!isMobile && (
-          <div className="flex items-center gap-3">
+          <div className="flex min-w-0 flex-1 items-center">
             <DropdownMenu />
           </div>
         )}
@@ -63,6 +67,7 @@ function HeaderContent({ isMobile }) {
             <div className="flex justify-end ml-2 sm:ml-8">
               <Link
                 to="/Partner"
+                aria-current={getNavigationCurrent(pathname, { route: "/Partner" })}
                 className={`relative text-white bg-gradient-to-r from-orange-500 to-orange-600 
                   hover:from-orange-600 hover:to-orange-700 hover:scale-[1.02] active:scale-[0.98]
                   border-2 border-orange-600 hover:border-orange-700 rounded-lg 
@@ -71,6 +76,7 @@ function HeaderContent({ isMobile }) {
                   before:absolute before:inset-0 before:rounded-lg before:bg-white before:opacity-0 
                   hover:before:opacity-5 before:transition-opacity before:duration-300
                   ring-2 ring-orange-300 ring-opacity-0 hover:ring-opacity-30
+                  aria-[current=page]:ring-orange-700 aria-[current=page]:underline aria-[current=page]:underline-offset-4
                   backdrop-blur-sm overflow-hidden group`}
               >
                 <span className="relative z-10">

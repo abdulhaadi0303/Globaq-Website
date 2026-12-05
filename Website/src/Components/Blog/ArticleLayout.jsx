@@ -1,16 +1,17 @@
 /* eslint-disable react/prop-types -- Article metadata and sections come from the blog modules. */
-import { useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
-import { FiChevronDown, FiChevronRight, FiClock } from "react-icons/fi";
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { FiCheckCircle, FiChevronDown, FiChevronRight, FiClock } from "react-icons/fi";
 import SEO from "../SEO";
 import PageSchema from "../PageSchema";
+import BlogContactBand from "./BlogContactBand";
 import { articlePath, blogCategories, BLOG_PATH } from "./blog";
 import useBlogMotion from "./useBlogMotion";
 
 const siteUrl = "https://globaqksa.com";
 
 export default function ArticleLayout({ post, sections, inquiry, children }) {
-  const { hash } = useLocation();
+  const [activeSection, setActiveSection] = useState(sections[0]?.[0]);
   const pageRef = useBlogMotion(post.slug);
   const path = articlePath(post.slug);
   const category = blogCategories[post.categories[0]];
@@ -18,14 +19,62 @@ export default function ArticleLayout({ post, sections, inquiry, children }) {
   const contents = (
     <ul className="article-content-links">
       {sections.map(([id, label]) => (
-        <li key={id}><a href={`#${id}`}>{label}</a></li>
+        <li key={id}>
+          <a
+            href={`#${id}`}
+            aria-current={activeSection === id ? "location" : undefined}
+            onClick={(event) => {
+              const menu = event.currentTarget.closest("details");
+              if (!menu || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+              event.preventDefault();
+              menu.open = false;
+              if (window.location.hash === event.currentTarget.hash) {
+                document.getElementById(id)?.scrollIntoView();
+              } else {
+                window.location.hash = id;
+              }
+            }}
+          >
+            {label}
+          </a>
+        </li>
       ))}
     </ul>
   );
 
   useEffect(() => {
-    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
-  }, [hash]);
+    const section = document.getElementById(window.location.hash.slice(1));
+    if (!section) return;
+    const frame = requestAnimationFrame(() => section.scrollIntoView());
+    return () => cancelAnimationFrame(frame);
+  }, [path]);
+
+  useEffect(() => {
+    const targets = sections.map(([id]) => document.getElementById(id)).filter(Boolean);
+    if (!targets.length) return;
+
+    let frame = 0;
+    function updateActiveSection() {
+      frame = 0;
+      const headerOffset = Number.parseFloat(getComputedStyle(targets[0]).scrollMarginTop) || 0;
+      const current = targets.findLast((target) => target.getBoundingClientRect().top <= headerOffset + 16);
+      setActiveSection((current ?? targets[0]).id);
+    }
+
+    function scheduleUpdate() {
+      if (!frame) frame = requestAnimationFrame(updateActiveSection);
+    }
+
+    updateActiveSection();
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate);
+    return () => {
+      window.removeEventListener("scroll", scheduleUpdate);
+      window.removeEventListener("resize", scheduleUpdate);
+      cancelAnimationFrame(frame);
+    };
+  }, [sections]);
 
   return (
     <article className="blog-page blog-article" ref={pageRef}>
@@ -56,13 +105,16 @@ export default function ArticleLayout({ post, sections, inquiry, children }) {
           fetchPriority="high"
         />
         <div className="blog-wrap article-hero-inner">
-          <nav className="blog-breadcrumbs" aria-label="Breadcrumb">
-            <ol>
-              <li><Link to="/">Home</Link></li>
-              <li><FiChevronRight aria-hidden="true" /><Link to={BLOG_PATH}>Blog</Link></li>
-              <li><FiChevronRight aria-hidden="true" /><span aria-current="page">{post.breadcrumb ?? post.title}</span></li>
-            </ol>
-          </nav>
+          <div className="blog-hero-top">
+            <nav className="blog-breadcrumbs" aria-label="Breadcrumb">
+              <ol>
+                <li><Link to="/">Home</Link></li>
+                <li><FiChevronRight aria-hidden="true" /><Link to={BLOG_PATH}>Blog</Link></li>
+                <li><FiChevronRight aria-hidden="true" /><span aria-current="page">{post.breadcrumb ?? post.title}</span></li>
+              </ol>
+            </nav>
+            <img className="blog-hero-logo" src="/Logo.webp" alt="GLOBAQ" width="1600" height="398" />
+          </div>
           <div className="article-hero-copy" data-blog-reveal>
             <Link className="blog-tag" to={`${BLOG_PATH}?category=${post.categories[0]}`}>{category}</Link>
             <h1>{post.title}</h1>
@@ -70,6 +122,7 @@ export default function ArticleLayout({ post, sections, inquiry, children }) {
             <div className="article-byline blog-meta">
               <span className="article-author">By {author}</span>
               <span><FiClock aria-hidden="true" /> {post.readMinutes} min read</span>
+              {post.proofread && <span><FiCheckCircle aria-hidden="true" /> Proofread</span>}
             </div>
           </div>
         </div>
@@ -90,10 +143,10 @@ export default function ArticleLayout({ post, sections, inquiry, children }) {
               {contents}
             </nav>
             {inquiry && (
-              <section className="article-inquiry" aria-labelledby="article-inquiry-title" data-blog-reveal>
-                <h2 id="article-inquiry-title">{inquiry.heading}</h2>
-                <p>{inquiry.description}</p>
-                <Link className="blog-button blog-button-primary" to={inquiry.to}>{inquiry.label}</Link>
+              <section className="article-inquiry" aria-labelledby="article-inquiry-title">
+                <BlogContactBand headingId="article-inquiry-title" heading={inquiry.heading} description={inquiry.description}>
+                  <Link className="blog-button blog-button-primary" to={inquiry.to}>{inquiry.label}</Link>
+                </BlogContactBand>
               </section>
             )}
           </aside>

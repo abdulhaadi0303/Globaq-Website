@@ -1,26 +1,27 @@
+/* eslint-disable react/prop-types -- Homepage headings and carousel controls use local data. */
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
+import { FiAward, FiBookOpen, FiChevronLeft, FiChevronRight, FiEye, FiShield, FiSun, FiTarget, FiTool, FiUsers, FiZap } from "react-icons/fi";
+import { BLOG_PATH } from "./Blog/blog";
 import SEO from "./SEO";
+import "./styles/Home.css";
 
-// Images array - all images should be placed in the public folder
-// Public folder images are accessible directly with paths starting with "/"
-const images = [
-    "/pic1.webp",
-    "/pic2.webp",
-    "/pic3.webp",
-    "/pic4.webp",
-    "/pic8.webp",
-    "/pic10.webp",
-    "/pic11.webp",
+const heroSlides = [
+    { image: "industrial-inspection", alt: "Two engineers inspecting a steel flange against a technical drawing" },
+    { image: "iso-audit-readiness", alt: "An auditor and a quality manager reviewing an evidence register and process map" },
+    { image: "workplace-safety", alt: "A hard hat, safety goggles, gloves, and a rolled site plan on a workbench" },
+    { image: "hands-on-training", alt: "An instructor and participants working through an audit checklist" },
+    { image: "quality-control-dial", alt: "A hand turning an illuminated quality control dial toward Excellent" },
+    { image: "iso-standards-gears", alt: "A blue ISO gear surrounded by quality management and verification symbols" },
+    { image: "training-skills-workshop", alt: "Participants pointing to a training, skills, and development graphic on a worktable" },
 ];
 
-// Client images array
 const clientImages = [
-    "/client1.webp",
-    "/client2.webp",
-    "/client3.webp",
-    "/client4.webp",
-    "/aramcologo.webp"
+    { image: "/client1.webp", name: "Bin Quraya Construction" },
+    { image: "/client2.webp", name: "Denys" },
+    { image: "/client3.webp", name: "Saudi Scales & Equipment" },
+    { image: "/client4.webp", name: "AMAC Group" },
+    { image: "/aramcologo.webp", name: "Saudi Aramco" },
 ];
 
 // Services data with descriptions
@@ -87,6 +88,42 @@ const services = [
     }
 ];
 
+const qualityCommitments = [
+    [FiUsers, "Meeting and exceeding customer requirements"],
+    [FiShield, "Ensuring compliance with legal, regulatory, and industry standards"],
+    [FiZap, "Fostering continuous improvement in all our processes"],
+    [FiBookOpen, "Empowering our team through training and development"],
+    [FiSun, "Promoting sustainability in our operations and services"],
+];
+
+function HomeSectionHeading({ id, Icon, title, accent, description }) {
+    return (
+        <header className="home-section-header">
+            <div className="home-heading-row">
+                <span className="home-icon-box"><Icon aria-hidden="true" /></span>
+                <h2 className="home-heading" id={id}>{title} <span>{accent}</span></h2>
+            </div>
+            {description && <p>{description}</p>}
+        </header>
+    );
+}
+
+function CarouselDots({ entries, activeIndex, onSelect, label, itemName }) {
+    return (
+        <div className="home-carousel-dots" role="group" aria-label={label}>
+            {entries.map(({ image }, index) => (
+                <button
+                    type="button"
+                    key={image}
+                    aria-label={"Go to " + itemName + " " + (index + 1)}
+                    aria-current={index === activeIndex ? "true" : undefined}
+                    onClick={() => onSelect(index)}
+                />
+            ))}
+        </div>
+    );
+}
+
 function Home() {
     const [currentIndex, setCurrentIndex] = useState(0);
     const [clientCurrentIndex, setClientCurrentIndex] = useState(0);
@@ -94,14 +131,15 @@ function Home() {
     const [clientImageLoadErrors, setClientImageLoadErrors] = useState({});
     const sectionsRef = useRef([]);
     const [visibleSections, setVisibleSections] = useState({});
+    const heroSlide = heroSlides[currentIndex];
 
     // Hero Carousel functions
     const nextImage = () => {
-        setCurrentIndex((prevIndex) => (prevIndex + 1) % images.length);
+        setCurrentIndex((prevIndex) => (prevIndex + 1) % heroSlides.length);
     };
 
     const prevImage = () => {
-        setCurrentIndex((prevIndex) => (prevIndex - 1 + images.length) % images.length);
+        setCurrentIndex((prevIndex) => (prevIndex - 1 + heroSlides.length) % heroSlides.length);
     };
 
     // Client Carousel functions
@@ -176,498 +214,241 @@ function Home() {
         const visibleClients = [];
         for (let i = 0; i < 3; i++) {
             const index = (clientCurrentIndex + i) % clientImages.length;
-            visibleClients.push({ image: clientImages[index], index: index });
+            visibleClients.push({ ...clientImages[index], index });
         }
         return visibleClients;
     };
 
     return (
-        <div className="min-h-screen bg-white">
+        <div className="home-page">
             <SEO
                 title="Globaq | ISO Certification & Quality Assurance Consultancy in Saudi Arabia"
                 description="Globaq provides ISO certification support, quality management system audits, and accreditation consultancy across Saudi Arabia."
                 path="/"
             />
-            {/* Hero Carousel Section */}
-            <div className="relative h-[500px] md:h-[600px] overflow-hidden bg-gradient-to-r from-orange-50 to-gray-50">
-                {/* Carousel Container */}
-                <div className="relative w-full h-full flex items-center justify-center px-4 md:px-8">
-                    {/* Previous Button */}
-                    <button
-                        onClick={prevImage}
-                        aria-label="Previous image"
-                        className="absolute left-4 z-10 bg-orange-500 hover:bg-orange-600 text-white p-3 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110 hover:shadow-xl text-2xl font-bold"
-                    >
-                        ‹
-                    </button>
 
-                    {/* Image Container */}
-                    <div className="relative w-full max-w-7xl h-[400px] md:h-[500px] mx-1">
+            <div className="home-hero">
+                <div className="home-shell">
+                    <div className="home-hero-frame">
+                        <button className="home-carousel-arrow home-carousel-prev" type="button" onClick={prevImage} aria-label="Previous image">
+                            <FiChevronLeft aria-hidden="true" />
+                        </button>
                         {imageLoadErrors[currentIndex] ? (
-                            // Fallback display when image fails to load
-                            <div className="w-full h-full bg-gradient-to-br from-orange-200 to-orange-300 rounded-2xl shadow-2xl flex items-center justify-center">
-                                <div className="text-center text-orange-800">
-                                    <div className="text-6xl mb-4">🏢</div>
-                                    <p className="text-xl font-semibold">GLOBAQ Image {currentIndex + 1}</p>
-                                    <p className="text-sm opacity-75">Image not available</p>
-                                </div>
-                            </div>
+                            <div className="home-hero-fallback">Image not available</div>
                         ) : (
-                            <img
-                                src={images[currentIndex]}
-                                alt={`GLOBAQ Carousel ${currentIndex + 1}`}
-                                className="w-full h-full object-cover rounded-2xl shadow-2xl transition-all duration-500 transform hover:scale-105"
-                                onError={() => handleImageError(currentIndex)}
-                            />
+                            <picture>
+                                <source media="(max-width: 540px)" srcSet={"/home-media/" + heroSlide.image + "-mobile.webp"} />
+                                <img
+                                    src={"/home-media/" + heroSlide.image + ".webp"}
+                                    alt={heroSlide.alt}
+                                    fetchPriority={currentIndex === 0 ? "high" : "auto"}
+                                    onError={() => handleImageError(currentIndex)}
+                                />
+                            </picture>
                         )}
-                        
-                        {/* Overlay with company info */}
-                        <div className="absolute inset-0  bg-opacity-40 rounded-2xl flex items-end">
-                            <div className="p-8 text-white">
-                                <h1 className="text-4xl md:text-6xl font-bold mb-2 drop-shadow-lg">
-                                    GLOBAQ
-                                </h1>
-                                <p className="text-xl md:text-2xl opacity-90 drop-shadow-lg">
-                                    Quality Assurance Excellence
-                                </p>
+                        <div className="home-hero-caption">
+                            <div>
+                                <h1>GLOBAQ</h1>
+                                <p>Quality Assurance Excellence</p>
                             </div>
                         </div>
+                        <button className="home-carousel-arrow home-carousel-next" type="button" onClick={nextImage} aria-label="Next image">
+                            <FiChevronRight aria-hidden="true" />
+                        </button>
                     </div>
-
-                    {/* Next Button */}
-                    <button
-                        onClick={nextImage}
-                        aria-label="Next image"
-                        className="absolute right-4 z-10 bg-orange-500 hover:bg-orange-600 text-white p-3 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110 hover:shadow-xl text-2xl font-bold"
-                    >
-                        ›
-                    </button>
-                </div>
-
-                {/* Carousel Indicators */}
-                <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2 flex-wrap justify-center max-w-xs">
-                    {images.map((_, index) => (
-                        <button
-                            key={index}
-                            onClick={() => setCurrentIndex(index)}
-                            aria-label={`Go to image ${index + 1}`}
-                            className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                                index === currentIndex ? 'bg-orange-500 w-8' : 'bg-white bg-opacity-50'
-                            }`}
-                        />
-                    ))}
+                    <CarouselDots entries={heroSlides} activeIndex={currentIndex} onSelect={setCurrentIndex} label="Homepage images" itemName="image" />
                 </div>
             </div>
 
-            {/* Vision Section */}
-            <div
+            <section
                 id="vision"
+                aria-labelledby="home-vision-title"
                 ref={(el) => (sectionsRef.current[0] = el)}
-                className={`py-20 px-4 md:px-8 transition-all duration-1000 ${
-                    visibleSections["vision"] 
-                        ? "opacity-100 translate-y-0" 
-                        : "opacity-0 translate-y-10"
-                }`}
+                className={"home-section transition-all duration-1000 " + (visibleSections.vision ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10")}
             >
-                <div className="max-w-6xl mx-auto">
-                    <div className="flex items-center justify-center mb-12">
-                        <div className="flex items-center gap-6">
-                            <div className="flex items-center justify-center w-20 h-20 bg-orange-100 rounded-full">
-                                <span className="text-4xl">🔮</span>
-                            </div>
-                            <div className="text-left">
-                                <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-2">
-                                    Our <span className="text-orange-500">Vision</span>
-                                </h2>
-                                <div className="w-24 h-1 bg-orange-500 rounded-full"></div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div className="bg-gradient-to-r from-gray-50 to-orange-50 rounded-3xl p-8 md:p-12 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                        <p className="text-lg md:text-xl text-gray-700 leading-relaxed text-center">
-                            To be a global market leader in the conformance and compliance industry, contributing to a 
-                            sustainable future by delivering innovative and reliable quality assurance solutions. This vision 
-                            aligns with <span className="font-semibold text-orange-600">Saudi Vision 2030's</span> focus on sustainable development and a high quality of life.
+                <div className="home-shell">
+                    <HomeSectionHeading id="home-vision-title" Icon={FiEye} title="Our" accent="Vision" />
+                    <div className="home-panel home-vision-panel">
+                        <figure className="home-vision-media">
+                            <img
+                                className="home-vision-photo"
+                                src="/home-media/saudi-industrial-vision.webp"
+                                alt="Illustrative view of a Saudi industrial campus at sunrise"
+                                width="1200"
+                                height="600"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                            <figcaption className="home-vision-caption">
+                                <img src="/Logo.webp" alt="GLOBAQ" width="1600" height="398" loading="lazy" decoding="async" />
+                                <span>Vision 2030</span>
+                            </figcaption>
+                        </figure>
+                        <p className="home-lead">
+                            To be a global market leader in the conformance and compliance industry, contributing to a
+                            sustainable future by delivering innovative and reliable quality assurance solutions. This vision
+                            aligns with <strong>Saudi Vision 2030&apos;s</strong> focus on sustainable development and a high quality of life.
                         </p>
                     </div>
                 </div>
-            </div>
+            </section>
 
-            {/* Mission Section */}
-            <div
+            <section
                 id="mission"
+                aria-labelledby="home-mission-title"
                 ref={(el) => (sectionsRef.current[1] = el)}
-                className={`py-20 px-4 md:px-8 bg-gray-50 transition-all duration-1000 ${
-                    visibleSections["mission"] 
-                        ? "opacity-100 translate-y-0" 
-                        : "opacity-0 translate-y-10"
-                }`}
+                className={"home-section home-section-soft transition-all duration-1000 " + (visibleSections.mission ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10")}
             >
-                <div className="max-w-6xl mx-auto">
-                    <div className="flex items-center justify-center mb-12">
-                        <div className="flex items-center gap-6">
-                            <div className="flex items-center justify-center w-20 h-20 bg-orange-100 rounded-full">
-                                <span className="text-4xl">🎯</span>
-                            </div>
-                            <div className="text-left">
-                                <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-2">
-                                    Our <span className="text-orange-500">Mission</span>
-                                </h2>
-                                <div className="w-24 h-1 bg-orange-500 rounded-full"></div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div className="bg-white rounded-3xl p-8 md:p-12 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                        <p className="text-lg md:text-xl text-gray-700 leading-relaxed text-center">
-                            To provide <span className="font-bold text-orange-600 text-2xl">SET (Simple, Efficient, and Timely)</span> quality 
-                            assurance solutions, continuously improving our services through professionalism, accuracy, competency, 
+                <div className="home-shell">
+                    <HomeSectionHeading id="home-mission-title" Icon={FiTarget} title="Our" accent="Mission" />
+                    <div className="home-panel home-mission-panel">
+                        <p className="home-lead">
+                            To provide <strong>SET (Simple, Efficient, and Timely)</strong> quality
+                            assurance solutions, continuously improving our services through professionalism, accuracy, competency,
                             and a relentless focus on customer satisfaction, ensuring sustainable and quality services for consumers.
                         </p>
                     </div>
                 </div>
-            </div>
+            </section>
 
-            {/* Our Services Section */}
-            <div
+            <section
                 id="services"
+                aria-labelledby="home-services-title"
                 ref={(el) => (sectionsRef.current[2] = el)}
-                className={`py-20 px-4 md:px-8 bg-gradient-to-br from-gray-50 to-orange-50 transition-all duration-1000 ${
-                    visibleSections["services"] 
-                        ? "opacity-100 translate-y-0" 
-                        : "opacity-0 translate-y-10"
-                }`}
+                className={"home-section transition-all duration-1000 " + (visibleSections.services ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10")}
             >
-                <div className="max-w-7xl mx-auto">
-                    <div className="text-center mb-16">
-                        <div className="flex items-center justify-center mb-8">
-                            <div className="flex items-center gap-6">
-                                <div className="flex items-center justify-center w-20 h-20 bg-orange-100 rounded-full">
-                                    <span className="text-4xl">⚙️</span>
-                                </div>
-                                <div className="text-left">
-                                    <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-2">
-                                        Our <span className="text-orange-500">Services</span>
-                                    </h2>
-                                    <div className="w-24 h-1 bg-orange-500 rounded-full"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-                            Comprehensive solutions tailored to meet your business needs with excellence and innovation
-                        </p>
-                    </div>
-
-                    {/* Services Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                        {services.map((service, index) => (
-                            <div
-                                key={index}
-                                className="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 border border-gray-100"
-                            >
-                                <Link to={service.route} className="block h-full">
-                                    {/* Service Title */}
-                                    <h3 className="text-xl font-bold text-gray-800 mb-4 group-hover:text-orange-600 transition-colors duration-300 leading-tight">
-                                        {service.title}
-                                    </h3>
-
-                                    {/* Service Description */}
-                                    <p className="text-gray-600 leading-relaxed text-sm mb-6 line-clamp-4">
-                                        {service.description}
-                                    </p>
-
-                                    {/* Learn More Button */}
-                                    <div className="flex items-center text-orange-500 group-hover:text-orange-600 font-semibold text-sm mt-auto">
-                                        <span className="mr-2">Learn More</span>
-                                        <svg 
-                                            className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-2" 
-                                            fill="none" 
-                                            stroke="currentColor" 
-                                            viewBox="0 0 24 24"
-                                        >
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                                        </svg>
-                                    </div>
+                <div className="home-shell">
+                    <HomeSectionHeading
+                        id="home-services-title"
+                        Icon={FiTool}
+                        title="Our"
+                        accent="Services"
+                        description="Comprehensive solutions tailored to meet your business needs with excellence and innovation"
+                    />
+                    <ul className="home-services-grid">
+                        {services.map((service) => (
+                            <li key={service.route}>
+                                <Link to={service.route} className="home-panel home-service-card">
+                                    <h3>{service.title}</h3>
+                                    <p>{service.description}</p>
+                                    <span className="home-card-action">Learn More</span>
                                 </Link>
-                            </div>
+                            </li>
                         ))}
-                    </div>
-
-                    {/* Call to Action */}
-                    <div className="text-center mt-16">
-                        <div className="bg-white rounded-2xl p-8 shadow-lg max-w-2xl mx-auto">
-                            <h3 className="text-2xl font-bold text-gray-800 mb-4">
-                                Need a Custom Solution?
-                            </h3>
-                            <p className="text-gray-600 mb-6">
-                                We provide tailored solutions to meet your unique business requirements. 
-                                Contact us to discuss your specific needs.
-                            </p>
-                            <Link
-                                to="/ContactUs"
-                                className="inline-block bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-semibold px-8 py-3 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl"
-                            >
-                                Get in Touch
-                            </Link>
-                        </div>
+                    </ul>
+                    <div className="home-panel home-callout">
+                        <h3>Need a Custom Solution?</h3>
+                        <p>We provide tailored solutions to meet your unique business requirements. Contact us to discuss your specific needs.</p>
+                        <Link className="home-button" to="/ContactUs">Get in Touch</Link>
                     </div>
                 </div>
-            </div>
+            </section>
 
-            {/* Our Clients Section - Mobile Responsive & Improved */}
-            <div
+            <section
                 id="clients"
+                aria-labelledby="home-clients-title"
                 ref={(el) => (sectionsRef.current[3] = el)}
-                className={`py-16 md:py-28 px-4 md:px-8 bg-gray-50 transition-all duration-1000 ${
-                    visibleSections["clients"] 
-                        ? "opacity-100 translate-y-0" 
-                        : "opacity-0 translate-y-10"
-                }`}
+                className={"home-section home-section-soft transition-all duration-1000 " + (visibleSections.clients ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10")}
             >
-                <div className="max-w-7xl mx-auto">
-                    {/* Section Header - Mobile Optimized */}
-                    <div className="text-center mb-12 md:mb-20">
-                        <div className="flex flex-col md:flex-row items-center justify-center mb-6 md:mb-8">
-                            <div className="flex items-center gap-4 md:gap-6">
-                                <div className="flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-orange-100 to-orange-200 rounded-full shadow-lg">
-                                    <span className="text-3xl md:text-5xl">🤝</span>
-                                </div>
-                                <div className="text-center md:text-left">
-                                    <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-2 md:mb-3">
-                                    Key Clients <span className="text-orange-500">& Approvals </span>
-                                    </h2>
-                                    <div className="w-24 md:w-32 h-1 md:h-1.5 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full mx-auto md:mx-0"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <p className="text-lg md:text-xl lg:text-2xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-4">
-                            Building partnerships with industry leaders who trust us to deliver excellence and innovation
-                        </p>
-                    </div>
-
-                    {/* Client Carousel - Mobile Responsive */}
-                    <div className="relative bg-white rounded-2xl md:rounded-3xl p-6 md:p-12 lg:p-16 shadow-xl md:shadow-2xl overflow-hidden border border-gray-100">
-                        <div className="relative flex items-center justify-center">
-                            {/* Previous Button - Subtle & Mobile Friendly */}
-                            <button
-                                onClick={prevClient}
-                                className="absolute left-2 md:left-4 z-10 bg-gray-400 hover:bg-gray-500 text-white p-2 md:p-3 rounded-full shadow-md transition-all duration-300 transform hover:scale-105 text-lg md:text-xl font-medium opacity-70 hover:opacity-90"
-                                aria-label="Previous clients"
-                            >
-                                ‹
+                <div className="home-shell">
+                    <HomeSectionHeading
+                        id="home-clients-title"
+                        Icon={FiUsers}
+                        title="Key Clients"
+                        accent="& Approvals"
+                        description="Building partnerships with industry leaders who trust us to deliver excellence and innovation"
+                    />
+                    <div className="home-panel home-client-carousel">
+                        <div className="home-client-frame">
+                            <button className="home-carousel-arrow home-carousel-prev" type="button" onClick={prevClient} aria-label="Previous clients">
+                                <FiChevronLeft aria-hidden="true" />
                             </button>
-
-                            {/* Client Images Container - Mobile Responsive */}
-                            <div className="flex items-center justify-center mx-8 md:mx-12 lg:mx-16 xl:mx-20">
-                                {/* Mobile: Show 1 client, Tablet: Show 2, Desktop: Show 3 */}
-                                <div className="w-full max-w-6xl">
-                                    {/* Mobile View - Single Client */}
-                                    <div className="block md:hidden">
-                                        {getVisibleClients().slice(0, 1).map((client, index) => (
-                                            <div 
-                                                key={`${client.index}-${index}`}
-                                                className="flex justify-center transition-all duration-500 ease-in-out transform hover:scale-105"
-                                            >
-                                                {clientImageLoadErrors[client.index] ? (
-                                                    <div className="w-40 h-40 bg-gradient-to-br from-orange-200 to-gray-200 rounded-2xl shadow-lg flex items-center justify-center">
-                                                        <div className="text-center text-gray-600">
-                                                            <div className="text-4xl mb-2">🏢</div>
-                                                            <p className="text-sm font-semibold">Client {client.index + 1}</p>
-                                                            <p className="text-xs opacity-75">Logo not available</p>
-                                                        </div>
-                                                    </div>
-                                                ) : (
-                                                    <div className="w-40 h-40 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 p-4 flex items-center justify-center overflow-hidden border border-gray-100 hover:border-orange-200">
-                                                        <img
-                                                            src={client.image}
-                                                            alt={`Client ${client.index + 1}`}
-                                                            loading="lazy"
-                                                            className="max-w-full max-h-full object-contain transition-all duration-300 hover:scale-110"
-                                                            onError={() => handleClientImageError(client.index)}
-                                                        />
-                                                    </div>
-                                                )}
-                                            </div>
-                                        ))}
-                                    </div>
-
-                                    {/* Tablet View - Two Clients */}
-                                    <div className="hidden md:block lg:hidden">
-                                        <div className="flex justify-center gap-8">
-                                            {getVisibleClients().slice(0, 2).map((client, index) => (
-                                                <div 
-                                                    key={`${client.index}-${index}`}
-                                                    className="flex-shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105"
-                                                >
-                                                    {clientImageLoadErrors[client.index] ? (
-                                                        // Fallback for client images - Responsive
-                                                        <div className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 bg-gradient-to-br from-orange-200 to-gray-200 rounded-2xl md:rounded-3xl shadow-lg md:shadow-xl flex items-center justify-center">
-                                                            <div className="text-center text-gray-600">
-                                                                <div className="text-3xl md:text-4xl lg:text-6xl mb-2 md:mb-4">🏢</div>
-                                                                <p className="text-sm md:text-lg font-semibold">Client {client.index + 1}</p>
-                                                                <p className="text-xs md:text-sm opacity-75">Logo not available</p>
-                                                            </div>
-                                                        </div>
-                                                    ) : (
-                                                        <div className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 bg-white rounded-2xl md:rounded-3xl shadow-lg md:shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 p-4 md:p-6 lg:p-8 flex items-center justify-center overflow-hidden border border-gray-100 hover:border-orange-200">
-                                                            <img
-                                                                src={client.image}
-                                                                alt={`Client ${client.index + 1}`}
-                                                                className="max-w-full max-h-full object-contain transition-all duration-300 hover:scale-110"
-                                                                onError={() => handleClientImageError(client.index)}
-                                                            />
-                                                        </div>
-                                                    )}
-                                                </div>
-                                            ))}
-                                        </div>
-                                    </div>
-
-                                    {/* Desktop View - Three Clients */}
-                                    <div className="hidden lg:block">
-                                        <div className="flex justify-center gap-8 lg:gap-12 xl:gap-16">
-                                            {getVisibleClients().map((client, index) => (
-                                                <div 
-                                                    key={`${client.index}-${index}`}
-                                                    className="flex-shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105"
-                                                >
-                                                    {clientImageLoadErrors[client.index] ? (
-                                                        <div className="w-48 h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 bg-gradient-to-br from-orange-200 to-gray-200 rounded-3xl shadow-xl flex items-center justify-center">
-                                                            <div className="text-center text-gray-600">
-                                                                <div className="text-6xl mb-4">🏢</div>
-                                                                <p className="text-lg font-semibold">Client {client.index + 1}</p>
-                                                                <p className="text-sm opacity-75">Logo not available</p>
-                                                            </div>
-                                                        </div>
-                                                    ) : (
-                                                        <div className="w-48 h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 bg-white rounded-3xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 p-6 lg:p-8 flex items-center justify-center overflow-hidden border-2 border-gray-50 hover:border-orange-200">
-                                                            <img
-                                                                src={client.image}
-                                                                alt={`Client ${client.index + 1}`}
-                                                                className="max-w-full max-h-full object-contain transition-all duration-300 hover:scale-110"
-                                                                onError={() => handleClientImageError(client.index)}
-                                                            />
-                                                        </div>
-                                                    )}
-                                                </div>
-                                            ))}
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            {/* Next Button - Subtle & Mobile Friendly */}
-                            <button
-                                onClick={nextClient}
-                                className="absolute right-2 md:right-4 z-10 bg-gray-400 hover:bg-gray-500 text-white p-2 md:p-3 rounded-full shadow-md transition-all duration-300 transform hover:scale-105 text-lg md:text-xl font-medium opacity-70 hover:opacity-90"
-                                aria-label="Next clients"
-                            >
-                                ›
+                            <ul className="home-client-grid">
+                                {getVisibleClients().map(({ image, name, index }) => (
+                                    <li key={image}>
+                                        {clientImageLoadErrors[index] ? (
+                                            <span>{name}</span>
+                                        ) : (
+                                            <img src={image} alt={name} loading="lazy" onError={() => handleClientImageError(index)} />
+                                        )}
+                                    </li>
+                                ))}
+                            </ul>
+                            <button className="home-carousel-arrow home-carousel-next" type="button" onClick={nextClient} aria-label="Next clients">
+                                <FiChevronRight aria-hidden="true" />
                             </button>
                         </div>
-
-                        {/* Client Indicators - Mobile Optimized */}
-                        <div className="flex justify-center mt-8 md:mt-12 space-x-2 md:space-x-3">
-                            {clientImages.map((_, index) => (
-                                <button
-                                    key={index}
-                                    onClick={() => setClientCurrentIndex(index)}
-                                    className={`h-2 md:h-3 lg:h-4 rounded-full transition-all duration-300 hover:scale-110 ${
-                                        index === clientCurrentIndex 
-                                            ? 'bg-gradient-to-r from-orange-400 to-orange-500 w-8 md:w-10 lg:w-12 shadow-md' 
-                                            : 'bg-gray-300 w-2 md:w-3 lg:w-4 hover:bg-gray-400'
-                                    }`}
-                                    aria-label={`Go to client ${index + 1}`}
-                                />
-                            ))}
-                        </div>
+                        <CarouselDots entries={clientImages} activeIndex={clientCurrentIndex} onSelect={setClientCurrentIndex} label="Client logos" itemName="client" />
                     </div>
-
-                    {/* Trust Message - Mobile Responsive */}
-                    <div className="text-center mt-12 md:mt-16">
-                        <div className="bg-gradient-to-r from-orange-400 to-orange-500 rounded-2xl md:rounded-3xl p-6 md:p-8 lg:p-10 shadow-xl md:shadow-2xl text-white max-w-4xl mx-auto">
-                            <h3 className="text-xl md:text-2xl lg:text-3xl font-bold mb-3 md:mb-4">
-                                Ready to Join Our Success Story?
-                            </h3>
-                            <p className="text-base md:text-lg lg:text-xl mb-6 md:mb-8 opacity-90 leading-relaxed">
-                                Join the growing list of satisfied clients who trust GLOBAQ for their quality assurance needs. 
-                                Experience the difference that our SET approach brings to your business.
-                            </p>
-                            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                                <Link
-                                    to="/ContactUs"
-                                    className="bg-white text-orange-600 hover:bg-gray-50 font-semibold px-6 md:px-8 py-3 md:py-4 rounded-lg md:rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl text-sm md:text-base"
-                                >
-                                    Start Your Partnership
-                                </Link>
-                            </div>
-                        </div>
+                    <div className="home-panel home-callout">
+                        <h3>Ready to Join Our Success Story?</h3>
+                        <p>Join the growing list of satisfied clients who trust GLOBAQ for their quality assurance needs. Experience the difference that our SET approach brings to your business.</p>
+                        <Link className="home-button" to="/ContactUs">Start Your Partnership</Link>
                     </div>
                 </div>
-            </div>
+            </section>
 
-            {/* Quality Commitment Section */}
-            <div
+            <section
                 id="quality"
+                aria-labelledby="home-quality-title"
                 ref={(el) => (sectionsRef.current[4] = el)}
-                className={`py-20 px-4 md:px-8 transition-all duration-1000 ${
-                    visibleSections["quality"] 
-                        ? "opacity-100 translate-y-0" 
-                        : "opacity-0 translate-y-10"
-                }`}
+                className={"home-section transition-all duration-1000 " + (visibleSections.quality ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10")}
             >
-                <div className="max-w-6xl mx-auto">
-                    <div className="flex items-center justify-center mb-12">
-                        <div className="flex items-center gap-6">
-                            <div className="flex items-center justify-center w-20 h-20 bg-orange-100 rounded-full">
-                                <span className="text-4xl">🏆</span>
-                            </div>
-                            <div className="text-left">
-                                <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-2">
-                                    Our Commitment to <span className="text-orange-500">Quality</span>
-                                </h2>
-                                <div className="w-24 h-1 bg-orange-500 rounded-full"></div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div className="bg-gradient-to-r from-orange-50 to-gray-50 rounded-3xl p-8 md:p-12 shadow-lg">
-                        <p className="text-lg md:text-xl text-gray-700 leading-relaxed text-center mb-10">
-                            <span className="font-bold text-orange-600">At GLOBAQ,</span> quality is at the heart of everything we do. 
-                            We are dedicated to adhering to the principles of total quality management, ensuring that our services 
+                <div className="home-shell">
+                    <HomeSectionHeading id="home-quality-title" Icon={FiAward} title="Our Commitment to" accent="Quality" />
+                    <div className="home-panel home-quality-panel">
+                        <p className="home-lead">
+                            <strong>At GLOBAQ,</strong> quality is at the heart of everything we do.
+                            We are dedicated to adhering to the principles of total quality management, ensuring that our services
                             meet the highest standards of excellence. Our quality policy emphasizes:
                         </p>
-                        
-                        <div className="grid md:grid-cols-2 gap-6">
-                            {[
-                                { icon: "👥", text: "Meeting and exceeding customer requirements" },
-                                { icon: "🛡️", text: "Ensuring compliance with legal, regulatory, and industry standards" },
-                                { icon: "⚡", text: "Fostering continuous improvement in all our processes" },
-                                { icon: "🎓", text: "Empowering our team through training and development" },
-                                { icon: "🌱", text: "Promoting sustainability in our operations and services" }
-                            ].map((item, index) => (
-                                <div 
-                                    key={index}
-                                    className="flex items-start space-x-4 p-6 bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1"
-                                >
-                                    <div className="flex-shrink-0 w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
-                                        <span className="text-2xl">{item.icon}</span>
-                                    </div>
-                                    <p className="text-gray-700 text-lg leading-relaxed">{item.text}</p>
-                                </div>
+                        <ul className="home-quality-grid">
+                            {qualityCommitments.map(([Icon, text]) => (
+                                <li key={text}>
+                                    <span className="home-icon-box"><Icon aria-hidden="true" /></span>
+                                    <span>{text}</span>
+                                </li>
                             ))}
-                        </div>
-                        
-                        <div className="mt-12 text-center">
-                            <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
-                                By upholding these commitments, we aim to build long-term relationships with our customers, 
-                                stakeholders, and the community, contributing to a sustainable and quality-focused future while 
-                                ensuring mutual growth and success, in line with the overarching goals of 
-                                <span className="font-bold text-orange-600"> Saudi Vision 2030.</span>
-                            </p>
-                        </div>
+                        </ul>
+                        <p className="home-lead">
+                            By upholding these commitments, we aim to build long-term relationships with our customers,
+                            stakeholders, and the community, contributing to a sustainable and quality-focused future while
+                            ensuring mutual growth and success, in line with the overarching goals of <strong>Saudi Vision 2030.</strong>
+                        </p>
                     </div>
+                </div>
+            </section>
+
+            <div className="home-section-soft home-closing">
+                <div className="home-shell">
+                    <section className="home-section" aria-labelledby="home-insight-title">
+                        <h2 id="home-insight-title" className="home-heading home-blog-heading">From the blog</h2>
+                        <Link className="home-panel home-blog-card" to={BLOG_PATH}>
+                            <div className="home-blog-photo">
+                                <img
+                                    src="/blog-media/management-system-audit-768.webp"
+                                    alt=""
+                                    width="768"
+                                    height="512"
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </div>
+                            <div className="home-blog-copy">
+                                <h3>Practical guides on audits, ISO &amp; quality</h3>
+                                <p>Browse checklists and guidance on audit preparation, ISO standards, quality, and safety for teams in Saudi Arabia.</p>
+                                <span className="home-card-action">View all articles</span>
+                            </div>
+                        </Link>
+                    </section>
+
+                    <section className="home-project" aria-labelledby="home-project-title">
+                        <div>
+                            <h2 id="home-project-title">Let’s discuss your project</h2>
+                            <p>Tell us what you’re preparing for and the scope you have in mind.</p>
+                        </div>
+                        <Link className="home-button" to="/ContactUs">Talk to our team</Link>
+                    </section>
                 </div>
             </div>
         </div>

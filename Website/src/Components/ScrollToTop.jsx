@@ -5,6 +5,12 @@ const ScrollToTop = () => {
   const { pathname } = useLocation();
 
   useLayoutEffect(() => {
+    const target = document.getElementById(window.location.hash.slice(1));
+    if (target) {
+      const frame = requestAnimationFrame(() => target.scrollIntoView());
+      return () => cancelAnimationFrame(frame);
+    }
+
     // Try different scrolling methods
     window.scrollTo(0, 0);
     document.documentElement.scrollTop = 0;

@@ -2,8 +2,9 @@ import { useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { FiChevronDown, FiChevronRight, FiClock, FiSearch } from "react-icons/fi";
 import SEO from "../SEO";
+import BlogContactBand from "./BlogContactBand";
 import posts from "./posts.json";
-import { articlePath, AUDIT_SERVICES, blogCategories, BLOG_PATH } from "./blog";
+import { articlePath, blogCategories, BLOG_PATH } from "./blog";
 import useBlogMotion from "./useBlogMotion";
 import "./blog.css";
 
@@ -58,12 +59,15 @@ export default function BlogIndex() {
             fetchPriority="high"
           />
           <div className="blog-wrap blog-masthead-inner">
-            <nav className="blog-breadcrumbs" aria-label="Breadcrumb">
-              <ol>
-                <li><Link to="/">Home</Link></li>
-                <li><FiChevronRight aria-hidden="true" /><span aria-current="page">Blog</span></li>
-              </ol>
-            </nav>
+            <div className="blog-hero-top">
+              <nav className="blog-breadcrumbs" aria-label="Breadcrumb">
+                <ol>
+                  <li><Link to="/">Home</Link></li>
+                  <li><FiChevronRight aria-hidden="true" /><span aria-current="page">Blog</span></li>
+                </ol>
+              </nav>
+              <img className="blog-hero-logo" src="/Logo.webp" alt="GLOBAQ" width="1600" height="398" />
+            </div>
             <div className="blog-masthead-copy">
               <h1>Audit, ISO &amp; Quality Insights</h1>
               <p>Guides and checklists for teams in Saudi Arabia preparing for audits and improving quality and safety.</p>
@@ -132,15 +136,14 @@ export default function BlogIndex() {
           </div>
         )}
 
-        <aside className="blog-contact-band blog-index-contact" aria-labelledby="blog-contact-title" data-blog-reveal>
-          <div>
-            <h2 id="blog-contact-title">Planning an independent audit?</h2>
-            <p>Talk through your scope and schedule with the GLOBAQ audit team.</p>
-          </div>
-          <div className="blog-contact-actions">
-            <Link className="blog-button blog-button-primary" to="/ContactUs">Discuss your audit</Link>
-            <Link className="blog-text-link" to={AUDIT_SERVICES}>View audit services</Link>
-          </div>
+        <aside className="blog-index-contact" aria-labelledby="blog-contact-title">
+          <BlogContactBand
+            headingId="blog-contact-title"
+            heading="Get help with audits and ISO training"
+            description="Tell us which management system you work with and whether you need an audit, auditor training, or implementation support."
+          >
+            <Link className="blog-button blog-button-primary" to="/ContactUs">Contact GLOBAQ</Link>
+          </BlogContactBand>
         </aside>
       </section>
     </div>

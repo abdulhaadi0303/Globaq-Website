@@ -1,9 +1,9 @@
 /* eslint-disable react/prop-types -- Menu data and internal handlers are supplied by this navigation module. */
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import "./styles/MobileMenu.css";
 import { useState } from "react";
 import dropdownData from "./data.jsx";
-import { BLOG_PATH } from "./Blog/blog";
+import { getNavigationCurrent, headerLinks } from "./navigation";
 
 const unstyledButton = {
   background: "none",
@@ -16,7 +16,7 @@ const unstyledButton = {
   width: "100%",
 };
 
-function MobileDropdown({ title, items, route, closeMenu }) {
+function MobileDropdown({ title, items, route, current, closeMenu }) {
   const [isOpen, setIsOpen] = useState(false);
   const navigate = useNavigate();
 
@@ -30,50 +30,44 @@ function MobileDropdown({ title, items, route, closeMenu }) {
   return (
     <div className="mobile-dropdown">
       {route ? (
-  <div
-    className="mobile-dropdown-title"
-    style={{ display: "flex", alignItems: "center", gap: "12px" }}
-  >
-    <Link
-      to={`/${route.replace(/^\/+/, "")}`}
-      onClick={closeMenu}
-      style={{ flex: 1 }}
-    >
-      {title}
-    </Link>
-
-    <button
-      type="button"
-      onClick={() => setIsOpen(!isOpen)}
-      aria-label={`Toggle ${title} submenu`}
-      aria-expanded={isOpen}
-      style={{
-        ...unstyledButton,
-        width: "44px",
-        minHeight: "44px",
-        textAlign: "center",
-        flexShrink: 0,
-      }}
-    >
-      <span className={`arrow ${isOpen ? "open" : ""}`}>
-        &#x25BE;
-      </span>
-    </button>
-  </div>
-        ) : (
-          <button
-            type="button"
-            className="mobile-dropdown-title"
-            style={unstyledButton}
-            onClick={() => setIsOpen(!isOpen)}
-            aria-expanded={isOpen}
+        <div className="mobile-dropdown-title" style={{ gap: "12px" }}>
+          <Link
+            to={`/${route.replace(/^\/+/, "")}`}
+            aria-current={current}
+            onClick={closeMenu}
+            style={{ flex: 1 }}
           >
             {title}
-            <span className={`arrow ${isOpen ? "open" : ""}`}>
-              &#x25BE;
-            </span>
+          </Link>
+
+          <button
+            type="button"
+            onClick={() => setIsOpen(!isOpen)}
+            aria-label={`Toggle ${title} submenu`}
+            aria-expanded={isOpen}
+            style={{
+              ...unstyledButton,
+              width: "44px",
+              minHeight: "44px",
+              textAlign: "center",
+              flexShrink: 0,
+            }}
+          >
+            <span className={`arrow ${isOpen ? "open" : ""}`}>&#x25BE;</span>
           </button>
-        )}
+        </div>
+      ) : (
+        <button
+          type="button"
+          className="mobile-dropdown-title"
+          style={unstyledButton}
+          onClick={() => setIsOpen(!isOpen)}
+          aria-expanded={isOpen}
+        >
+          <span aria-current={current}>{title}</span>
+          <span className={`arrow ${isOpen ? "open" : ""}`}>&#x25BE;</span>
+        </button>
+      )}
 
       {isOpen && (
         <div className="mobile-dropdown-content">
@@ -106,6 +100,7 @@ function MobileDropdown({ title, items, route, closeMenu }) {
 
 function MobileMenu() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { pathname } = useLocation();
 
   const closeMenu = () => {
     setMenuOpen(false); // Close the mobile menu
@@ -126,25 +121,19 @@ function MobileMenu() {
         <div className="bar"></div>
       </button>
       <div className={`mobile-menu overflow-y-auto overscroll-contain ${menuOpen ? "open" : ""}`}>
-        <nav>
-          <Link to="/" onClick={closeMenu}>
-            Home
-          </Link>
-          <Link to="/Aboutus" onClick={closeMenu}>
-            About Us
-          </Link>
-          <Link to={BLOG_PATH} onClick={closeMenu}>
-            Blog
-          </Link>
-          {dropdownData.map((dropdown, index) => (
+        <nav aria-label="Main navigation">
+          {Object.values(headerLinks).map((item) => (
+            <Link key={item.route} to={item.route} aria-current={getNavigationCurrent(pathname, item)} onClick={closeMenu}>
+              {item.label}
+            </Link>
+          ))}
+          {dropdownData.map((dropdown) => (
             <MobileDropdown
-              key={index}
-              title={dropdown.title}
-              items={dropdown.items}
-              route={dropdown.route}
+              key={dropdown.title}
+              {...dropdown}
+              current={getNavigationCurrent(pathname, dropdown)}
               closeMenu={closeMenu}
             />
-
           ))}
         </nav>
       </div>
