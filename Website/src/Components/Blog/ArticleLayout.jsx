@@ -10,7 +10,7 @@ import useBlogMotion from "./useBlogMotion";
 
 const siteUrl = "https://globaqksa.com";
 
-export default function ArticleLayout({ post, sections, inquiry, children }) {
+export default function ArticleLayout({ post, sections, inquiry, supportingImages = [], children }) {
   const [activeSection, setActiveSection] = useState(sections[0]?.[0]);
   const pageRef = useBlogMotion(post.slug);
   const path = articlePath(post.slug);
@@ -86,7 +86,7 @@ export default function ArticleLayout({ post, sections, inquiry, children }) {
           "@type": "BlogPosting",
           headline: post.title,
           description: post.description,
-          image: `${siteUrl}${post.image}`,
+          image: [post.image, ...supportingImages].map((src) => new URL(src, siteUrl).href),
           mainEntityOfPage: `${siteUrl}${path}`,
           publisher: { "@type": "Organization", name: "GLOBAQ KSA", url: siteUrl },
           articleSection: category,

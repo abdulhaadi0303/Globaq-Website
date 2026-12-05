@@ -24,6 +24,31 @@ const inquiry = {
   to: "/ContactUs",
 };
 
+const infographics = {
+  overview: {
+    src: "/blog-media/management-system-audit-checklist.webp",
+    alt: "Management system audit checklist covering 16 essential areas for independent audit preparation",
+  },
+  areasOneToEight: {
+    src: "/blog-media/management-system-audit-areas-1-8.webp",
+    alt: "First eight management system audit areas covering leadership, risks, compliance and planning",
+  },
+  areasNineToSixteen: {
+    src: "/blog-media/management-system-audit-areas-9-16.webp",
+    alt: "Management system audit areas 9–16 covering operational controls, performance and improvement",
+  },
+  documents: {
+    src: "/blog-media/management-system-audit-documents.webp",
+    alt: "Essential documents and supporting records required for management system audit preparation",
+  },
+  preparation: {
+    src: "/blog-media/independent-audit-preparation.webp",
+    alt: "Independent management system audit preparation steps and final readiness checks",
+  },
+};
+
+const infographicPaths = Object.values(infographics).map(({ src }) => src);
+
 const checklist = [
   [
     "Organizational Context and Scope",
@@ -204,9 +229,7 @@ function ArticleTable({ caption, columns, rows }) {
   );
 }
 
-function AuditGraphic({ file, alt }) {
-  const src = `/blog-media/${file}`;
-
+function AuditGraphic({ src, alt }) {
   return (
     <figure className="article-graphic">
       <a className="article-graphic-link" href={src} target="_blank" rel="noreferrer" title="Open full-size graphic">
@@ -219,13 +242,10 @@ function AuditGraphic({ file, alt }) {
 
 export default function AuditChecklist({ post }) {
   return (
-    <ArticleLayout post={post} sections={sections} inquiry={inquiry}>
+    <ArticleLayout post={post} sections={sections} inquiry={inquiry} supportingImages={infographicPaths}>
       <section id="quick-summary" className="article-summary" aria-labelledby="summary-title" data-blog-reveal>
         <h2 id="summary-title"><FiCheckCircle aria-hidden="true" />Quick Summary</h2>
-        <AuditGraphic
-          file="audit-checklist-overview.jpeg"
-          alt="Overview of what the 16-area audit checklist covers and why preparing for an independent audit matters"
-        />
+        <AuditGraphic {...infographics.overview} />
         <ul>
           <li>
             <strong>A management system audit checklist should cover 16 essential areas:</strong>{" "}
@@ -269,10 +289,7 @@ export default function AuditChecklist({ post }) {
           A management system audit checklist should cover the following areas, with each item assessed against the applicable
           management system standard, internal procedures and relevant regulatory or contractual requirements.
         </p>
-        <AuditGraphic
-          file="audit-checklist-areas-01-08.jpeg"
-          alt="Checklist areas 1 through 8, from organizational context and scope to document control"
-        />
+        <AuditGraphic {...infographics.areasOneToEight} />
         <ArticleTable
           caption="Management system audit checklist"
           columns={["Audit Area", "What to Verify", "Examples of Supporting Evidence"]}
@@ -287,10 +304,7 @@ export default function AuditChecklist({ post }) {
           <a href="https://www.iso.org/standard/19011">ISO 19011</a> provides guidance for auditing management systems,
           while standards such as ISO 9001, ISO 14001 and ISO 45001 establish requirements for their respective management systems.
         </p>
-        <AuditGraphic
-          file="audit-checklist-areas-09-16.jpeg"
-          alt="Checklist areas 9 through 16, from operational controls to continual improvement"
-        />
+        <AuditGraphic {...infographics.areasNineToSixteen} />
       </section>
 
       <aside className="article-contact" aria-labelledby="audit-scope-callout">
@@ -331,10 +345,7 @@ export default function AuditChecklist({ post }) {
           An approved inspection procedure, for example, does not demonstrate that inspections have been completed.
           The organization should also be able to provide relevant inspection records and demonstrate that the procedure is followed.
         </p>
-        <AuditGraphic
-          file="audit-documents-and-records.jpeg"
-          alt="Core documents and supporting records to organize before a management system audit"
-        />
+        <AuditGraphic {...infographics.documents} />
       </section>
 
       <section id="preparation">
@@ -421,10 +432,7 @@ export default function AuditChecklist({ post }) {
             </p>
           </li>
         </ol>
-        <AuditGraphic
-          file="independent-audit-preparation.jpeg"
-          alt="Independent audit preparation steps and final readiness checks, from confirming scope to prioritizing open actions"
-        />
+        <AuditGraphic {...infographics.preparation} />
       </section>
 
       <aside className="article-contact" aria-labelledby="audit-training-callout">

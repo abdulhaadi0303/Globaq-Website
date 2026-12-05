@@ -10,7 +10,7 @@ export default function BlogContactBand({ headingId, heading, description, child
         <p>{description}</p>
         <Link className="blog-trust-link" to="/#clients">
           <FiShield aria-hidden="true" />
-          Clients &amp; approvals
+          Trusted by industrial clients
         </Link>
       </div>
       <div className="blog-contact-actions">{children}</div>
