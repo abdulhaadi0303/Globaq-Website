@@ -51,8 +51,10 @@ import SupportforInternalAudit from "./Pages/Laboratory Quality Management Syste
 import SupportforAccreditationProcess from "./Pages/Laboratory Quality Management System Services/SupportforAccreditationProcess.jsx";
 
 // Audit Assistance
+import AuditAssistance from "./Pages/Audit Assistance/AuditAssistance";
 import ISOThirdPartyAudits from "./Pages/Audit Assistance/ISOThirdPartyAudits";
 import ISOInternalAudits from "./Pages/Audit Assistance/ISOInternalAudits";
+import { landing as auditAssistance, internal as internalAudit, services as auditServices } from "./Pages/Audit Assistance/content.json";
 
 const BlogIndex = lazy(() => import("./Blog/BlogIndex"));
 const BlogArticle = lazy(() => import("./Blog/BlogArticle"));
@@ -111,10 +113,6 @@ function App() {
           {/* Existing 12 Homepage Service Pages */}
           <Route
             path="/services/ms-audits"
-            element={<ServicesPage />}
-          />
-          <Route
-            path="/services/audit-assistance"
             element={<ServicesPage />}
           />
           <Route
@@ -206,13 +204,16 @@ function App() {
           />
 
           {/* Audit Assistance */}
+          <Route path={auditAssistance.path} element={<AuditAssistance />} />
+          <Route path={internalAudit.path} element={<ISOInternalAudits />} />
+          <Route path={auditServices.thirdParty.link.to} element={<ISOThirdPartyAudits />} />
           <Route
             path="AuditAssistance/ISOThirdPartyAudits"
-            element={<ISOThirdPartyAudits />}
+            element={<Navigate to={auditServices.thirdParty.link.to} replace />}
           />
           <Route
             path="AuditAssistance/ISOInternalAudits"
-            element={<ISOInternalAudits />}
+            element={<Navigate to={internalAudit.path} replace />}
           />
 
           {/* Laboratory Services */}

@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import "./styles/MobileMenu.css";
 import { useState } from "react";
 import dropdownData from "./data.jsx";
-import { getNavigationCurrent, headerLinks } from "./navigation";
+import { getNavigationCurrent, getNavigationHref, headerLinks } from "./navigation";
 
 const unstyledButton = {
   background: "none",
@@ -22,7 +22,7 @@ function MobileDropdown({ title, items, route, current, closeMenu }) {
 
   const handleClick = (item) => {
     if (item.route) {
-      navigate(`/${item.route.replace(/^\/+/, "")}`); // Navigate to the route if it exists
+      navigate(getNavigationHref(item.route));
       closeMenu(); // Close the mobile menu after navigation
     }
   };
@@ -32,7 +32,7 @@ function MobileDropdown({ title, items, route, current, closeMenu }) {
       {route ? (
         <div className="mobile-dropdown-title" style={{ gap: "12px" }}>
           <Link
-            to={`/${route.replace(/^\/+/, "")}`}
+            to={getNavigationHref(route)}
             aria-current={current}
             onClick={closeMenu}
             style={{ flex: 1 }}

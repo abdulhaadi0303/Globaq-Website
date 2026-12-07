@@ -1,14 +1,18 @@
 import "../../styles/routes.css";
 import SEO from "../../SEO";
-import PageSchema from "../../PageSchema"; // same relative path as your SEO import
+import PageSchema from "../../PageSchema";
+import { services } from "./content.json";
+
+const path = services.thirdParty.link.to;
+const description = "Expert preparation for ISO third-party and certification audits, including gap analysis, pre-assessment audits, and corrective action guidance.";
 
 function ISOThirdPartyAudits() {
     return (
         <div className="page-container">
             <SEO
                 title="ISO Third-Party Audits | Globaq"
-                description="Expert preparation for ISO third-party and certification audits, including gap analysis, pre-assessment audits, and corrective action guidance."
-                path="/AuditAssistance/ISOThirdPartyAudits"
+                description={description}
+                path={path}
             />
 
         <PageSchema
@@ -16,11 +20,11 @@ function ISOThirdPartyAudits() {
             data={{
                 "@context": "https://schema.org",
                 "@type": "Service",
-                name: "ISO Internal Audits",
-                description: "ISO internal audit services from Globaq, including collaborative audits and on-the-job training for your internal audit team.",
+                name: "ISO Third-Party Audits",
+                description,
                 provider: { "@type": "LocalBusiness", name: "GLOBAQ KSA", url: "https://globaqksa.com" },
                 areaServed: { "@type": "Country", name: "Saudi Arabia" },
-                url: "https://globaqksa.com/AuditAssistance/ISOInternalAudits",
+                url: `https://globaqksa.com${path}`,
             }}
         />
 
@@ -35,7 +39,7 @@ function ISOThirdPartyAudits() {
                 GLOBAQ consultancy services in Saudi Arabia specialize in preparing companies for ISO
                 certification audits. Our experts, experienced in conducting third-party audits themselves,
                 understand the critical areas that require attention. We conduct thorough gap analyses and
-                pre-assessment audits to identify weaknesses and "grey areas" within your management
+                pre-assessment audits to identify weaknesses and &quot;grey areas&quot; within your management
                 system. We then guide you through the necessary corrective actions, ensuring a smooth
                 external assessment and driving continual improvement. Because effective auditing requires
                 specialized skills and knowledge of the standards, GLOBAQ expertise is invaluable.

@@ -1,3 +1,5 @@
+import { landing as auditAssistance, services as auditServices } from "./Pages/Audit Assistance/content.json";
+
 const dropdownData = [
 
   // 1 - Management System Audits
@@ -102,11 +104,13 @@ const dropdownData = [
   // 5- Audit Assistance
   {
     title: "Audit Assistance",
-    activeRoutes: ["services/audit-assistance", "AuditAssistance"],
-    items: [
-      { label: "ISO Internal Audits", route: "AuditAssistance/ISOInternalAudits"},
-      { label: "ISO Third party audit", route: "AuditAssistance/ISOThirdPartyAudits" },
-    ],
+    route: auditAssistance.path,
+    activeRoutes: ["AuditAssistance"],
+    items: Object.values(auditServices).map(({ title, link }) => ({
+      label: title,
+      route: link.to,
+      trackCurrent: link.to.startsWith(auditAssistance.path),
+    })),
   },
 ];
 

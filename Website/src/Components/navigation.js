@@ -8,13 +8,18 @@ export const headerLinks = {
   contact: { label: "Contact Us", route: "/ContactUs", activeRoutes: ["/ThanksPage"] },
 };
 
+export function getNavigationHref(route) {
+  return `/${route.replace(/^\/+/, "")}`;
+}
+
 function matchesRoute(pathname, route, end = false) {
   if (!route) return false;
-  const path = `/${route.replace(/^\/+|\/+$/g, "")}`;
+  const path = getNavigationHref(route.replace(/\/+$/, ""));
   return matchPath({ path, end: end || path === "/" }, pathname) !== null;
 }
 
-export function getNavigationCurrent(pathname, { route, activeRoutes = [], items = [], subItems = [] }) {
+export function getNavigationCurrent(pathname, { route, activeRoutes = [], items = [], subItems = [], trackCurrent = true }) {
+  if (!trackCurrent) return;
   if (matchesRoute(pathname, route, true)) return "page";
 
   if (

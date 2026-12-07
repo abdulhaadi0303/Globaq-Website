@@ -4,6 +4,10 @@ import { Link, useLocation } from "react-router-dom";
 import { FaBookOpen, FaChartLine, FaClipboardCheck, FaLeaf, FaShieldAlt, FaUtensils } from "react-icons/fa";
 import SEO from "../../SEO";
 import PageSchema from "../../PageSchema";
+import ServiceExplorer from "../ServiceExplorer";
+import ServiceHero from "../ServiceHero";
+import ServiceSection from "../ServiceSection";
+import useServiceReveals from "../useServiceReveals";
 
 const content = {
   "title": "ISO, Quality, Safety & Professional Training in Saudi Arabia",
@@ -170,22 +174,7 @@ const sectionLinks = [
   ["training-faqs", "FAQs"],
 ];
 
-const heroEntrance = "motion-safe:animate-[globaq-training-hero_700ms_ease-out_both]";
-const disclosureEntrance = "motion-safe:group-open:animate-[globaq-training-disclosure_360ms_ease-out]";
-
-function Section({ id, title, background = "bg-white", children }) {
-  return (
-    <section id={id} className={`scroll-mt-44 py-14 lg:py-20 ${background}`}>
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="mb-8 max-w-4xl" data-reveal>
-          <span aria-hidden="true" className="mb-5 block h-1 w-14 rounded-full bg-orange-500" />
-          <h2 className="text-3xl font-bold leading-tight tracking-tight text-gray-900 lg:text-4xl">{title}</h2>
-        </div>
-        {children}
-      </div>
-    </section>
-  );
-}
+const disclosureEntrance = "motion-safe:group-open:animate-[globaq-service-disclosure_360ms_ease-out]";
 
 function Paragraphs({ items }) {
   return items.map((text) => <p key={text}>{text}</p>);
@@ -203,117 +192,6 @@ function CourseDetails({ course }) {
       <Link to={course.path} className={courseLinkStyle}>
         {course.link}<span aria-hidden="true">↗</span>
       </Link>
-    </>
-  );
-}
-
-function CourseExplorer() {
-  const [active, setActive] = useState(0);
-  const id = useId();
-  const tabs = useRef([]);
-  const panels = useRef([]);
-  const courseCount = content.cards.length;
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-    const animation = panels.current[active]?.animate?.(
-      [{ opacity: 0.2, transform: "translateX(20px)" }, { opacity: 1, transform: "none" }],
-      { duration: 400, easing: "ease-out" },
-    );
-    return () => animation?.cancel();
-  }, [active]);
-
-  function handleTabKey(event, index) {
-    let next;
-    switch (event.key) {
-      case "ArrowDown": next = (index + 1) % courseCount; break;
-      case "ArrowUp": next = (index + courseCount - 1) % courseCount; break;
-      case "Home": next = 0; break;
-      case "End": next = courseCount - 1; break;
-      default: return;
-    }
-
-    event.preventDefault();
-    setActive(next);
-    tabs.current[next]?.focus();
-  }
-
-  return (
-    <>
-      <div className="hidden items-start gap-7 lg:grid lg:grid-cols-[minmax(260px,0.8fr)_minmax(0,1.45fr)]">
-        <div role="tablist" aria-label={content.courses} aria-orientation="vertical" className="grid gap-3">
-          {content.cards.map((course, index) => {
-            const Icon = courseIcons[index];
-            const selected = active === index;
-            return (
-              <button
-                key={course.title}
-                ref={(node) => { tabs.current[index] = node; }}
-                type="button"
-                role="tab"
-                id={`${id}-tab-${index}`}
-                aria-selected={selected}
-                aria-controls={`${id}-panel-${index}`}
-                data-reveal={Math.min(index, 3) * 80}
-                tabIndex={selected ? 0 : -1}
-                onClick={() => setActive(index)}
-                onKeyDown={(event) => handleTabKey(event, index)}
-                className={`group flex w-full items-center gap-3 rounded-xl border p-3 text-left text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 motion-reduce:transition-none ${selected ? "border-orange-600 bg-orange-700 text-white shadow-md" : "border-gray-200 bg-white text-gray-900 hover:border-orange-300 hover:bg-orange-50"}`}
-              >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-orange-100 text-orange-800">
-                  <Icon aria-hidden="true" className="h-5 w-5" />
-                </span>
-                <span className="flex-1">{course.title}</span>
-                <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none motion-reduce:transition-none">→</span>
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="relative isolate min-w-0 overflow-hidden rounded-2xl border border-orange-200 bg-gradient-to-br from-white to-orange-50/80 p-8 shadow-sm" data-reveal="160">
-          <span aria-hidden="true" className="pointer-events-none absolute -right-12 -top-12 -z-10 h-48 w-48 rounded-full border-[24px] border-orange-100/80" />
-          {content.cards.map((course, index) => {
-            const Icon = courseIcons[index];
-            return (
-              <div
-                key={course.title}
-                ref={(node) => { panels.current[index] = node; }}
-                role="tabpanel"
-                id={`${id}-panel-${index}`}
-                aria-labelledby={`${id}-tab-${index}`}
-                hidden={active !== index}
-                tabIndex={0}
-                className="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700"
-              >
-                <span className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-orange-100 text-orange-800">
-                  <Icon aria-hidden="true" className="h-7 w-7" />
-                </span>
-                <h3 className="mb-4 text-2xl font-bold leading-snug text-gray-900">{course.title}</h3>
-                <CourseDetails course={course} />
-              </div>
-            );
-          })}
-        </div>
-      </div>
-
-      <div className="grid gap-3 lg:hidden">
-        {content.cards.map((course, index) => {
-          const Icon = courseIcons[index];
-          return (
-            <details key={course.title} name={id} open={index === 0} className="group rounded-xl border border-orange-100 bg-white shadow-sm open:border-orange-200" data-reveal={Math.min(index, 3) * 75}>
-              <summary className="flex cursor-pointer list-none items-center gap-3 rounded-xl p-4 font-semibold text-gray-900 group-open:bg-orange-50 focus-visible:outline-2 focus-visible:outline-orange-700 [&::-webkit-details-marker]:hidden">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-orange-100 text-orange-800">
-                  <Icon aria-hidden="true" className="h-5 w-5" />
-                </span>
-                <span className="flex-1">{course.title}</span>
-                <span aria-hidden="true" className="shrink-0 text-orange-700 after:content-['+'] group-open:after:content-['−']" />
-              </summary>
-              <div className={`p-5 ${disclosureEntrance}`}><CourseDetails course={course} /></div>
-            </details>
-          );
-        })}
-      </div>
     </>
   );
 }
@@ -368,35 +246,7 @@ function BenefitFlipCard({ title, body }) {
 
 export default function TrainingsHub() {
   const { hash } = useLocation();
-  const pageRef = useRef(null);
-
-  useEffect(() => {
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (motion.matches || !("IntersectionObserver" in window)) return;
-
-    const animations = new Set();
-    const observer = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        observer.unobserve(entry.target);
-        if (motion.matches) continue;
-        const animation = entry.target.animate?.(
-          [{ opacity: 0.18, transform: "translateY(56px)" }, { opacity: 1, transform: "none" }],
-          { duration: 850, delay: Number(entry.target.dataset.reveal || 0), easing: "ease-out", fill: "backwards" },
-        );
-        if (animation) {
-          animations.add(animation);
-          animation.finished.then(() => animations.delete(animation), () => animations.delete(animation));
-        }
-      }
-    }, { threshold: 0.08 });
-
-    pageRef.current?.querySelectorAll("[data-reveal]").forEach((element) => observer.observe(element));
-    return () => {
-      observer.disconnect();
-      animations.forEach((animation) => animation.cancel());
-    };
-  }, []);
+  const pageRef = useServiceReveals();
 
   useEffect(() => {
     if (hash !== "#iso-training-options") return;
@@ -405,8 +255,6 @@ export default function TrainingsHub() {
     courseOptions?.focus({ preventScroll: true });
     courseOptions?.scrollIntoView({ block: "start" });
   }, [hash]);
-
-  const titleAccent = "in Saudi Arabia";
 
   return (
     <article ref={pageRef} className="bg-white pt-[76px] text-base leading-relaxed text-gray-800 max-md:pt-[50px] [&_p]:mb-4 [&_p]:text-gray-600">
@@ -424,43 +272,15 @@ export default function TrainingsHub() {
         }}
       />
 
-      <style>{`
-        @keyframes globaq-training-hero {
-          from { opacity: .18; transform: translateY(36px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes globaq-training-disclosure {
-          from { opacity: .25; transform: translateY(10px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-      `}</style>
-
-      <header className="overflow-hidden border-b border-orange-100 bg-gradient-to-br from-orange-50 via-white to-gray-50 py-12 lg:py-20">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.2fr_0.85fr] lg:gap-14">
-          <div>
-            <h1 className={`mb-6 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl ${heroEntrance}`}>
-              {content.title.slice(0, -titleAccent.length)}
-              <span className="text-orange-700">{titleAccent}</span>
-            </h1>
-            <h2 className={`mb-5 text-lg font-semibold leading-relaxed ${heroEntrance} motion-safe:[animation-delay:110ms]`}>{content.hero}</h2>
-            <div className={`${heroEntrance} motion-safe:[animation-delay:210ms]`}><Paragraphs items={content.heroCopy} /></div>
-            <div className={`mt-6 flex flex-wrap gap-3 ${heroEntrance} motion-safe:[animation-delay:300ms]`}>
-              <Link to="/ContactUs" className={primaryButton}>Request a Training Proposal</Link>
-              <a href="#professional-training-courses" className={secondaryButton}>Explore Our Professional Training Courses</a>
-            </div>
-          </div>
-          <figure className={`group relative isolate m-0 ${heroEntrance} motion-safe:[animation-delay:170ms]`}>
-            <div aria-hidden="true" className="absolute -inset-3 -z-10 rounded-[28px] border border-orange-200 sm:-inset-4" />
-            <img
-              src="/consultancy.webp"
-              alt=""
-              width="1280"
-              height="853"
-              className="aspect-[4/3] w-full rounded-2xl object-cover shadow-xl shadow-orange-950/10 motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-[1.04]"
-            />
-          </figure>
-        </div>
-      </header>
+      <ServiceHero
+        title={content.title}
+        tagline={content.hero}
+        image={{ src: "/consultancy.webp", width: 1280, height: 853, alt: "" }}
+        primaryAction={{ to: "/ContactUs", label: "Request a Training Proposal" }}
+        explore={{ href: "#professional-training-courses", label: "Explore Our Professional Training Courses" }}
+      >
+        <Paragraphs items={content.heroCopy} />
+      </ServiceHero>
 
       <nav aria-label="On this page" className="mx-auto max-w-7xl px-5 sm:px-8">
         <ul className="flex flex-wrap gap-2 border-b border-gray-200 py-5">
@@ -477,22 +297,27 @@ export default function TrainingsHub() {
         </ul>
       </nav>
 
-      <Section id="professional-training-services" title={content.overview}>
+      <ServiceSection id="professional-training-services" title={content.overview}>
         <div data-reveal className="max-w-4xl border-l-4 border-orange-500 pl-5 sm:pl-6 [&_p:last-child]:mb-0">
           <Paragraphs items={content.overviewCopy} />
         </div>
-      </Section>
+      </ServiceSection>
 
-      <Section id="professional-training-courses" title={content.courses} background="border-y border-orange-100 bg-gradient-to-br from-orange-50/70 via-white to-gray-50">
-        <CourseExplorer />
+      <ServiceSection id="professional-training-courses" title={content.courses} background="border-y border-orange-100 bg-gradient-to-br from-orange-50/70 via-white to-gray-50">
+        <ServiceExplorer
+          items={content.cards}
+          icons={courseIcons}
+          label={content.courses}
+          renderDetails={(course) => <CourseDetails course={course} />}
+        />
         <nav id="iso-training-options" tabIndex={-1} aria-label="ISO Training Courses" data-reveal="100" className="mt-8 flex scroll-mt-44 flex-wrap gap-3 rounded-2xl border border-orange-200 bg-orange-50 p-5 sm:p-6">
           {isoCourses.map(([label, path]) => (
             <Link key={path} to={path} className={secondaryButton}>{label}</Link>
           ))}
         </nav>
-      </Section>
+      </ServiceSection>
 
-      <Section id="training-benefits" title={content.benefits}>
+      <ServiceSection id="training-benefits" title={content.benefits}>
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {content.benefitItems.map((text, index) => {
             const split = text.indexOf(":");
@@ -503,9 +328,9 @@ export default function TrainingsHub() {
             );
           })}
         </ul>
-      </Section>
+      </ServiceSection>
 
-      <Section id="why-choose-globaq" title={content.why} background="bg-gray-50">
+      <ServiceSection id="why-choose-globaq" title={content.why} background="bg-gray-50">
         <div data-reveal className="mb-6 max-w-4xl border-l-4 border-orange-500 pl-5 sm:pl-6 [&_p:last-child]:mb-0"><Paragraphs items={content.whyIntro} /></div>
         <ul className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {content.values.map((text, index) => (
@@ -516,9 +341,9 @@ export default function TrainingsHub() {
           ))}
         </ul>
         <p data-reveal className="!mb-0 rounded-xl border border-orange-100 bg-orange-50 p-5">{content.conclusion}</p>
-      </Section>
+      </ServiceSection>
 
-      <Section id="training-faqs" title={content.faq}>
+      <ServiceSection id="training-faqs" title={content.faq}>
         <div className="grid max-w-5xl gap-3">
           {content.questions.map(({ question, answer }) => (
             <details key={question} data-reveal className="group rounded-xl border border-gray-200 bg-white open:border-orange-200">
@@ -530,15 +355,15 @@ export default function TrainingsHub() {
             </details>
           ))}
         </div>
-      </Section>
+      </ServiceSection>
 
-      <Section id="request-training" title={content.request} background="border-t border-orange-100 bg-gradient-to-r from-orange-100 to-amber-100">
+      <ServiceSection id="request-training" title={content.request} background="border-t border-orange-100 bg-gradient-to-r from-orange-100 to-amber-100">
         <div data-reveal className="max-w-4xl"><Paragraphs items={content.requestCopy} /></div>
         <div data-reveal="65" className="mt-5 flex flex-wrap gap-3">
           <Link to="/ContactUs" className={primaryButton}>Request a Training Proposal</Link>
           <Link to="/ContactUs" className={secondaryButton}>Contact GLOBAQ</Link>
         </div>
-      </Section>
+      </ServiceSection>
     </article>
   );
 }

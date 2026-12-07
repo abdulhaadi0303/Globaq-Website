@@ -2,7 +2,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import dropdownData from "./data.jsx";
-import { getNavigationCurrent, headerLinks } from "./navigation";
+import { getNavigationCurrent, getNavigationHref, headerLinks } from "./navigation";
 
 const activeLinkStyle = "[&[aria-current]]:text-orange-700";
 
@@ -48,7 +48,7 @@ function Dropdown({ title, items, route, current }) {
       <div className="cursor-pointer text-base font-bold text-gray-800 hover:text-orange-500 transition duration-300 flex items-center">
         {route && (
           <Link
-            to={`/${route.replace(/^\/+/, "")}`}
+            to={getNavigationHref(route)}
             aria-current={current}
             className={activeLinkStyle}
             onClick={() => setIsOpen(false)}
@@ -126,7 +126,7 @@ function InlineDropdownItem({ item, isLast, onNavigate }) {
       <div className="flex">
         {item.route && (
           <Link
-            to={`/${item.route}`}
+            to={getNavigationHref(item.route)}
             onClick={onNavigate}
             className={`${style} flex-1 px-5 py-3`}
           >
@@ -149,7 +149,7 @@ function InlineDropdownItem({ item, isLast, onNavigate }) {
         {item.subItems.map((subItem) => (
           <li key={subItem.route}>
             <Link
-              to={`/${subItem.route}`}
+              to={getNavigationHref(subItem.route)}
               onClick={onNavigate}
               className={`${style} px-7 py-2.5 text-sm`}
             >
@@ -183,7 +183,7 @@ function DropdownItem({ item, onNavigate, isLast }) {
   return (
     <div className="relative" onMouseEnter={onEnter} onMouseLeave={onLeave}>
       <Item
-        to={item.route ? `/${item.route}` : undefined}
+        to={item.route && getNavigationHref(item.route)}
         className={`px-5 py-3 text-base font-medium flex justify-between items-center text-gray-800 bg-white border-b border-gray-200 hover:bg-orange-50 hover:text-orange-600 transition-colors duration-200 ${
           isLast ? "border-b-0" : ""
         }`}
@@ -211,7 +211,7 @@ function DropdownItem({ item, onNavigate, isLast }) {
           {item.subItems.map((subItem, idx) => (
             <Link
               key={idx}
-              to={`/${subItem.route}`}
+              to={getNavigationHref(subItem.route)}
               className={`block px-5 py-3 text-base font-medium text-gray-800 bg-white border-b border-gray-200 hover:bg-orange-50 hover:text-orange-600 cursor-pointer ${
                 idx === item.subItems.length - 1 ? "border-b-0" : ""
               }`}

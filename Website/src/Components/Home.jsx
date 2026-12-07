@@ -3,6 +3,7 @@ import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { FiAward, FiBookOpen, FiChevronLeft, FiChevronRight, FiEye, FiShield, FiSun, FiTarget, FiTool, FiUsers, FiZap } from "react-icons/fi";
 import { BLOG_PATH } from "./Blog/blog";
+import { landing as auditAssistance } from "./Pages/Audit Assistance/content.json";
 import SEO from "./SEO";
 import "./styles/Home.css";
 
@@ -39,7 +40,7 @@ const services = [
     {
         title: "Audit Assistance & Solutions",
         description: "Expert audit assistance and comprehensive solutions to ensure successful compliance assessments.",
-        route: "/services/audit-assistance"
+        route: auditAssistance.path
     },
     {
         title: "Laboratory Management System Services",

@@ -1,0 +1,194 @@
+{
+  "landing": {
+    "title": "ISO Audit Assistance Services in Saudi Arabia",
+    "tagline": "Prepare with confidence. Identify gaps early. Strengthen audit readiness.",
+    "intro": "GLOBAQ provides practical ISO audit assistance in Saudi Arabia, supporting organizations before, during and after internal, third-party and pre-qualification audits. Our experienced quality and compliance professionals help you evaluate management system effectiveness, identify weaknesses and take focused corrective action.",
+    "cta": "Discuss Your Audit Requirements",
+    "path": "/services/audit-assistance/",
+    "metaTitle": "ISO Audit Assistance Services in Saudi Arabia | GLOBAQ",
+    "metaDescription": "Prepare for ISO internal, third-party and pre-qualification audits with GLOBAQ’s gap reviews, readiness assessments and corrective action support.",
+    "targetKeywords": "ISO audit assistance; audit readiness; audit preparation; management system audit (contextual).",
+    "sections": [
+      {
+        "id": "audit-readiness",
+        "title": "Practical support for audit readiness",
+        "body": "Effective audit preparation goes beyond having documents in place. It requires evidence that processes are implemented, personnel understand their responsibilities and controls work as intended. GLOBAQ helps your team review applicable requirements, evaluate actual practices and prioritize improvements before important assessments."
+      },
+      {
+        "id": "audit-assistance-services",
+        "title": "Our Audit Assistance Services"
+      },
+      {
+        "id": "management-systems",
+        "title": "Management systems we support",
+        "body": "Quality (ISO 9001), environmental (ISO 14001), occupational health and safety (ISO 45001), food safety (ISO 22000), laboratory management (ISO/IEC 17025) and integrated management systems, according to the agreed audit scope."
+      },
+      {
+        "id": "audit-readiness-process",
+        "title": "A structured approach to audit readiness",
+        "cards": [
+          {
+            "title": "Define the scope",
+            "body": "Understand the audit objectives, applicable requirements and organizational context."
+          },
+          {
+            "title": "Review and assess",
+            "body": "Examine documentation, implementation evidence and relevant operational controls."
+          },
+          {
+            "title": "Report and prioritize",
+            "body": "Identify gaps and communicate findings with clear improvement priorities."
+          },
+          {
+            "title": "Support corrective action",
+            "body": "Assist the team in addressing findings and reviewing evidence of improvement."
+          }
+        ],
+        "ordered": true
+      },
+      {
+        "id": "why-choose-globaq",
+        "title": "Why choose GLOBAQ?",
+        "body": "Our approach combines practical industry knowledge, management system expertise and collaborative support. Based in Al Khobar, GLOBAQ focuses on clear findings, effective corrective actions and sustainable improvement. Our Simple, Effective and Timely (SET) approach helps teams prepare with a clear understanding of their responsibilities."
+      },
+      {
+        "id": "audit-assistance-faqs",
+        "title": "Frequently asked questions",
+        "faqs": [
+          {
+            "question": "What is ISO audit assistance?",
+            "answer": "Professional support to plan, conduct or prepare for management system audits and address findings, according to the agreed scope."
+          },
+          {
+            "question": "Can GLOBAQ issue ISO certification?",
+            "answer": "Audit assistance supports readiness. Certification and accreditation decisions remain with the relevant independent bodies."
+          },
+          {
+            "question": "Can you help after an audit?",
+            "answer": "Yes. GLOBAQ can assist with reviewing findings, planning corrective actions and following up on improvement evidence."
+          }
+        ]
+      }
+    ],
+    "enquiryTitle": "Discuss Your Audit Requirements"
+  },
+  "services": {
+    "internal": {
+      "title": "ISO Internal Audit Assistance",
+      "body": "Plan and conduct objective internal audits, evaluate management system performance, report findings and develop internal auditor capability.",
+      "link": {
+        "text": "Learn more: ISO Internal Audit Assistance.",
+        "to": "/services/audit-assistance/iso-internal-audit/"
+      }
+    },
+    "thirdParty": {
+      "title": "ISO Third-Party Audit Assistance",
+      "body": "Prepare for independent certification and external assessments through gap reviews, pre-assessment audits and corrective action support.",
+      "link": {
+        "text": "Learn more: ISO Third-Party Audit Assistance.",
+        "to": "/services/audit-assistance/third-party-audit/"
+      }
+    },
+    "preQualification": {
+      "title": "Pre-Qualification Audit Assistance",
+      "body": "Prepare for customer, contractor and project qualification assessments by reviewing requirements, documentation and implementation evidence.",
+      "link": {
+        "text": "Learn more: Pre-Qualification Audit Assistance.",
+        "to": "/ContactUs"
+      }
+    }
+  },
+  "internal": {
+    "title": "ISO Internal Audit Services in Saudi Arabia",
+    "tagline": "Evaluate your management system. Identify weaknesses. Build internal audit capability.",
+    "intro": "GLOBAQ provides ISO internal audit assistance to organizations seeking an objective evaluation of their management systems. Whether you need support for an internal audit for ISO 9001 or an integrated management system audit, our professionals help plan, conduct and report audits against agreed criteria.",
+    "cta": "Request Internal Audit Assistance",
+    "path": "/services/audit-assistance/iso-internal-audit/",
+    "metaTitle": "ISO Internal Audit Services in Saudi Arabia | GLOBAQ",
+    "metaDescription": "Improve ISO internal audits with GLOBAQ’s audit planning, execution, reporting, corrective action follow-up and auditor mentoring in Saudi Arabia.",
+    "targetKeywords": "ISO internal audit services; internal audit for ISO 9001; internal audit ISO 9001; QMS internal audit; internal audit report.",
+    "sections": [
+      {
+        "id": "effective-internal-audits",
+        "title": "Make internal audits more effective",
+        "body": "Internal audits help organizations determine whether management system requirements are implemented and maintained effectively. Our collaborative approach allows client teams to work alongside experienced auditors, strengthening their understanding of evidence collection, audit techniques and reporting. Audit assignments are planned to preserve objectivity and impartiality."
+      },
+      {
+        "id": "internal-audit-services",
+        "title": "What we provide",
+        "cards": [
+          {
+            "title": "Audit planning",
+            "body": "Define objectives, scope, criteria, schedules and relevant processes."
+          },
+          {
+            "title": "Audit execution",
+            "body": "Review records, interview personnel and sample implementation evidence against agreed requirements."
+          },
+          {
+            "title": "Findings and reporting",
+            "body": "Communicate evidence-based findings, nonconformities and improvement opportunities."
+          },
+          {
+            "title": "Corrective action follow-up",
+            "body": "Review proposed actions and evidence of implementation and effectiveness as agreed."
+          },
+          {
+            "title": "Internal auditor mentoring",
+            "body": "Support client auditors in developing practical audit skills through collaborative activities."
+          }
+        ]
+      },
+      {
+        "id": "who-can-benefit",
+        "title": "Who can benefit?",
+        "body": "Quality and QHSE teams, laboratory managers and organizations with quality, environmental, safety, food safety or integrated management systems. Support is particularly useful when audit resources are limited or a scheduled internal audit is approaching."
+      },
+      {
+        "id": "internal-audit-outcomes",
+        "title": "Internal audit outcomes and FAQs",
+        "cards": [
+          {
+            "title": "Benefits of professional internal audit support",
+            "body": "Gain clearer visibility of system weaknesses, improve audit planning and reporting, strengthen internal auditor competence and prioritize corrective actions before external assessments."
+          },
+          {
+            "title": "What you can expect",
+            "body": "Depending on the agreed engagement, outputs may include an audit plan, evidence-based audit report, findings and corrective action follow-up. The organization retains responsibility for its management system and corrective actions."
+          }
+        ],
+        "faqTitle": "Frequently asked questions",
+        "faqs": [
+          {
+            "question": "What is an ISO internal audit?",
+            "answer": "A systematic evaluation of a management system against defined audit criteria, conducted on behalf of the organization."
+          },
+          {
+            "question": "What do ISO 9001 internal auditors look for?",
+            "answer": "Evidence that relevant quality management requirements and organizational processes are implemented and effective, including process controls, performance records and corrective actions."
+          },
+          {
+            "question": "Can an external professional conduct our internal audit?",
+            "answer": "Yes, an organization may engage competent external professionals to conduct internal audits on its behalf, while ensuring objectivity and impartiality."
+          },
+          {
+            "question": "Do you support laboratory internal audits?",
+            "answer": "Yes. GLOBAQ offers laboratory-specific internal audit support. See our Laboratory Accreditation Support services for technical and accreditation-related requirements.",
+            "relatedLink": {
+              "text": "Laboratory Accreditation Support",
+              "to": "/services/laboratory-management-services"
+            }
+          }
+        ]
+      }
+    ],
+    "enquiryTitle": "Request Internal Audit Assistance"
+  },
+  "enquiry": {
+    "text": "Discuss your requirements with GLOBAQ.",
+    "linkText": "Request a tailored proposal.",
+    "email": "info@globaqksa.com",
+    "phone": "+966 53 076 7286",
+    "website": "www.globaqksa.com"
+  }
+}

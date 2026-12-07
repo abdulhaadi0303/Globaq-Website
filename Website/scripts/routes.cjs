@@ -9,6 +9,7 @@
  * should appear in the sitemap.
  */
 const blogPosts = require('../src/Components/Blog/posts.json');
+const { landing: auditAssistance, internal: internalAudit, services: auditServices } = require('../src/Components/Pages/Audit Assistance/content.json');
 
 module.exports = [
   { path: '/', priority: 1.0 },
@@ -25,7 +26,7 @@ module.exports = [
 
   { path: '/services/ms-audits', priority: 0.9 },
   { path: '/services/trainings/', priority: 0.9 },
-  { path: '/services/audit-assistance', priority: 0.9 },
+  { path: auditAssistance.path, priority: 0.9 },
   { path: '/services/laboratory-management-services', priority: 0.9 },
   { path: '/services/iso-consultancy', priority: 0.9 },
   { path: '/services/ccc-consultancy', priority: 0.7 },
@@ -55,8 +56,11 @@ module.exports = [
 
   { path: '/ISOConsultancy', priority: 0.8 },
 
-  { path: '/AuditAssistance/ISOThirdPartyAudits', priority: 0.7 },
-  { path: '/AuditAssistance/ISOInternalAudits', priority: 0.7 },
+  { path: auditServices.thirdParty.link.to, priority: 0.7 },
+  { path: internalAudit.path, priority: 0.7 },
+  // Keep static entry points for links to the previous Audit Assistance URLs.
+  { path: '/AuditAssistance/ISOThirdPartyAudits', noindex: true },
+  { path: '/AuditAssistance/ISOInternalAudits', noindex: true },
 
   { path: '/LaboratoryQualityManagementSystemServices/Consultancy', priority: 0.7 },
   { path: '/LaboratoryQualityManagementSystemServices/Training', priority: 0.7 },
