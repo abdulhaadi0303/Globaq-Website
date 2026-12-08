@@ -54,7 +54,8 @@ import SupportforAccreditationProcess from "./Pages/Laboratory Quality Managemen
 import AuditAssistance from "./Pages/Audit Assistance/AuditAssistance";
 import ISOThirdPartyAudits from "./Pages/Audit Assistance/ISOThirdPartyAudits";
 import ISOInternalAudits from "./Pages/Audit Assistance/ISOInternalAudits";
-import { landing as auditAssistance, internal as internalAudit, services as auditServices } from "./Pages/Audit Assistance/content.json";
+import PreQualificationAudit from "./Pages/Audit Assistance/PreQualificationAudit";
+import { landing as auditAssistance, internal as internalAudit, thirdParty as thirdPartyAudit, preQualification } from "./Pages/Audit Assistance/content.json";
 
 const BlogIndex = lazy(() => import("./Blog/BlogIndex"));
 const BlogArticle = lazy(() => import("./Blog/BlogArticle"));
@@ -206,10 +207,11 @@ function App() {
           {/* Audit Assistance */}
           <Route path={auditAssistance.path} element={<AuditAssistance />} />
           <Route path={internalAudit.path} element={<ISOInternalAudits />} />
-          <Route path={auditServices.thirdParty.link.to} element={<ISOThirdPartyAudits />} />
+          <Route path={thirdPartyAudit.path} element={<ISOThirdPartyAudits />} />
+          <Route path={preQualification.path} element={<PreQualificationAudit />} />
           <Route
             path="AuditAssistance/ISOThirdPartyAudits"
-            element={<Navigate to={auditServices.thirdParty.link.to} replace />}
+            element={<Navigate to={thirdPartyAudit.path} replace />}
           />
           <Route
             path="AuditAssistance/ISOInternalAudits"

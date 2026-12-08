@@ -21,7 +21,12 @@
       {
         "id": "management-systems",
         "title": "Management systems we support",
-        "body": "Quality (ISO 9001), environmental (ISO 14001), occupational health and safety (ISO 45001), food safety (ISO 22000), laboratory management (ISO/IEC 17025) and integrated management systems, according to the agreed audit scope."
+        "body": "Quality (ISO 9001), environmental (ISO 14001), occupational health and safety (ISO 45001), food safety (ISO 22000), laboratory management (ISO/IEC 17025) and integrated management systems, according to the agreed audit scope.",
+        "relatedServices": [
+          "isoConsultancy",
+          "vendorAssessment",
+          "laboratoryAccreditation"
+        ]
       },
       {
         "id": "audit-readiness-process",
@@ -94,7 +99,7 @@
       "body": "Prepare for customer, contractor and project qualification assessments by reviewing requirements, documentation and implementation evidence.",
       "link": {
         "text": "Learn more: Pre-Qualification Audit Assistance.",
-        "to": "/ContactUs"
+        "to": "/services/audit-assistance/pre-qualification-audit/"
       }
     }
   },
@@ -183,6 +188,173 @@
       }
     ],
     "enquiryTitle": "Request Internal Audit Assistance"
+  },
+  "thirdParty": {
+    "title": "ISO Third-Party Audit Assistance and Certification Readiness",
+    "tagline": "Prepare for external ISO audits with a clear understanding of your readiness.",
+    "intro": "GLOBAQ supports organizations in Saudi Arabia preparing for independent third-party certification audits and other external management system assessments. Our pre-assessment and readiness reviews help identify potential weaknesses, evaluate implementation evidence and focus corrective actions before the formal audit.",
+    "cta": "Request Third-Party Audit Assistance",
+    "path": "/services/audit-assistance/third-party-audit/",
+    "metaTitle": "ISO Third-Party Audit Preparation in Saudi Arabia | GLOBAQ",
+    "metaDescription": "Prepare for external ISO certification audits with GLOBAQ’s readiness reviews, pre-assessment audits and corrective action support.",
+    "targetKeywords": "ISO third-party audit preparation; certification audit preparation; audit readiness; ISO 9001 gap assessment; pre-assessment audit.",
+    "sections": [
+      {
+        "id": "prepare-for-external-audit",
+        "title": "Prepare before the formal assessment",
+        "body": "An external audit can reveal gaps that are not apparent during routine operations. GLOBAQ reviews your management system from an auditor’s perspective, helping your team understand applicable requirements and address areas that need attention. Support can be tailored to initial certification, surveillance or recertification preparation where applicable.",
+        "relatedServices": [
+          "isoConsultancy"
+        ]
+      },
+      {
+        "id": "third-party-audit-services",
+        "title": "What we provide",
+        "cards": [
+          {
+            "title": "Readiness assessment",
+            "body": "Evaluate current management system readiness against agreed audit criteria."
+          },
+          {
+            "title": "Documentation and implementation review",
+            "body": "Review relevant policies, procedures, records and evidence of operational controls."
+          },
+          {
+            "title": "Pre-assessment audit",
+            "body": "Conduct a structured review to identify gaps before the independent external assessment."
+          },
+          {
+            "title": "Corrective action support",
+            "body": "Help your team analyze findings, plan actions and organize supporting evidence."
+          },
+          {
+            "title": "Post-audit improvement",
+            "body": "Support review of external audit findings and follow-up activities within the agreed scope."
+          }
+        ]
+      },
+      {
+        "id": "third-party-audit-audience",
+        "title": "Who needs third-party audit preparation?",
+        "body": "Organizations pursuing management system certification, maintaining existing certification or preparing for an upcoming independent assessment. Support is tailored to the applicable standard, audit scope and current implementation status."
+      },
+      {
+        "id": "certification-readiness",
+        "title": "Certification readiness and FAQs",
+        "cards": [
+          {
+            "title": "Benefits of external audit preparation",
+            "body": "Identify potential weaknesses earlier, clarify evidence requirements, prioritize corrective actions and improve confidence before the formal assessment. A readiness review does not guarantee certification or eliminate all audit findings."
+          },
+          {
+            "title": "Our role in the certification process",
+            "body": "GLOBAQ provides consultancy and preparation support. The independent certification body conducts the formal certification audit and makes the certification decision. For accreditation assessments, the relevant accreditation body retains that responsibility."
+          }
+        ],
+        "faqTitle": "Frequently asked questions",
+        "faqs": [
+          {
+            "question": "What is a third-party ISO audit?",
+            "answer": "An assessment conducted by an independent external organization, such as a certification body, against defined requirements."
+          },
+          {
+            "question": "How do we prepare for an ISO certification audit?",
+            "answer": "Review applicable requirements, evaluate implementation, complete relevant internal audits and management reviews, and address identified gaps. GLOBAQ can assist with readiness assessment and action planning."
+          },
+          {
+            "question": "What happens if an audit identifies nonconformities?",
+            "answer": "The organization evaluates the findings, determines causes where required, implements corrective actions and submits evidence according to the external body’s requirements."
+          },
+          {
+            "question": "Can GLOBAQ assist after the certification audit?",
+            "answer": "Yes. Post-audit support can include findings review, corrective action planning and evidence review. Acceptance of closure remains with the relevant external body."
+          }
+        ]
+      }
+    ],
+    "enquiryTitle": "Request Third-Party Audit Assistance"
+  },
+  "preQualification": {
+    "title": "Pre-Qualification Audit Assistance in Saudi Arabia",
+    "tagline": "Prepare for customer, contractor and project qualification assessments.",
+    "intro": "GLOBAQ helps organizations prepare for pre-qualification audits and assessments by reviewing applicable customer, project and supply chain requirements. Our support helps suppliers and contractors identify readiness gaps, organize relevant evidence and plan corrective actions before formal qualification reviews.",
+    "cta": "Request Pre-Qualification Support",
+    "path": "/services/audit-assistance/pre-qualification-audit/",
+    "metaTitle": "Pre-Qualification Audit Assistance in Saudi Arabia | GLOBAQ",
+    "metaDescription": "Prepare for customer, vendor and contractor pre-qualification assessments with GLOBAQ’s requirement reviews, gap assessments and action planning.",
+    "targetKeywords": "Pre-qualification audit assistance; vendor prequalification; contractor prequalification; supplier qualification; customer qualification assessment.",
+    "sections": [
+      {
+        "id": "pre-qualification-readiness",
+        "title": "Strengthen readiness for business opportunities",
+        "body": "Pre-qualification assessments may influence whether an organization is eligible for a customer, project or supply chain opportunity. Requirements vary by buyer, contract and scope of work. GLOBAQ helps your team understand the applicable criteria and assess whether documented processes and actual practices meet those expectations."
+      },
+      {
+        "id": "pre-qualification-services",
+        "title": "What we provide",
+        "cards": [
+          {
+            "title": "Requirement review",
+            "body": "Review customer or project qualification criteria and clarify the agreed assessment scope."
+          },
+          {
+            "title": "Readiness and gap assessment",
+            "body": "Evaluate existing systems and identify areas requiring attention before formal review."
+          },
+          {
+            "title": "Documentation review",
+            "body": "Review relevant policies, procedures, qualification questionnaires and supporting records as applicable."
+          },
+          {
+            "title": "Implementation verification",
+            "body": "Sample evidence of operational practices and controls against agreed requirements."
+          },
+          {
+            "title": "Corrective action planning",
+            "body": "Prioritize identified gaps and help the team establish practical improvement actions."
+          }
+        ]
+      },
+      {
+        "id": "pre-qualification-audience",
+        "title": "Who can benefit?",
+        "body": "Suppliers, contractors, subcontractors and industrial organizations preparing for customer qualification, vendor prequalification or project-specific assessments. The engagement is tailored to the requirements supplied by the customer or project owner."
+      },
+      {
+        "id": "pre-qualification-outcomes",
+        "title": "Pre-qualification outcomes and FAQs",
+        "cards": [
+          {
+            "title": "Benefits of pre-qualification support",
+            "body": "Improve understanding of customer requirements, identify avoidable gaps, organize relevant evidence and prepare a focused corrective action plan. Qualification and approval decisions remain with the customer or project owner."
+          }
+        ],
+        "faqTitle": "Frequently asked questions",
+        "faqs": [
+          {
+            "question": "What is a pre-qualification audit?",
+            "answer": "An assessment used to evaluate an organization against defined customer, contractor or project requirements before eligibility or approval decisions."
+          },
+          {
+            "question": "What documents are reviewed during vendor prequalification?",
+            "answer": "Requirements vary. Reviews may cover qualification questionnaires, management system documentation, competency records and evidence of relevant operational controls, according to the specified criteria."
+          },
+          {
+            "question": "How can contractors prepare for a qualification assessment?",
+            "answer": "Obtain the applicable requirements, review documentation and implementation evidence, identify gaps and address corrective actions before the formal assessment."
+          },
+          {
+            "question": "Is pre-qualification assistance the same as a supplier audit?",
+            "answer": "No. Pre-qualification assistance helps the applicant prepare. A supplier audit evaluates a supplier on behalf of a buyer or other commissioning organization. See GLOBAQ’s Vendor Assessment service for independent supplier evaluation.",
+            "relatedLink": {
+              "text": "Vendor Assessment",
+              "to": "/services/management-system-audits-saudi-arabia/vendor-assessment/"
+            }
+          }
+        ]
+      }
+    ],
+    "enquiryTitle": "Request Pre-Qualification Support"
   },
   "enquiry": {
     "text": "Discuss your requirements with GLOBAQ.",

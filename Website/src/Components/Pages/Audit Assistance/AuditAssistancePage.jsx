@@ -1,6 +1,6 @@
 /* eslint-disable react/prop-types -- The page structure comes from the local content file. */
 import { Link } from "react-router-dom";
-import { FiArrowRight, FiArrowUpRight, FiCheckSquare, FiClipboard, FiGlobe, FiMail, FiPhone, FiShield } from "react-icons/fi";
+import { FiArrowUpRight, FiCheckSquare, FiClipboard, FiMail, FiShield } from "react-icons/fi";
 import SEO from "../../SEO";
 import PageSchema from "../../PageSchema";
 import AuditProcessDiagram from "../AuditProcessDiagram";
@@ -18,11 +18,11 @@ const textLink = "rounded-sm font-semibold text-orange-800 underline underline-o
 const tinted = "border-y border-orange-100 bg-gradient-to-br from-orange-50/70 via-white to-gray-50";
 const serviceIcons = [FiClipboard, FiShield, FiCheckSquare];
 const serviceCards = Object.values(auditServices);
-const relatedServices = [
-  { title: "ISO Consultancy", to: "/ISOConsultancy" },
-  { title: "Vendor Assessment", to: "/services/management-system-audits-saudi-arabia/vendor-assessment/" },
-  { title: "Laboratory Accreditation Support", to: "/LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess" },
-];
+const relatedServices = {
+  isoConsultancy: { title: "ISO Consultancy", to: "/ISOConsultancy" },
+  vendorAssessment: { title: "Vendor Assessment", to: "/services/management-system-audits-saudi-arabia/vendor-assessment/" },
+  laboratoryAccreditation: { title: "Laboratory Accreditation Support", to: "/LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess" },
+};
 const sectionLabels = {
   "audit-readiness": "Overview",
   "audit-assistance-services": "Services",
@@ -34,6 +34,14 @@ const sectionLabels = {
   "internal-audit-services": "What we provide",
   "who-can-benefit": "Who can benefit?",
   "internal-audit-outcomes": "Outcomes and FAQs",
+  "prepare-for-external-audit": "Overview",
+  "third-party-audit-services": "What we provide",
+  "third-party-audit-audience": "Who needs support?",
+  "certification-readiness": "Readiness and FAQs",
+  "pre-qualification-readiness": "Overview",
+  "pre-qualification-services": "What we provide",
+  "pre-qualification-audience": "Who can benefit?",
+  "pre-qualification-outcomes": "Outcomes and FAQs",
 };
 
 function trackAuditContact(service, method) {
@@ -94,36 +102,27 @@ function AuditFaqs({ faqs }) {
 }
 
 function AuditEnquiry({ title, service }) {
-  const contactLink = "group flex min-w-0 items-center gap-3 rounded-lg px-2 py-2 text-sm font-semibold text-orange-900 hover:bg-orange-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 motion-safe:transition-colors";
-  const contactIcon = "h-5 w-5 shrink-0 text-orange-700";
+  const button = "inline-flex min-h-11 max-w-full items-center justify-center gap-4 rounded-lg border border-orange-700 px-5 py-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700 motion-safe:transition motion-safe:hover:-translate-y-0.5";
 
   return (
-    <section id="request-audit-assistance" aria-labelledby="request-audit-assistance-title" className="scroll-mt-44 border-t border-orange-100 bg-orange-50/60 py-14 lg:py-20">
+    <section id="request-audit-assistance" aria-labelledby="request-audit-assistance-title" className="scroll-mt-44 border-t border-orange-100 bg-gradient-to-r from-orange-100 to-amber-100 py-12 lg:py-16">
       <div className={container}>
-        <div data-reveal className="grid overflow-hidden rounded-3xl border border-orange-200 bg-white shadow-xl shadow-orange-950/5 lg:grid-cols-[1.5fr_1fr]">
-          <div className="bg-gradient-to-br from-orange-100 via-orange-50 to-white p-6 sm:p-9 lg:p-12">
-            <span aria-hidden="true" className="mb-5 block h-1 w-14 rounded-full bg-orange-500" />
-            <h2 id="request-audit-assistance-title" className="text-3xl font-bold leading-tight tracking-tight text-gray-900 lg:text-4xl">{title}</h2>
-            <p className="mt-3 !mb-0 text-base sm:text-lg">{enquiry.text}</p>
-            <Link to={enquiryPath} className="group mt-6 inline-flex min-h-12 w-full items-center justify-center gap-4 rounded-lg border border-orange-700 bg-orange-700 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:border-orange-800 hover:bg-orange-800 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700 motion-safe:transition motion-safe:hover:-translate-y-0.5 sm:w-fit">
+        <h2 id="request-audit-assistance-title" data-reveal className="mb-7 max-w-4xl text-2xl font-bold leading-tight tracking-tight lg:text-3xl">{title}</h2>
+        <div data-reveal className="max-w-4xl">
+          <p>{enquiry.text}</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link to={enquiryPath} className={`${button} bg-orange-700 text-white hover:bg-orange-800 hover:shadow-md`}>
               {enquiry.linkText}
-              <FiArrowRight aria-hidden="true" className="h-5 w-5 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5" />
+              <FiArrowUpRight aria-hidden="true" className="h-5 w-5 shrink-0" />
             </Link>
+            <a href={`mailto:${enquiry.email}`} className={`${button} text-orange-800 hover:bg-orange-100`} onClick={() => trackAuditContact(service, "email")}>
+              <span className="wrap-anywhere">{enquiry.email}</span>
+              <FiMail aria-hidden="true" className="h-5 w-5 shrink-0" />
+            </a>
           </div>
-
-          <address aria-label="GLOBAQ contact details" className="grid content-center gap-2 border-t border-orange-100 p-5 not-italic sm:px-8 lg:border-t-0 lg:border-l lg:px-10">
-            <a href={`mailto:${enquiry.email}`} className={contactLink} onClick={() => trackAuditContact(service, "email")}>
-              <FiMail aria-hidden="true" className={contactIcon} />
-              <span className="wrap-anywhere group-hover:underline group-hover:underline-offset-4">{enquiry.email}</span>
-            </a>
-            <a href={`tel:${enquiry.phone.replaceAll(" ", "")}`} className={contactLink} onClick={() => trackAuditContact(service, "phone")}>
-              <FiPhone aria-hidden="true" className={contactIcon} />
-              <span className="wrap-anywhere group-hover:underline group-hover:underline-offset-4">{enquiry.phone}</span>
-            </a>
-            <Link to="/" className={contactLink}>
-              <FiGlobe aria-hidden="true" className={contactIcon} />
-              <span className="wrap-anywhere group-hover:underline group-hover:underline-offset-4">{enquiry.website}</span>
-            </Link>
+          <address aria-label="GLOBAQ contact details" className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm not-italic">
+            <a href={`tel:${enquiry.phone.replaceAll(" ", "")}`} className={textLink} onClick={() => trackAuditContact(service, "phone")}>{enquiry.phone}</a>
+            <Link to="/" className={textLink}>{enquiry.website}</Link>
           </address>
         </div>
       </div>
@@ -131,14 +130,15 @@ function AuditEnquiry({ title, service }) {
   );
 }
 
-export default function AuditAssistancePage({ content, image, service = "general" }) {
+export default function AuditAssistancePage({ content, image, service = "general", titleAccent }) {
   const pageRef = useServiceReveals();
   const pageUrl = `${siteUrl}${content.path}`;
   const services = content.sections.find(({ id }) => id === "audit-assistance-services");
+  const currentService = auditServices[service];
   const breadcrumbs = [
     { name: "Home", path: "/" },
-    ...(service === "internal" ? [{ name: "Audit Assistance", path: landing.path }] : []),
-    { name: service === "internal" ? auditServices.internal.title : "Audit Assistance", path: content.path },
+    ...(currentService ? [{ name: "Audit Assistance", path: landing.path }] : []),
+    { name: currentService?.title ?? "Audit Assistance", path: content.path },
   ];
 
   return (
@@ -162,6 +162,7 @@ export default function AuditAssistancePage({ content, image, service = "general
       }} />
       <ServiceHero
         title={content.title}
+        titleAccent={titleAccent}
         tagline={content.tagline}
         image={image}
         primaryAction={{ to: enquiryPath, label: content.cta }}
@@ -192,7 +193,7 @@ export default function AuditAssistancePage({ content, image, service = "general
         </ul>
       </nav>
 
-      {content.sections.map(({ id, title, body, cards, ordered, faqTitle, faqs }, index) => {
+      {content.sections.map(({ id, title, body, cards, ordered, faqTitle, faqs, relatedServices: related }, index) => {
         if (ordered) {
           return <AuditProcessDiagram key={id} id={id} title={title} steps={cards} renderStep={(step) => <p>{step.body}</p>} />;
         }
@@ -209,17 +210,20 @@ export default function AuditAssistancePage({ content, image, service = "general
             {id === services?.id && (
               <ServiceExplorer items={serviceCards} icons={serviceIcons} label={title} subheadings renderDetails={(service) => <AuditServiceDetails service={service} />} />
             )}
-            {id === "management-systems" && (
+            {related && (
               <nav aria-label="Related services" data-reveal className="mt-7">
                 <h3 className="mb-3 text-lg font-semibold text-gray-900">Related services</h3>
                 <ul className="flex flex-wrap gap-3">
-                  {relatedServices.map(({ title: label, to }) => (
-                    <li key={to}>
-                      <Link to={to} className="inline-flex items-center gap-2 rounded-lg border border-orange-200 bg-orange-50 px-4 py-2.5 text-sm font-semibold text-orange-900 hover:border-orange-400 hover:bg-orange-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700 motion-safe:transition-colors">
-                        {label}<FiArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" />
-                      </Link>
-                    </li>
-                  ))}
+                  {related.map((key) => {
+                    const { title: label, to } = relatedServices[key];
+                    return (
+                      <li key={key}>
+                        <Link to={to} className="inline-flex items-center gap-2 rounded-lg border border-orange-200 bg-orange-50 px-4 py-2.5 text-sm font-semibold text-orange-900 hover:border-orange-400 hover:bg-orange-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700 motion-safe:transition-colors">
+                          {label}<FiArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" />
+                        </Link>
+                      </li>
+                    );
+                  })}
                 </ul>
               </nav>
             )}

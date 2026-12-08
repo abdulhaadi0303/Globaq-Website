@@ -7,9 +7,8 @@ const button = "inline-flex items-center justify-center rounded-lg border px-5 p
 const primaryButton = `${button} border-orange-700 bg-orange-700 text-white hover:bg-orange-800`;
 const secondaryButton = `${button} border-orange-200 bg-white text-orange-800 hover:border-orange-400 hover:bg-orange-50`;
 
-export default function ServiceHero({ title, tagline, image, primaryAction, explore, breadcrumb, children }) {
-  const suffix = "in Saudi Arabia";
-  const accentStart = title.endsWith(suffix) ? title.length - suffix.length : title.length;
+export default function ServiceHero({ title, titleAccent = "in Saudi Arabia", tagline, image, primaryAction, explore, breadcrumb, children }) {
+  const accentStart = title.endsWith(titleAccent) ? title.length - titleAccent.length : title.length;
   const { mobileSrc, focus = "", ...photo } = image;
 
   return (

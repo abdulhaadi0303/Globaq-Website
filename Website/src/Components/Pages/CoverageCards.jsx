@@ -51,8 +51,9 @@ function CoverageFlipCard({ title, body }) {
 }
 
 export default function CoverageCards({ cards, subheadings = false }) {
+  const columns = subheadings && cards.length === 1 ? "max-w-2xl" : "sm:grid-cols-2 lg:grid-cols-3";
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className={`grid gap-4 ${columns}`}>
       {cards.map(({ title, body }, index) => {
         const card = <CoverageFlipCard title={title} body={body} />;
         return (

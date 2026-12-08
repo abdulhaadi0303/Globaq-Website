@@ -109,7 +109,6 @@ const dropdownData = [
     items: Object.values(auditServices).map(({ title, link }) => ({
       label: title,
       route: link.to,
-      trackCurrent: link.to.startsWith(auditAssistance.path),
     })),
   },
 ];

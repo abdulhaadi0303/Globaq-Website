@@ -18,8 +18,7 @@ function matchesRoute(pathname, route, end = false) {
   return matchPath({ path, end: end || path === "/" }, pathname) !== null;
 }
 
-export function getNavigationCurrent(pathname, { route, activeRoutes = [], items = [], subItems = [], trackCurrent = true }) {
-  if (!trackCurrent) return;
+export function getNavigationCurrent(pathname, { route, activeRoutes = [], items = [], subItems = [] }) {
   if (matchesRoute(pathname, route, true)) return "page";
 
   if (

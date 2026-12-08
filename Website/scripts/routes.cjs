@@ -9,7 +9,7 @@
  * should appear in the sitemap.
  */
 const blogPosts = require('../src/Components/Blog/posts.json');
-const { landing: auditAssistance, internal: internalAudit, services: auditServices } = require('../src/Components/Pages/Audit Assistance/content.json');
+const { landing: auditAssistance, internal: internalAudit, thirdParty: thirdPartyAudit, preQualification } = require('../src/Components/Pages/Audit Assistance/content.json');
 
 module.exports = [
   { path: '/', priority: 1.0 },
@@ -56,8 +56,9 @@ module.exports = [
 
   { path: '/ISOConsultancy', priority: 0.8 },
 
-  { path: auditServices.thirdParty.link.to, priority: 0.7 },
+  { path: thirdPartyAudit.path, priority: 0.7 },
   { path: internalAudit.path, priority: 0.7 },
+  { path: preQualification.path, priority: 0.7 },
   // Keep static entry points for links to the previous Audit Assistance URLs.
   { path: '/AuditAssistance/ISOThirdPartyAudits', noindex: true },
   { path: '/AuditAssistance/ISOInternalAudits', noindex: true },
