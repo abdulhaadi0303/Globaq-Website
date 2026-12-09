@@ -19,30 +19,35 @@
           "id": "iso-9001",
           "title": "Quality Management System",
           "standard": "ISO 9001",
+          "detailPath": "/services/iso-9001-consultancy/",
           "description": "Improve process consistency, customer satisfaction and quality performance. Our consultancy supports QMS gap assessment, process mapping and quality objectives, risk and opportunity management, operational controls, internal audit and certification readiness."
         },
         {
           "id": "iso-45001",
           "title": "Occupational Health and Safety",
           "standard": "ISO 45001",
+          "detailPath": "/services/iso-45001-consultancy/",
           "description": "Build safer workplaces through systematic hazard and risk control. Our consultancy supports OH&S gap assessment, hazard identification and risk assessment, worker participation, incident management, internal audit and certification readiness."
         },
         {
           "id": "iso-14001",
           "title": "Environmental Management System",
           "standard": "ISO 14001",
+          "detailPath": "/services/iso-14001-consultancy/",
           "description": "Manage environmental impacts and improve environmental performance. Our consultancy supports environmental aspects and impacts, compliance obligations, objectives and operational controls, monitoring, internal audit and certification readiness."
         },
         {
           "id": "iso-22000",
           "title": "Food Safety Management System",
           "standard": "ISO 22000",
+          "detailPath": "/services/iso-22000-consultancy/",
           "description": "Strengthen food safety controls across the food supply chain. Our consultancy supports food safety gap assessment, hazard analysis and HACCP, prerequisite programmes, monitoring and verification, certification readiness."
         },
         {
           "id": "iso-13053",
           "title": "Six Sigma and Process Improvement",
           "standard": "ISO 13053-1 / ISO 13053-2",
+          "detailPath": "/services/iso-13053-consultancy/",
           "description": "Reduce process variation and improve performance using data-driven methods. Our consultancy supports ISO 13053-1 DMAIC methodology, ISO 13053-2 tools and techniques, project selection, measurement and root cause analysis, improvement and control plans."
         }
       ]

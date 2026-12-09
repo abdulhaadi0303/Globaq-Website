@@ -50,8 +50,8 @@ function CoverageFlipCard({ title, body }) {
   );
 }
 
-export default function CoverageCards({ cards, subheadings = false }) {
-  const columns = subheadings && cards.length === 1 ? "max-w-2xl" : "sm:grid-cols-2 lg:grid-cols-3";
+export default function CoverageCards({ cards, subheadings = false, columnClasses = "sm:grid-cols-2 lg:grid-cols-3" }) {
+  const columns = subheadings && cards.length === 1 ? "max-w-2xl" : columnClasses;
   return (
     <ul className={`grid gap-4 ${columns}`}>
       {cards.map(({ title, body }, index) => {

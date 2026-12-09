@@ -61,10 +61,10 @@ const dropdownData = [
     grouped: true,
     items: isoConsultancy.groups.flatMap((group) => group.subgroups ?? [group]).map(({ title, services }) => ({
       label: title,
-      subItems: services.map(({ id, title: serviceTitle, standard }) => ({
+      subItems: services.map(({ id, title: serviceTitle, standard, detailPath }) => ({
         label: serviceTitle,
         standard,
-        route: `${isoConsultancy.path}#${id}`,
+        route: detailPath ?? `${isoConsultancy.path}#${id}`,
       })),
     })),
   },

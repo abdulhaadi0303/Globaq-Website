@@ -11,6 +11,10 @@
 const blogPosts = require('../src/Components/Blog/posts.json');
 const { landing: auditAssistance, internal: internalAudit, thirdParty: thirdPartyAudit, preQualification } = require('../src/Components/Pages/Audit Assistance/content.json');
 const isoConsultancy = require('../src/Components/Pages/ISOConsultancy/content.json');
+const consultancyDetailRoutes = isoConsultancy.groups
+  .flatMap(({ services, subgroups }) => services ?? subgroups.flatMap((group) => group.services))
+  .filter(({ detailPath }) => detailPath)
+  .map(({ detailPath }) => ({ path: detailPath, priority: 0.8 }));
 
 module.exports = [
   { path: '/', priority: 1.0 },
@@ -30,6 +34,7 @@ module.exports = [
   { path: auditAssistance.path, priority: 0.9 },
   { path: '/services/laboratory-management-services', priority: 0.9 },
   { path: isoConsultancy.path, priority: 0.9 },
+  ...consultancyDetailRoutes,
   { path: '/services/ccc-consultancy', priority: 0.7 },
   { path: '/services/ai-solutions', priority: 0.7 },
   { path: '/services/erp-solutions', priority: 0.7 },

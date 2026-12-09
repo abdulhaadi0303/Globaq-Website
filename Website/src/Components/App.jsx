@@ -41,7 +41,9 @@ import ImplementationTraining from "./Pages/Training/Other/ImplementationTrainin
 
 // ISO Consultancy
 import ISOConsultancy from "./Pages/ISOConsultancy/ISOConsultancy.jsx";
+import ISOConsultancyDetail from "./Pages/ISOConsultancy/ISOConsultancyDetail.jsx";
 import isoConsultancy from "./Pages/ISOConsultancy/content.json";
+import { consultancyServices } from "./Pages/ISOConsultancy/consultancyLinks";
 
 // Laboratory Services
 import Consultancy from "./Pages/Laboratory Quality Management System Services/Consultancy.jsx";
@@ -60,6 +62,7 @@ import { landing as auditAssistance, internal as internalAudit, thirdParty as th
 
 const BlogIndex = lazy(() => import("./Blog/BlogIndex"));
 const BlogArticle = lazy(() => import("./Blog/BlogArticle"));
+const consultancyDetailPages = consultancyServices.filter(({ detailPath }) => detailPath);
 
 function Layout() {
   const layoutRef = useRef(null);
@@ -197,6 +200,13 @@ function App() {
 
           {/* ISO Consultancy */}
           <Route path={isoConsultancy.path} element={<ISOConsultancy />} />
+          {consultancyDetailPages.map((service) => (
+            <Route
+              key={service.id}
+              path={service.detailPath}
+              element={<ISOConsultancyDetail key={service.id} service={service} />}
+            />
+          ))}
           <Route path="/ISOConsultancy" element={<Navigate to={isoConsultancy.path} replace />} />
 
           {/* Audit Assistance */}

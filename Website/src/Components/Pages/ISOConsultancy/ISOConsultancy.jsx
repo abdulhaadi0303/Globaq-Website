@@ -6,6 +6,7 @@ import PageSchema from "../../PageSchema";
 import ServiceHero from "../ServiceHero";
 import ServiceSection from "../ServiceSection";
 import useServiceReveals from "../useServiceReveals";
+import { getConsultancyEnquiryHref } from "./consultancyLinks";
 import content from "./content.json";
 
 const siteUrl = "https://globaqksa.com";
@@ -15,9 +16,8 @@ const focus = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visi
 const textLink = `font-semibold text-orange-800 underline-offset-4 hover:underline ${focus}`;
 const photoFrame = "group relative overflow-hidden rounded-2xl border border-orange-100 bg-orange-50 shadow-lg shadow-orange-950/10";
 const photoMotion = "block w-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out motion-safe:group-hover:scale-[1.04]";
-const contactLink = (subject) => `/ContactUs?${new URLSearchParams({ enquiry: subject })}#enquiry-form`;
-const consultation = contactLink("ISO consultancy consultation");
-const quote = contactLink("ISO consultancy quote");
+const consultation = getConsultancyEnquiryHref("ISO consultancy consultation");
+const quote = getConsultancyEnquiryHref("ISO consultancy quote");
 
 const pageSchema = {
   "@context": "https://schema.org",
@@ -49,8 +49,9 @@ const pageSchema = {
 };
 
 function ServiceCard({ service, delay }) {
-  const { id, standard, title, description, link } = service;
+  const { id, standard, title, description, link, detailPath } = service;
   const subject = [standard, title].filter(Boolean).join(" ");
+  const details = detailPath ? { to: detailPath, title: "Learn More" } : link;
 
   return (
     <li
@@ -63,15 +64,27 @@ function ServiceCard({ service, delay }) {
         {title}
       </h4>
       <p className="mt-3 text-sm leading-relaxed text-gray-700">{description}</p>
-      <div className="mt-auto pt-5">
-        <Link
-          to={link?.to ?? contactLink(subject)}
-          aria-label={link ? undefined : `Enquire about ${subject}`}
-          className={`inline-flex min-h-11 items-center gap-2 text-sm ${textLink}`}
-        >
-          {link?.title ?? "Enquire"}
-          <FiArrowRight aria-hidden="true" className="h-4 w-4 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-1 motion-safe:group-focus-within:translate-x-1" />
-        </Link>
+      <div className="mt-auto flex flex-wrap gap-2 pt-5">
+        {details && (
+          <Link
+            to={details.to}
+            aria-label={detailPath ? `Learn More about ${subject}` : undefined}
+            className={`inline-flex min-h-11 items-center gap-2 text-sm ${detailPath ? `rounded-lg bg-orange-700 px-3 font-semibold text-white hover:bg-orange-800 ${focus}` : textLink}`}
+          >
+            {details.title}
+            <FiArrowRight aria-hidden="true" className="h-4 w-4 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5" />
+          </Link>
+        )}
+        {(detailPath || !link) && (
+          <Link
+            to={getConsultancyEnquiryHref(subject)}
+            aria-label={`Enquire about ${subject}`}
+            className={`inline-flex min-h-11 items-center gap-2 text-sm ${textLink} ${detailPath ? "rounded-lg border border-orange-200 bg-white px-3 hover:bg-orange-50" : ""}`}
+          >
+            Enquire
+            {!detailPath && <FiArrowRight aria-hidden="true" className="h-4 w-4 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-1" />}
+          </Link>
+        )}
       </div>
     </li>
   );
