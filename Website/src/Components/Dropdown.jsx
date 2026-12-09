@@ -6,37 +6,61 @@ import { getNavigationCurrent, getNavigationHref, headerLinks } from "./navigati
 
 const activeLinkStyle = "[&[aria-current]]:text-orange-700";
 
-function Dropdown({ title, items, route, current }) {
+function Dropdown({ title, items, route, current, grouped = false }) {
   const [isOpen, setIsOpen] = useState(false);
-  const closeTimer = useRef(null);
+  const hoverTimer = useRef(null);
+  const toggleRef = useRef(null);
   const menuId = useId();
   const hasInlineSubmenus = items?.some((item) => item.inlineSubmenu);
 
-  useEffect(() => () => clearTimeout(closeTimer.current), []);
+  useEffect(() => () => clearTimeout(hoverTimer.current), []);
+
+  const closeMenu = () => {
+    clearTimeout(hoverTimer.current);
+    setIsOpen(false);
+  };
 
   const handleMouseEnter = () => {
-    clearTimeout(closeTimer.current);
+    clearTimeout(hoverTimer.current);
+    if (grouped) {
+      hoverTimer.current = setTimeout(() => setIsOpen(true), 120);
+      return;
+    }
     setIsOpen(true);
   };
 
   const handleMouseLeave = (event) => {
     const dropdown = event.currentTarget;
-    clearTimeout(closeTimer.current);
-    closeTimer.current = setTimeout(() => {
+    clearTimeout(hoverTimer.current);
+    hoverTimer.current = setTimeout(() => {
       if (!dropdown.contains(document.activeElement)) setIsOpen(false);
     }, 150);
   };
 
   const handleToggle = () => {
-    clearTimeout(closeTimer.current);
+    clearTimeout(hoverTimer.current);
     setIsOpen((open) => !open);
   };
 
   const handleBlur = (event) => {
-    if (!event.currentTarget.contains(event.relatedTarget)) setIsOpen(false);
+    if (!event.currentTarget.contains(event.relatedTarget)) closeMenu();
+  };
+
+  const handleKeyDown = (event) => {
+    if (event.key !== "Escape" || !isOpen) return;
+    event.stopPropagation();
+    closeMenu();
+    toggleRef.current?.focus();
   };
 
   if (!items || items.length === 0) return null;
+
+  let panelClass = "mt-1 min-w-[250px] py-2";
+  if (grouped) {
+    panelClass = "w-[54rem] max-w-[calc(100vw-24rem)] max-h-[calc(100dvh-var(--site-header-height,120px)-1rem)] overflow-y-auto overscroll-contain";
+  } else if (hasInlineSubmenus) {
+    panelClass += " max-h-[70vh] w-72 overflow-y-auto overscroll-contain";
+  }
 
   return (
     <div
@@ -44,6 +68,7 @@ function Dropdown({ title, items, route, current }) {
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
       onBlur={handleBlur}
+      onKeyDown={grouped ? handleKeyDown : undefined}
     >
       <div className="cursor-pointer text-base font-bold text-gray-800 hover:text-orange-500 transition duration-300 flex items-center">
         {route && (
@@ -51,12 +76,13 @@ function Dropdown({ title, items, route, current }) {
             to={getNavigationHref(route)}
             aria-current={current}
             className={activeLinkStyle}
-            onClick={() => setIsOpen(false)}
+            onClick={closeMenu}
           >
             {title}
           </Link>
         )}
         <button
+          ref={toggleRef}
           type="button"
           className={`flex items-center gap-1 text-left rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-orange-500 ${route ? "ml-1 p-1" : activeLinkStyle}`}
           aria-label={route ? `Toggle ${title} menu` : undefined}
@@ -73,27 +99,53 @@ function Dropdown({ title, items, route, current }) {
       {isOpen && (
         <div
           id={menuId}
-          className={`absolute top-full left-0 mt-1 bg-white shadow-xl rounded-lg min-w-[250px] z-[9999] py-2 border border-gray-300 ${hasInlineSubmenus ? "max-h-[70vh] w-72 overflow-y-auto overscroll-contain" : ""}`}
+          className={`absolute top-full left-0 z-[9999] rounded-lg border border-gray-300 bg-white shadow-xl ${panelClass}`}
         >
-          {items.map((item, index) =>
+          {grouped ? <GroupedDropdownItems groups={items} onNavigate={closeMenu} /> : items.map((item, index) =>
             item.inlineSubmenu ? (
               <InlineDropdownItem
                 key={item.label}
                 item={item}
-                onNavigate={() => setIsOpen(false)}
+                onNavigate={closeMenu}
                 isLast={index === items.length - 1}
               />
             ) : (
               <DropdownItem
                 key={index}
                 item={item}
-                onNavigate={() => setIsOpen(false)}
+                onNavigate={closeMenu}
                 isLast={index === items.length - 1}
               />
             )
           )}
         </div>
       )}
+    </div>
+  );
+}
+
+function GroupedDropdownItems({ groups, onNavigate }) {
+  return (
+    <div className="grid grid-cols-3 gap-3 p-3">
+      {groups.map(({ label, subItems }) => (
+        <div key={label} className="min-w-0 rounded-lg border border-orange-100 bg-orange-50/50 p-2">
+          <p className="px-2 pb-2 pt-1 text-sm font-bold leading-snug text-orange-900">{label}</p>
+          <ul aria-label={label} className="space-y-0.5">
+            {subItems.map(({ label: service, standard, route }) => (
+              <li key={route}>
+                <Link
+                  to={getNavigationHref(route)}
+                  onClick={onNavigate}
+                  className="block rounded-md px-2 py-1.5 text-sm leading-snug text-gray-800 hover:bg-orange-100 hover:text-orange-950 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600"
+                >
+                  {standard && <span className="block font-semibold">{standard}</span>}
+                  {service}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   );
 }

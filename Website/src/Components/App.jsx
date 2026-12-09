@@ -41,6 +41,7 @@ import ImplementationTraining from "./Pages/Training/Other/ImplementationTrainin
 
 // ISO Consultancy
 import ISOConsultancy from "./Pages/ISOConsultancy/ISOConsultancy.jsx";
+import isoConsultancy from "./Pages/ISOConsultancy/content.json";
 
 // Laboratory Services
 import Consultancy from "./Pages/Laboratory Quality Management System Services/Consultancy.jsx";
@@ -121,10 +122,6 @@ function App() {
             element={<ServicesPage />}
           />
           <Route
-            path="/services/iso-consultancy"
-            element={<ServicesPage />}
-          />
-          <Route
             path="/services/ccc-consultancy"
             element={<ServicesPage />}
           />
@@ -199,10 +196,8 @@ function App() {
           />
 
           {/* ISO Consultancy */}
-          <Route
-            path="ISOConsultancy"
-            element={<ISOConsultancy />}
-          />
+          <Route path={isoConsultancy.path} element={<ISOConsultancy />} />
+          <Route path="/ISOConsultancy" element={<Navigate to={isoConsultancy.path} replace />} />
 
           {/* Audit Assistance */}
           <Route path={auditAssistance.path} element={<AuditAssistance />} />

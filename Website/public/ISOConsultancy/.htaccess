@@ -1,0 +1,4 @@
+# This rule lives in the legacy route directory so the site's root configuration stays separate.
+Redirect 301 /ISOConsultancy/index.html /services/iso-consultancy
+Redirect 301 /ISOConsultancy/ /services/iso-consultancy
+Redirect 301 /ISOConsultancy /services/iso-consultancy

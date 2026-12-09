@@ -10,6 +10,7 @@
  */
 const blogPosts = require('../src/Components/Blog/posts.json');
 const { landing: auditAssistance, internal: internalAudit, thirdParty: thirdPartyAudit, preQualification } = require('../src/Components/Pages/Audit Assistance/content.json');
+const isoConsultancy = require('../src/Components/Pages/ISOConsultancy/content.json');
 
 module.exports = [
   { path: '/', priority: 1.0 },
@@ -28,7 +29,7 @@ module.exports = [
   { path: '/services/trainings/', priority: 0.9 },
   { path: auditAssistance.path, priority: 0.9 },
   { path: '/services/laboratory-management-services', priority: 0.9 },
-  { path: '/services/iso-consultancy', priority: 0.9 },
+  { path: isoConsultancy.path, priority: 0.9 },
   { path: '/services/ccc-consultancy', priority: 0.7 },
   { path: '/services/ai-solutions', priority: 0.7 },
   { path: '/services/erp-solutions', priority: 0.7 },
@@ -54,7 +55,8 @@ module.exports = [
   { path: '/services/trainings/implementation-training/', priority: 0.7 },
   { path: '/Trainings/OtherTrainings', priority: 0.6 },
 
-  { path: '/ISOConsultancy', priority: 0.8 },
+  // Keep a static entry point for links to the previous ISO Consultancy URL.
+  { path: '/ISOConsultancy', noindex: true },
 
   { path: thirdPartyAudit.path, priority: 0.7 },
   { path: internalAudit.path, priority: 0.7 },

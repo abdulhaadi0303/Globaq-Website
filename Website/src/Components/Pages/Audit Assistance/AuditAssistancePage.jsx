@@ -10,6 +10,7 @@ import ServiceHero from "../ServiceHero";
 import ServiceSection from "../ServiceSection";
 import useServiceReveals from "../useServiceReveals";
 import { enquiry, landing, services as auditServices } from "./content.json";
+import isoConsultancy from "../ISOConsultancy/content.json";
 
 const siteUrl = "https://globaqksa.com";
 const enquiryPath = "/ContactUs";
@@ -19,7 +20,7 @@ const tinted = "border-y border-orange-100 bg-gradient-to-br from-orange-50/70 v
 const serviceIcons = [FiClipboard, FiShield, FiCheckSquare];
 const serviceCards = Object.values(auditServices);
 const relatedServices = {
-  isoConsultancy: { title: "ISO Consultancy", to: "/ISOConsultancy" },
+  isoConsultancy: { title: "ISO Consultancy", to: isoConsultancy.path },
   vendorAssessment: { title: "Vendor Assessment", to: "/services/management-system-audits-saudi-arabia/vendor-assessment/" },
   laboratoryAccreditation: { title: "Laboratory Accreditation Support", to: "/LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess" },
 };

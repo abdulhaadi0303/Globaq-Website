@@ -99,6 +99,19 @@
   color: var(--white);
 }
 
+.mobile-menu nav .mobile-grouped-links a {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.mobile-menu nav .mobile-grouped-links a:focus-visible {
+  outline: 2px solid #ffc18f;
+  outline-offset: -2px;
+}
+
 /* Dropdown Menu */
 .mobile-dropdown {
   color: var(--white);

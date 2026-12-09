@@ -1,10 +1,13 @@
 import React, { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 
 import contactimg from '../assets/contact.webp';
 import SEO from './SEO';
 import PageSchema from './PageSchema';
 
 const ContactForm = () => {
+  const [searchParams] = useSearchParams();
+  const enquiry = searchParams.get('enquiry')?.trim();
   const [formData, setFormData] = useState({
     firstName: '',
     lastName: '',
@@ -12,7 +15,7 @@ const ContactForm = () => {
     country: '',
     city: '',
     company: '',
-    message: '',
+    message: enquiry ? `I would like to enquire about ${enquiry}.` : '',
   });
 
   const [submissionStatus, setSubmissionStatus] = useState(null);
@@ -135,7 +138,7 @@ const ContactForm = () => {
         </div>
 
         {/* Form Container */}
-        <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-2xl border border-white/20 overflow-hidden animate-fade-in-up">
+        <div id="enquiry-form" className="scroll-mt-[calc(var(--site-header-height,80px)+1rem)] bg-white/80 backdrop-blur-sm rounded-2xl shadow-2xl border border-white/20 overflow-hidden animate-fade-in-up">
           <div className="p-8">
             {/* Status Messages */}
             {submissionStatus === 'success' && (

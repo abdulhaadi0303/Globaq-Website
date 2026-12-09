@@ -1,5 +1,6 @@
 /* eslint-disable react/prop-types -- Menu data and internal handlers are supplied by this navigation module. */
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { FiChevronDown } from "react-icons/fi";
 import "./styles/MobileMenu.css";
 import { useState } from "react";
 import dropdownData from "./data.jsx";
@@ -16,7 +17,32 @@ const unstyledButton = {
   width: "100%",
 };
 
-function MobileDropdown({ title, items, route, current, closeMenu }) {
+function MobileGroupedItems({ groups, closeMenu }) {
+  return (
+    <div className="ml-2 grid gap-2 border-l border-white/20 pb-2 pl-3">
+      {groups.map(({ label, subItems }) => (
+        <details key={label} className="group rounded-lg border border-white/15 bg-white/5">
+          <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm font-semibold leading-snug text-orange-100 marker:content-none focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-orange-400 [&::-webkit-details-marker]:hidden">
+            {label}
+            <FiChevronDown aria-hidden="true" className="h-4 w-4 shrink-0 group-open:rotate-180 motion-safe:transition-transform" />
+          </summary>
+          <ul className="mobile-grouped-links border-t border-white/10 px-2 py-1">
+            {subItems.map(({ label: service, standard, route }) => (
+              <li key={route}>
+                <Link to={getNavigationHref(route)} onClick={closeMenu}>
+                  {standard && <span className="block font-semibold">{standard}</span>}
+                  {service}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </div>
+  );
+}
+
+function MobileDropdown({ title, items, route, current, closeMenu, grouped = false }) {
   const [isOpen, setIsOpen] = useState(false);
   const navigate = useNavigate();
 
@@ -28,7 +54,7 @@ function MobileDropdown({ title, items, route, current, closeMenu }) {
   };
 
   return (
-    <div className="mobile-dropdown">
+    <div className={grouped ? "mobile-dropdown w-full min-w-0" : "mobile-dropdown"}>
       {route ? (
         <div className="mobile-dropdown-title" style={{ gap: "12px" }}>
           <Link
@@ -71,7 +97,7 @@ function MobileDropdown({ title, items, route, current, closeMenu }) {
 
       {isOpen && (
         <div className="mobile-dropdown-content">
-          {items.map((item, index) => (
+          {grouped ? <MobileGroupedItems groups={items} closeMenu={closeMenu} /> : items.map((item, index) => (
             <div key={index} className="mobile-dropdown-item">
               {item.subItems ? (
                 <MobileDropdown

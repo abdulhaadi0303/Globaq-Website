@@ -1,0 +1,338 @@
+{
+  "path": "/services/iso-consultancy",
+  "title": "ISO Consultancy Services in Saudi Arabia",
+  "metaTitle": "ISO Consultancy Services in Saudi Arabia | GLOBAQ",
+  "metaDescription": "ISO consultancy in Saudi Arabia for quality, safety, AI, energy, sustainability, carbon management and certification readiness. Contact GLOBAQ.",
+  "tagline": "Strengthen compliance. Improve performance. Build a sustainable future.",
+  "intro": "GLOBAQ provides professional ISO consultancy services in Saudi Arabia, helping organizations implement effective management systems, address compliance requirements and prepare for certification and accreditation where applicable. Our solutions cover quality, safety, risk, AI governance, energy, sustainability, climate change and conformity assessment.",
+  "overview": {
+    "title": "Your trusted ISO consultancy partner in Saudi Arabia",
+    "body": "Global Quality Specialists Company Limited (GLOBAQ), based in Al Khobar, translates international standards into practical business processes. From gap assessment and system development to implementation, training and audit readiness, our approach is tailored to your operations and objectives: Simple, Effective and Timely (SET)."
+  },
+  "groups": [
+    {
+      "id": "core-management-systems",
+      "title": "Core management systems and process improvement",
+      "jumpLabel": "Core management systems",
+      "services": [
+        {
+          "id": "iso-9001",
+          "title": "Quality Management System",
+          "standard": "ISO 9001",
+          "description": "Improve process consistency, customer satisfaction and quality performance. Our consultancy supports QMS gap assessment, process mapping and quality objectives, risk and opportunity management, operational controls, internal audit and certification readiness."
+        },
+        {
+          "id": "iso-45001",
+          "title": "Occupational Health and Safety",
+          "standard": "ISO 45001",
+          "description": "Build safer workplaces through systematic hazard and risk control. Our consultancy supports OH&S gap assessment, hazard identification and risk assessment, worker participation, incident management, internal audit and certification readiness."
+        },
+        {
+          "id": "iso-14001",
+          "title": "Environmental Management System",
+          "standard": "ISO 14001",
+          "description": "Manage environmental impacts and improve environmental performance. Our consultancy supports environmental aspects and impacts, compliance obligations, objectives and operational controls, monitoring, internal audit and certification readiness."
+        },
+        {
+          "id": "iso-22000",
+          "title": "Food Safety Management System",
+          "standard": "ISO 22000",
+          "description": "Strengthen food safety controls across the food supply chain. Our consultancy supports food safety gap assessment, hazard analysis and HACCP, prerequisite programmes, monitoring and verification, certification readiness."
+        },
+        {
+          "id": "iso-13053",
+          "title": "Six Sigma and Process Improvement",
+          "standard": "ISO 13053-1 / ISO 13053-2",
+          "description": "Reduce process variation and improve performance using data-driven methods. Our consultancy supports ISO 13053-1 DMAIC methodology, ISO 13053-2 tools and techniques, project selection, measurement and root cause analysis, improvement and control plans."
+        }
+      ]
+    },
+    {
+      "id": "risk-and-governance",
+      "title": "Risk and governance",
+      "jumpLabel": "Risk and governance",
+      "services": [
+        {
+          "id": "iso-31000",
+          "title": "Risk Management",
+          "standard": "ISO 31000",
+          "description": "Integrate risk-based thinking into strategic and operational decisions. Our consultancy supports risk framework review, risk criteria, identification and analysis, treatment planning, monitoring and reporting."
+        },
+        {
+          "id": "iso-42001",
+          "title": "Artificial Intelligence Management System",
+          "standard": "ISO/IEC 42001",
+          "description": "Establish responsible AI governance and manage AI-related risks. Our consultancy supports AI system inventory and scope, AI risk and impact assessment, governance roles and policies, lifecycle controls, monitoring and certification readiness."
+        },
+        {
+          "id": "iso-39001",
+          "title": "Road Traffic Safety Management System",
+          "standard": "ISO 39001",
+          "description": "Strengthen road traffic safety and fleet risk management. Our consultancy supports road traffic safety gap assessment, exposure and risk factors, safety objectives, operational controls, incident review and audit readiness."
+        }
+      ]
+    },
+    {
+      "id": "energy-and-assets",
+      "title": "Energy and assets",
+      "jumpLabel": "Energy and assets",
+      "services": [
+        {
+          "id": "iso-50001",
+          "title": "Energy Management System",
+          "standard": "ISO 50001",
+          "description": "Improve energy performance and identify energy efficiency opportunities. Our consultancy supports energy review, significant energy uses, energy baselines and indicators, energy objectives and action plans, monitoring and certification readiness."
+        },
+        {
+          "id": "iso-55001",
+          "title": "Asset Management System",
+          "standard": "ISO 55001",
+          "description": "Align asset lifecycle decisions, performance and organizational objectives. Our consultancy supports asset management gap assessment, objectives and strategic asset management planning, lifecycle planning, risk and performance controls, audit readiness."
+        }
+      ]
+    },
+    {
+      "id": "sustainability-and-climate",
+      "title": "Sustainability and climate",
+      "jumpLabel": "Sustainability and climate",
+      "subgroups": [
+        {
+          "title": "Sustainability and circular economy",
+          "services": [
+            {
+              "id": "iso-26000",
+              "title": "Social Responsibility",
+              "standard": "ISO 26000",
+              "description": "Embed responsible business practices and stakeholder engagement. Our consultancy supports social responsibility review, stakeholder mapping, human rights and labour practices, ethical conduct and environmental responsibility, action planning."
+            },
+            {
+              "id": "iso-20121",
+              "title": "Event Sustainability Management System",
+              "standard": "ISO 20121",
+              "description": "Integrate sustainability into event planning and delivery. Our consultancy supports event sustainability gap assessment, stakeholder needs, environmental, social and economic issues, supplier controls, performance evaluation and certification readiness."
+            },
+            {
+              "id": "iso-59004",
+              "title": "Circular Economy Principles and Implementation",
+              "standard": "ISO 59004",
+              "description": "Apply circular economy principles to strategy and operations. Our consultancy supports current-state assessment, resource flow review, circular economy principles, opportunity prioritization, implementation roadmap."
+            },
+            {
+              "id": "iso-59010",
+              "title": "Circular Economy Transition",
+              "standard": "ISO 59010",
+              "description": "Transition toward circular business models and value networks. Our consultancy supports business model assessment, value network mapping, circular opportunities, transition action planning, performance monitoring."
+            },
+            {
+              "id": "iso-59020",
+              "title": "Circularity Performance Measurement",
+              "standard": "ISO 59020",
+              "description": "Measure circularity performance and identify improvement opportunities. Our consultancy supports measurement boundaries, indicator selection, data quality review, measurement and reporting, improvement planning."
+            }
+          ]
+        },
+        {
+          "title": "Climate and carbon",
+          "services": [
+            {
+              "id": "iso-14064",
+              "title": "Greenhouse Gas Management",
+              "standard": "ISO 14064",
+              "description": "Develop credible greenhouse gas inventories and emissions reduction project accounting. Our consultancy supports organizational boundaries and GHG inventory under ISO 14064-1, emissions data and calculation methods, ISO 14064-2 project accounting, reporting and verification readiness."
+            },
+            {
+              "id": "iso-14090",
+              "title": "Climate Change Adaptation",
+              "standard": "ISO 14090",
+              "description": "Build resilience to current and future climate impacts. Our consultancy supports climate context review, vulnerability and risk assessment using ISO 14091 where relevant, adaptation priorities, implementation planning, monitoring."
+            },
+            {
+              "id": "iso-14068",
+              "title": "Carbon Neutrality",
+              "standard": "ISO 14068",
+              "description": "Develop a credible approach to carbon neutrality and transparent reporting. Our consultancy supports carbon footprint boundary review, emissions reduction priorities, carbon neutrality management planning, residual emissions and appropriate credits, reporting evidence."
+            },
+            {
+              "id": "iwa-42",
+              "title": "Net Zero Guidelines",
+              "standard": "IWA 42",
+              "description": "Develop a structured pathway toward net zero greenhouse gas emissions. Our consultancy supports net zero commitment and scope, emissions baseline, interim and long-term targets, reduction roadmap, progress monitoring."
+            },
+            {
+              "id": "climate-transition-planning",
+              "title": "Climate Change Mitigation and Transition Planning",
+              "description": "Translate climate commitments into coordinated decarbonization actions. Our consultancy supports transition risk and opportunity review, decarbonization options, implementation milestones, responsibilities and resource planning, progress reporting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspection-testing-verification",
+      "title": "Inspection, testing and verification bodies",
+      "jumpLabel": "Inspection, testing and verification",
+      "services": [
+        {
+          "id": "iso-14065",
+          "title": "Environmental Information Validation and Verification Bodies",
+          "standard": "ISO 14065",
+          "description": "Strengthen competence and impartiality in environmental information assurance. Our consultancy supports applicable programme requirements, competence criteria, impartiality controls, validation and verification processes, accreditation readiness."
+        },
+        {
+          "id": "iso-17029",
+          "title": "Validation and Verification Bodies",
+          "standard": "ISO/IEC 17029",
+          "description": "Establish competent, consistent and impartial validation and verification processes. Our consultancy supports scope and programme review, impartiality and competence controls, engagement and evidence procedures, independent review and decision processes, accreditation readiness."
+        },
+        {
+          "id": "iso-17020",
+          "title": "Inspection Body Accreditation",
+          "standard": "ISO/IEC 17020",
+          "description": "Strengthen impartiality, competence and consistency in inspection activities. Our consultancy supports gap assessment, impartiality and independence controls, personnel competence, inspection procedures and records, internal audit and accreditation readiness."
+        },
+        {
+          "id": "iso-17025",
+          "title": "Laboratory Accreditation",
+          "standard": "ISO/IEC 17025",
+          "description": "Strengthen technical competence and the reliability of test and calibration results. Our consultancy supports gap assessment, method validation and measurement uncertainty, impartiality and quality controls, internal audit and accreditation readiness.",
+          "link": {
+            "to": "/services/laboratory-management-services",
+            "title": "Explore laboratory accreditation support"
+          }
+        }
+      ]
+    }
+  ],
+  "additionalStandards": {
+    "title": "Additional sustainability and environmental standards",
+    "entries": [
+      {
+        "standard": "ISO/UNDP 53001:2026",
+        "scope": "SDG management systems"
+      },
+      {
+        "standard": "ISO 20400",
+        "scope": "Sustainable procurement"
+      },
+      {
+        "standard": "ISO 14040 / ISO 14044",
+        "scope": "Life cycle assessment"
+      },
+      {
+        "standard": "ISO 14025",
+        "scope": "Environmental product declarations"
+      },
+      {
+        "standard": "ISO 46001",
+        "scope": "Water efficiency"
+      },
+      {
+        "standard": "ISO 14097",
+        "scope": "Climate-related financial assessment"
+      },
+      {
+        "standard": "ISO 14067",
+        "scope": "Product carbon footprint"
+      }
+    ],
+    "note": "ISO 14091 is addressed within climate adaptation, and ISO 14064-2 within greenhouse gas management."
+  },
+  "implementation": {
+    "title": "Comprehensive implementation support",
+    "body": "We provide gap assessment, implementation planning, documentation, training, operational implementation, internal audit, management review, corrective action and independent assessment readiness, as applicable to the standard and project scope."
+  },
+  "methodology": {
+    "title": "Our eight-step consultancy methodology",
+    "steps": [
+      {
+        "title": "Consultation",
+        "body": "Understand objectives and scope."
+      },
+      {
+        "title": "Gap analysis",
+        "body": "Identify and prioritize gaps."
+      },
+      {
+        "title": "Training",
+        "body": "Develop awareness and competence."
+      },
+      {
+        "title": "Documentation",
+        "body": "Establish practical policies and controls."
+      },
+      {
+        "title": "Implementation",
+        "body": "Embed requirements or guidance in operations."
+      },
+      {
+        "title": "Internal audit",
+        "body": "Evaluate effectiveness where applicable."
+      },
+      {
+        "title": "Management review",
+        "body": "Evaluate performance and improvement priorities."
+      },
+      {
+        "title": "External audit support",
+        "body": "Prepare for independent assessment where applicable."
+      }
+    ]
+  },
+  "industries": {
+    "title": "Industries we serve",
+    "body": "Oil and gas, EPC and construction, manufacturing, energy and utilities, food and beverage, transport and logistics, technology, events, laboratories, inspection and verification bodies, and professional services. Support is tailored to the agreed scope."
+  },
+  "benefits": {
+    "title": "Business benefits",
+    "body": "Improve process consistency, risk management, governance, resource efficiency, sustainability performance, stakeholder confidence and readiness for applicable customer or independent assessments."
+  },
+  "credentials": {
+    "title": "Why choose GLOBAQ?",
+    "body": "Our quality and compliance professionals focus on practical implementation beyond documentation, customized technical support and continual improvement. Delivering excellence through quality, integrity, and innovation."
+  },
+  "coverage": {
+    "title": "ISO consultancy across Saudi Arabia",
+    "body": "Based in Al Khobar, GLOBAQ supports organizations across the Kingdom subject to project requirements, including Dammam, Jubail, Riyadh and Jeddah. Our approach supports responsible business practices aligned with the broader objectives of Saudi Vision 2030."
+  },
+  "faqs": [
+    {
+      "question": "What is ISO consultancy?",
+      "answer": "Professional support to understand and apply relevant international standards, develop effective systems and improve performance."
+    },
+    {
+      "question": "How do companies obtain ISO certification in Saudi Arabia?",
+      "answer": "For certifiable standards, implement applicable requirements and undergo independent certification assessment. GLOBAQ supports preparation."
+    },
+    {
+      "question": "How much does ISO consultancy cost?",
+      "answer": "Pricing depends on scope, size, complexity and existing system maturity."
+    },
+    {
+      "question": "How long does implementation take?",
+      "answer": "Timelines depend on readiness, resources and the applicable standard."
+    },
+    {
+      "question": "Can all ISO standards be certified?",
+      "answer": "No. Some provide guidance or measurement methods; others support certification or accreditation."
+    },
+    {
+      "question": "Can GLOBAQ support existing systems and transitions?",
+      "answer": "Yes, through gap reviews, improvement plans and applicable transition support."
+    },
+    {
+      "question": "Can management systems be integrated?",
+      "answer": "Compatible requirements, such as ISO 9001, ISO 14001 and ISO 45001, can be integrated where appropriate."
+    },
+    {
+      "question": "Do you support laboratory accreditation?",
+      "answer": "Yes. Explore our Laboratory Accreditation Support Services for ISO/IEC 17025 support."
+    }
+  ],
+  "enquiry": {
+    "title": "Start your ISO consultancy journey",
+    "body": "Request a customized proposal from Global Quality Specialists Company Limited (GLOBAQ).",
+    "location": "Al Khobar, Saudi Arabia",
+    "email": "info@globaqksa.com",
+    "phone": "+966 53 076 7286"
+  }
+}

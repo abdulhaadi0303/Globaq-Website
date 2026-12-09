@@ -1,4 +1,5 @@
 import { landing as auditAssistance, services as auditServices } from "./Pages/Audit Assistance/content.json";
+import isoConsultancy from "./Pages/ISOConsultancy/content.json";
 
 const dropdownData = [
 
@@ -55,23 +56,16 @@ const dropdownData = [
   },
   // 3- ISO Consultancy
   {
-    title: "ISO Consultancy", route: "ISOConsultancy",
-    activeRoutes: ["services/iso-consultancy"],
-    items: [
-      "ISO/IEC 17025:2017",
-      "ISO/IEC 17020:2012",
-      "ISO 9001:2015",
-      "ISO 14001:2015",
-      "ISO 45001:2018",
-      "ISO 22000:2018",
-      "ISO 55001:2014",
-      "ISO 31000:2018",
-      "ISO 59004:2024",
-      "ISO 59010:2024",
-      "ISO 59020:2024",
-    ].map((item) => ({
-      label: item,
-      route: "ISOConsultancy"
+    title: "ISO Consultancy",
+    route: isoConsultancy.path,
+    grouped: true,
+    items: isoConsultancy.groups.flatMap((group) => group.subgroups ?? [group]).map(({ title, services }) => ({
+      label: title,
+      subItems: services.map(({ id, title: serviceTitle, standard }) => ({
+        label: serviceTitle,
+        standard,
+        route: `${isoConsultancy.path}#${id}`,
+      })),
     })),
   },
 

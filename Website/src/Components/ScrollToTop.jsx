@@ -2,10 +2,11 @@ import { useLayoutEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const ScrollToTop = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash, key } = useLocation();
+  const anchorKey = hash ? key : "";
 
   useLayoutEffect(() => {
-    const target = document.getElementById(window.location.hash.slice(1));
+    const target = hash && document.getElementById(hash.slice(1));
     if (target) {
       const frame = requestAnimationFrame(() => target.scrollIntoView());
       return () => cancelAnimationFrame(frame);
@@ -22,7 +23,7 @@ const ScrollToTop = () => {
       left: 0,
       behavior: "auto" // or "smooth" for animation
     });
-  }, [pathname]);
+  }, [pathname, hash, anchorKey]);
 
   return null;
 };
