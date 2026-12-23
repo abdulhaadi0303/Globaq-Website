@@ -2,6 +2,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { FaBookOpen, FaClipboardCheck, FaGraduationCap } from "react-icons/fa";
+import Breadcrumbs from "../../../Breadcrumbs";
 import SEO from "../../../SEO";
 import PageSchema from "../../../PageSchema";
 
@@ -11,7 +12,7 @@ const content = {
   "metaTitle": "ISO Training Courses in Saudi Arabia | GLOBAQ",
   "metaDescription": "Explore ISO training courses in Saudi Arabia with GLOBAQ. Build skills through ISO awareness, internal auditor and lead auditor training.",
   "description": "GLOBAQ provides practical ISO training courses in Saudi Arabia, including awareness, foundation, internal auditor and lead auditor programmes. Our courses help individuals and organisations understand ISO requirements, develop auditing competence and improve management system implementation.",
-  "subtitle": "Practical ISO Awareness and Auditor Training",
+  "subtitle": "Practical ISO Awareness, Implementation and Auditor Training",
   "intro": [
     "Strengthen management system knowledge and develop professional auditing skills with GLOBAQ's ISO training courses in Saudi Arabia.",
     "Our programmes cover ISO awareness, foundation, internal auditor and lead auditor training, helping professionals understand international standards and apply their requirements effectively."
@@ -267,11 +268,12 @@ export default function ISOTrainingCourses() {
             <Link to="/services/trainings/" className={`mb-5 inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-orange-800 underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700 ${heroEntrance}`}>
               <span aria-hidden="true">←</span> Trainings
             </Link>
+            <Breadcrumbs path={content.path} className="mb-5" />
             <h1 className={`mb-6 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl ${heroEntrance} motion-safe:[animation-delay:60ms]`}>
               {content.title.slice(0, -titleAccent.length)}
               <span className="text-orange-700">{titleAccent}</span>
             </h1>
-            <p className={`text-lg font-bold leading-snug !text-gray-900 ${heroEntrance} motion-safe:[animation-delay:120ms]`}>{content.subtitle}</p>
+            <h2 className={`mb-4 text-lg font-bold leading-snug text-gray-900 ${heroEntrance} motion-safe:[animation-delay:120ms]`}>{content.subtitle}</h2>
             <div className={`${heroEntrance} motion-safe:[animation-delay:180ms]`}>
               <Paragraphs items={content.intro} />
             </div>

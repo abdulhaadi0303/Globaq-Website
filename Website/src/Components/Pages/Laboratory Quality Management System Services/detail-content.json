@@ -1,0 +1,1554 @@
+[
+  {
+    "path": "/services/laboratory-management/iso-17025-consultancy/",
+    "legacyPaths": [
+      "/LaboratoryQualityManagementSystemServices/Consultancy"
+    ],
+    "serviceId": "consultancy",
+    "title": "ISO/IEC 17025 Consultants in Saudi Arabia",
+    "metaTitle": "ISO 17025 Consultants in Saudi Arabia | GLOBAQ",
+    "metaDescription": "ISO 17025 consultants in Saudi Arabia: gap analysis, LQMS documentation, technical controls and accreditation readiness for testing and calibration labs.",
+    "tagline": "A laboratory management system that works in practice and stands up to assessment.",
+    "intro": "GLOBAQ's ISO/IEC 17025 consultants help testing and calibration laboratories in Saudi Arabia design and build a laboratory quality management system (LQMS) around their real methods, equipment and people. We focus on the technical evidence assessors look for, not just documents.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-consultancy.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-consultancy-mobile.webp",
+      "alt": "A laboratory quality consultant and a laboratory manager reviewing documentation together",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request ISO 17025 Consultancy",
+    "readinessAction": "Book a Free Readiness Call",
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who needs ISO/IEC 17025 consultancy?",
+        "items": [
+          "New laboratories: preparing a first accreditation application.",
+          "Established laboratories: that want to strengthen their system before assessment or reassessment.",
+          "Accredited laboratories: addressing findings, extending scope or recovering from a difficult assessment.",
+          "In-house quality control laboratories: whose clients now require accredited results."
+        ],
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "What our ISO/IEC 17025 consultancy covers",
+        "items": [
+          "Scope definition: Define the tests or calibrations, methods, ranges and sites for accreditation.",
+          "Gap analysis: Clause-by-clause assessment of management and technical requirements, with a prioritized action plan.",
+          "LQMS documentation: Quality manual, procedures, forms and technical records sized to your laboratory.",
+          "Personnel competence: Competence criteria, training, supervision, authorization and monitoring records.",
+          "Equipment and traceability: Calibration programme, intermediate checks and traceability to SI units.",
+          "Methods: Selection, verification and validation of methods, including in-house methods.",
+          "Measurement uncertainty: Uncertainty budgets suited to your tests or calibrations.",
+          "Validity of results: Quality control charts, proficiency testing and interlaboratory comparison plans.",
+          "Reporting: Test reports and calibration certificates, decision rules and statements of conformity.",
+          "Impartiality and risk: Impartiality risk assessment and risks and opportunities register."
+        ],
+        "nav": "Consultancy Scope"
+      },
+      {
+        "id": "approach",
+        "title": "How our consultancy works",
+        "body": "We start with an on-site review of your current practices and evidence. We agree the scope and gaps with your team, co-develop workable processes with your analysts, then verify the evidence through internal audit before recommending that you apply. Our lead consultant gives written confirmation of readiness before your application goes in.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "What you receive",
+        "items": [
+          "Gap analysis report: with a prioritized action plan and timeline.",
+          "Complete LQMS documentation set: tailored to your scope.",
+          "Technical templates: Method validation, uncertainty budgets, equipment and competence records.",
+          "Readiness report: with remaining actions before application."
+        ],
+        "nav": "What You Receive"
+      },
+      {
+        "id": "timeline",
+        "title": "How long does ISO/IEC 17025 consultancy take?",
+        "body": "A focused gap analysis takes a few days. A full system development and implementation project typically takes 4 to 8 months before application, depending on scope and existing practices."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ's ISO/IEC 17025 consultants?",
+        "items": [
+          "Hands-on ISO/IEC 17025 experience: Our lead consultant has implemented ISO/IEC 17025 and ISO/IEC 17020 systems for testing, calibration and inspection organizations.",
+          "End-to-end accreditation support: From gap analysis to the application, assessment visits and closure of accreditation body findings.",
+          "Exemplar Global–approved training: ISO/IEC 17025 internal auditor and lead auditor courses, plus measurement uncertainty and proficiency testing training.",
+          "Experienced auditors: CQI-IRCA lead auditors and Saudi Aramco–approved auditors on our team. GLOBAQ is itself ISO 9001:2015 certified.",
+          "Practical, not paperwork: Our Simple, Effective and Timely (SET) approach builds records your analysts will actually keep.",
+          "Local presence: Based in Al Khobar, supporting laboratories in Dammam, Jubail, Riyadh, Jeddah and across the Kingdom."
+        ]
+      }
+    ],
+    "related": {
+      "title": "Related services",
+      "body": "Continue with ISO/IEC 17025 Implementation Support, Laboratory Internal Audit Support and Accreditation Process Support, or train your team through our ISO/IEC 17025 Training Courses.",
+      "links": [
+        {
+          "id": "implementation",
+          "label": "ISO/IEC 17025 Implementation Support"
+        },
+        {
+          "id": "audit",
+          "label": "Laboratory Internal Audit Support"
+        },
+        {
+          "id": "accreditation",
+          "label": "Accreditation Process Support"
+        },
+        {
+          "id": "training",
+          "label": "ISO/IEC 17025 Training Courses"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "ISO/IEC 17025 consultancy frequently asked questions",
+      "items": [
+        {
+          "question": "Can consultancy guarantee accreditation?",
+          "answer": "No. The accreditation body independently evaluates competence and grants accreditation within an approved scope. GLOBAQ's role is to make sure you are fully prepared."
+        },
+        {
+          "question": "Can we start with only a gap analysis?",
+          "answer": "Yes. Many laboratories start with a gap analysis, then decide on full consultancy or targeted support."
+        },
+        {
+          "question": "Do you write all the documents for us?",
+          "answer": "We develop the documentation framework and templates with your team. Your staff must own and use the system, because assessors interview analysts, not consultants."
+        },
+        {
+          "question": "Do you support calibration laboratories as well as testing laboratories?",
+          "answer": "Yes. The consultancy is tailored to the activities, methods, equipment and competence requirements of either type."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next step",
+      "body": "Tell us about your laboratory, its tests or calibrations and your target accreditation date. Email info@globaqksa.com, call or WhatsApp +966 53 076 7286, or use the enquiry form for a tailored proposal.",
+      "action": "Request ISO 17025 Consultancy",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/iso-17025-implementation-support/",
+    "legacyPaths": [
+      "/LaboratoryQualityManagementSystemServices/ImplementationSupport"
+    ],
+    "serviceId": "implementation",
+    "title": "ISO/IEC 17025 Implementation Support in Saudi Arabia",
+    "metaTitle": "ISO 17025 Implementation Support Saudi Arabia | GLOBAQ",
+    "metaDescription": "ISO 17025 implementation support in Saudi Arabia: on-site coaching to put procedures into practice and build the records assessors will check.",
+    "tagline": "Move from documented requirements to operational evidence.",
+    "intro": "GLOBAQ works with laboratory personnel to embed management and technical requirements into actual testing and calibration workflows, with suitable records, responsibilities and monitoring.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-implementation.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-implementation-mobile.webp",
+      "alt": "A laboratory technician coaching a colleague beside a benchtop instrument",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Implementation Support",
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Laboratories with drafted management systems, first-time applicants or existing teams requiring implementation improvement.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Implementation plan and roles",
+          "Practical document and technical process rollout",
+          "Staff mentoring and application of procedures",
+          "Equipment, traceability, method and result-control review",
+          "Monitoring of implementation records",
+          "Readiness review and improvement priorities"
+        ],
+        "nav": "Service Scope"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Agree priority processes, assign owners, establish records, coach team members and conduct periodic implementation checks before an internal audit or external assessment.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Implementation action plan and responsibilities",
+          "Working process records and monitoring evidence",
+          "Practical handover to laboratory staff",
+          "Prioritized readiness actions"
+        ],
+        "nav": "Expected Outputs"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "Greater ownership by laboratory staff, more reliable implementation and better preparation for independent accreditation assessment."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's consultants have implemented ISO/IEC 17025 and ISO/IEC 17020 systems and supported laboratories through accreditation assessments. We work alongside your team, focus on technical evidence assessors look for, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "consultancy"
+        },
+        {
+          "id": "audit"
+        },
+        {
+          "id": "accreditation"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is implementation support different from consultancy?",
+          "answer": "Yes. Consultancy designs and plans an appropriate system; implementation support concentrates on putting processes into everyday use and checking evidence."
+        },
+        {
+          "question": "How long should the system run before applying for accreditation?",
+          "answer": "Long enough to generate records for the activities in scope, including at least one internal audit and management review. Accreditation bodies set their own expectations."
+        },
+        {
+          "question": "Can implementation support be remote?",
+          "answer": "Parts can be remote, but on-site visits are recommended to coach staff and check technical records at the bench."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Implementation Support.",
+      "action": "Request Implementation Support",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/laboratory-internal-audit-support/",
+    "legacyPaths": [
+      "/LaboratoryQualityManagementSystemServices/3rdPartyInternalAudit",
+      "/LaboratoryQualityManagementSystemServices/SupportforInternalAudit"
+    ],
+    "serviceId": "audit",
+    "title": "ISO/IEC 17025 Internal Audit Support in Saudi Arabia",
+    "metaTitle": "ISO 17025 Internal Audit Services Saudi Arabia | GLOBAQ",
+    "metaDescription": "ISO 17025 internal audit services in Saudi Arabia: independent audits of management and technical requirements, with auditor mentoring.",
+    "tagline": "Assess your laboratory management system and technical evidence before formal assessment.",
+    "intro": "GLOBAQ provides practical internal audit support to identify gaps, evaluate implementation and develop the laboratory’s ongoing internal audit capability.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-audit.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-audit-mobile.webp",
+      "alt": "An internal auditor and a laboratory technician reviewing records at a lab bench",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Internal Audit Support",
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Testing and calibration laboratories planning a first audit, strengthening annual programmes or following up previous audit findings.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Audit programme and criteria review",
+          "Internal audit planning and sampling",
+          "Management system and relevant technical activity review",
+          "Objective evidence gathering and reporting",
+          "Corrective action follow-up",
+          "Collaborative auditor mentoring"
+        ],
+        "nav": "Service Scope"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Define audit scope and criteria, review records and activities, report objective findings and help internal auditors develop confidence through participation.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Audit plan, evidence records and findings report",
+          "Corrective action priorities",
+          "Recommendations for programme improvement",
+          "Mentoring notes where agreed"
+        ],
+        "nav": "Expected Outputs"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "Earlier identification of weaknesses, stronger audit records and more effective internal audit competence."
+      },
+      {
+        "id": "scope-note",
+        "title": "Important Scope Note",
+        "body": "Internal audits should preserve suitable objectivity and impartiality. This service is distinct from accreditation-body assessment."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's consultants have implemented ISO/IEC 17025 and ISO/IEC 17020 systems and supported laboratories through accreditation assessments. We work alongside your team, focus on technical evidence assessors look for, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "consultancy"
+        },
+        {
+          "id": "implementation"
+        },
+        {
+          "id": "accreditation"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Can GLOBAQ conduct audits with our team?",
+          "answer": "Yes. A collaborative approach can combine an independent perspective with hands-on mentoring where impartiality and scope permit."
+        },
+        {
+          "question": "How often must an ISO/IEC 17025 laboratory carry out internal audits?",
+          "answer": "At planned intervals, covering all requirements of the standard. Most laboratories audit the full system at least once a year."
+        },
+        {
+          "question": "Who can carry out internal audits in an ISO/IEC 17025 laboratory?",
+          "answer": "Competent and impartial personnel, either internal staff or external auditors, who do not audit their own work."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Internal Audit Support.",
+      "action": "Request Laboratory Internal Audit Support",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/laboratory-accreditation-process-support/",
+    "legacyPaths": [
+      "/LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess"
+    ],
+    "serviceId": "accreditation",
+    "title": "ISO/IEC 17025 Accreditation Process Support in Saudi Arabia",
+    "metaTitle": "ISO 17025 Accreditation Process Support KSA | GLOBAQ",
+    "metaDescription": "ISO 17025 accreditation process support in Saudi Arabia: application, SAAC assessment visits, witnessing and closure of findings with GLOBAQ.",
+    "tagline": "From application to accreditation decision, with GLOBAQ beside you.",
+    "intro": "The ISO/IEC 17025 accreditation process can feel complex: application documents, document review, on-site assessment, witnessing of tests, findings and deadlines. GLOBAQ's accreditation process support guides your laboratory through each stage with the Saudi Accreditation Center (SAAC) or your chosen accreditation body, so nothing is missed.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-accreditation.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-accreditation-mobile.webp",
+      "alt": "A laboratory manager walking visiting assessors through a calibration bench",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Discuss Your Accreditation Project",
+    "readinessAction": "Book a Free Readiness Call",
+    "sections": [
+      {
+        "id": "process",
+        "title": "The ISO/IEC 17025 accreditation process explained",
+        "items": [
+          "1. Readiness: The management system has run long enough to generate records, including at least one internal audit and management review.",
+          "2. Application: The laboratory submits the application, proposed scope and supporting documents to the accreditation body.",
+          "3. Document review: The accreditation body reviews the management system and technical documents.",
+          "4. Assessment planning: Assessors and dates are agreed, and an assessment agenda is issued.",
+          "5. On-site assessment: Assessors review records, interview staff and witness tests or calibrations in the scope.",
+          "6. Findings and corrective action: The laboratory investigates any nonconformities and submits corrective actions with evidence.",
+          "7. Accreditation decision: The accreditation body decides on accreditation and the approved scope.",
+          "8. Surveillance and reassessment: Periodic visits maintain accreditation; scope extensions can be requested."
+        ],
+        "nav": "Accreditation Process",
+        "ordered": true,
+        "note": "Exact requirements and timelines are set by the accreditation body. SAAC publishes its laboratory accreditation application requirements on its website.",
+        "noteLinks": [
+          {
+            "label": "SAAC publishes its laboratory accreditation application requirements",
+            "to": "https://saac.gov.sa/en/services/laboratories-accreditation/"
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "How GLOBAQ supports each stage",
+        "items": [
+          "Application preparation: Scope wording, application forms and supporting documents prepared and checked before submission.",
+          "Pre-assessment: A mock assessment to identify weak areas before the real visit.",
+          "Coordination with the accreditation body: Where authorized, handling communications, assessment scheduling and offsite queries about the agenda or documents.",
+          "Assessment day support: Support during the on-site assessment and the witnessing of tests or calibrations.",
+          "Closure of findings: Root cause analysis, corrective actions and evidence packages for accreditation body nonconformities.",
+          "Surveillance and scope extension: Preparation for surveillance visits, reassessments and scope extensions."
+        ],
+        "nav": "How GLOBAQ Supports You"
+      },
+      {
+        "id": "findings",
+        "title": "Common reasons laboratories receive findings",
+        "items": [
+          "Incomplete competence and authorization records for analysts.",
+          "Equipment without valid calibration or missing intermediate checks.",
+          "Methods used without documented verification or validation.",
+          "Measurement uncertainty not estimated or not reviewed.",
+          "No proficiency testing or interlaboratory comparison plan for the scope.",
+          "Weak impartiality risk assessment or internal audit coverage of technical requirements."
+        ],
+        "nav": "Common Findings",
+        "note": "GLOBAQ's pre-assessment targets these areas so they are resolved before assessors arrive."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ for accreditation support?",
+        "items": [
+          "Hands-on ISO/IEC 17025 experience: Our lead consultant has implemented ISO/IEC 17025 and ISO/IEC 17020 systems for testing, calibration and inspection organizations.",
+          "End-to-end accreditation support: From gap analysis to the application, assessment visits and closure of accreditation body findings.",
+          "Exemplar Global–approved training: ISO/IEC 17025 internal auditor and lead auditor courses, plus measurement uncertainty and proficiency testing training.",
+          "Experienced auditors: CQI-IRCA lead auditors and Saudi Aramco–approved auditors on our team. GLOBAQ is itself ISO 9001:2015 certified.",
+          "Practical, not paperwork: Our Simple, Effective and Timely (SET) approach builds records your analysts will actually keep.",
+          "Local presence: Based in Al Khobar, supporting laboratories in Dammam, Jubail, Riyadh, Jeddah and across the Kingdom."
+        ]
+      }
+    ],
+    "related": {
+      "title": "Related services",
+      "body": "Prepare with ISO/IEC 17025 Consultancy, Implementation Support and Laboratory Internal Audit Support, and train staff in Laboratory Root Cause Analysis to close findings effectively.",
+      "links": [
+        {
+          "id": "consultancy",
+          "label": "ISO/IEC 17025 Consultancy"
+        },
+        {
+          "id": "implementation",
+          "label": "Implementation Support"
+        },
+        {
+          "id": "audit",
+          "label": "Laboratory Internal Audit Support"
+        },
+        {
+          "label": "Laboratory Root Cause Analysis",
+          "courseId": "root-cause-analysis"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Accreditation process frequently asked questions",
+      "items": [
+        {
+          "question": "Who makes the decision to grant accreditation?",
+          "answer": "The accreditation body independently assesses the laboratory and decides whether it meets the applicable requirements. GLOBAQ does not grant accreditation or guarantee a decision."
+        },
+        {
+          "question": "Can GLOBAQ communicate with the accreditation body on our behalf?",
+          "answer": "Yes, where you authorize it under the engagement. We can coordinate communications, scheduling and document queries, while the laboratory remains the applicant."
+        },
+        {
+          "question": "How long does the accreditation process take after application?",
+          "answer": "It varies with the accreditation body's schedule, the scope and how quickly findings are closed. Many laboratories receive a decision within a few months of application."
+        },
+        {
+          "question": "What happens if the assessment raises nonconformities?",
+          "answer": "The laboratory must investigate each finding and submit corrective actions with evidence within the deadline set by the accreditation body. GLOBAQ helps you analyse root causes and prepare effective responses."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next step",
+      "body": "Tell us about your laboratory, its tests or calibrations and your target accreditation date. Email info@globaqksa.com, call or WhatsApp +966 53 076 7286, or use the enquiry form for a tailored proposal.",
+      "action": "Discuss Your Accreditation Project",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    },
+    "middleActionSection": "scope"
+  },
+  {
+    "path": "/services/laboratory-management/trainings/",
+    "legacyPaths": [],
+    "serviceId": "training",
+    "title": "ISO/IEC 17025 Training Courses in Saudi Arabia",
+    "metaTitle": "ISO 17025 Training Courses in Saudi Arabia | GLOBAQ",
+    "metaDescription": "ISO 17025 training in Saudi Arabia: awareness, internal and lead auditor, measurement uncertainty, proficiency testing and calibration courses.",
+    "tagline": "Build the competence behind reliable laboratory results.",
+    "intro": "GLOBAQ offers ISO/IEC 17025 training courses in Saudi Arabia for laboratory managers, quality staff, analysts and metrologists. Our courses combine the requirements of the standard with real laboratory case studies, exercises and records, so participants can apply what they learn the next day.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-trainings.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-trainings-mobile.webp",
+      "alt": "A trainer leading a practical session for laboratory staff around a calibration bench",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request a Training Proposal",
+    "secondaryAction": {
+      "label": "Book In-House Training",
+      "subject": "in-house ISO/IEC 17025 laboratory training"
+    },
+    "middleActionSection": "delivery",
+    "sections": [
+      {
+        "id": "courses",
+        "title": "Our ISO/IEC 17025 courses",
+        "nav": "Lab Courses",
+        "courses": [
+          {
+            "id": "awareness",
+            "number": "01.",
+            "title": "ISO/IEC 17025 Awareness Training",
+            "body": "1-day introduction to the standard for all laboratory staff.",
+            "action": "Learn More",
+            "legacyPath": "/LaboratoryQualityManagementSystemServices/Training#awareness-training",
+            "legacyLabel": "ISO/IEC 17025:2017 Awareness training"
+          },
+          {
+            "id": "lead-auditor",
+            "number": "02.",
+            "title": "ISO/IEC 17025 Lead Auditor Training",
+            "body": "Lead laboratory audits in line with ISO 19011.",
+            "action": "Learn More"
+          },
+          {
+            "id": "internal-auditor",
+            "number": "03.",
+            "title": "ISO/IEC 17025 Internal Auditor Training",
+            "body": "2-day course to plan, conduct and report laboratory internal audits.",
+            "action": "Learn More",
+            "legacyPath": "/LaboratoryQualityManagementSystemServices/Training#internal-auditor-training",
+            "legacyLabel": "ISO/IEC 17025:2017 Internal auditor training"
+          },
+          {
+            "id": "measurement-uncertainty",
+            "number": "04.",
+            "title": "Measurement Uncertainty Training",
+            "body": "Identify uncertainty sources and build uncertainty budgets.",
+            "action": "Learn More",
+            "legacyPath": "/LaboratoryQualityManagementSystemServices/Training#measurement-uncertainty-training",
+            "legacyLabel": "Measurement uncertainty training"
+          },
+          {
+            "id": "proficiency-testing",
+            "number": "05.",
+            "title": "Proficiency Testing Training",
+            "body": "Plan PT participation, select providers and interpret results.",
+            "action": "Learn More",
+            "legacyPath": "/LaboratoryQualityManagementSystemServices/Training#proficiency-testing-training",
+            "legacyLabel": "Proficiency testing training"
+          },
+          {
+            "id": "calibration-program-handling",
+            "number": "06.",
+            "title": "Calibration Program Handling Training",
+            "body": "Control calibration schedules, certificates and traceability.",
+            "action": "Learn More"
+          },
+          {
+            "id": "interlaboratory-comparisons",
+            "number": "07.",
+            "title": "Interlaboratory Comparisons Training",
+            "body": "Plan comparisons and evaluate results.",
+            "action": "Learn More"
+          },
+          {
+            "id": "risk-assessment",
+            "number": "08.",
+            "title": "Laboratory Risk Assessment Training",
+            "body": "Manage risks to impartiality and valid results.",
+            "action": "Learn More",
+            "legacyPath": "/LaboratoryQualityManagementSystemServices/Training#risk-assessment-training",
+            "legacyLabel": "Risk assessment training"
+          },
+          {
+            "id": "root-cause-analysis",
+            "number": "09.",
+            "title": "Laboratory Root Cause Analysis Training",
+            "body": "Investigate nonconformities and prevent recurrence.",
+            "action": "Learn More",
+            "legacyPath": "/LaboratoryQualityManagementSystemServices/Training#root-cause-analysis-training",
+            "legacyLabel": "Root cause analysis training"
+          }
+        ]
+      },
+      {
+        "id": "delivery",
+        "title": "Delivery options",
+        "items": [
+          "In-house training: at your laboratory, using your own methods, equipment and records as examples.",
+          "Public courses: for individuals from different organizations. Contact us for upcoming dates.",
+          "Online or blended delivery: for teams across multiple sites or outside the Eastern Province.",
+          "Combined programmes: such as awareness plus internal auditor, or measurement uncertainty plus proficiency testing."
+        ],
+        "nav": "Delivery Options"
+      },
+      {
+        "id": "audience",
+        "title": "Who should attend?",
+        "body": "Laboratory managers, technical and quality managers, analysts, metrologists, calibration technicians, internal auditors, engineers and anyone preparing a laboratory for ISO/IEC 17025 accreditation.",
+        "nav": "Who Should Attend"
+      },
+      {
+        "id": "credentials",
+        "title": "Why train with GLOBAQ?",
+        "items": [
+          "Exemplar Global–approved courses: ISO/IEC 17025 internal auditor and lead auditor training aligned with ISO 19011.",
+          "Trainers with real laboratory experience: who have implemented ISO/IEC 17025 systems and supported accreditation assessments.",
+          "Practical exercises: Uncertainty budgets, PT report interpretation, audit role-plays and root cause investigations.",
+          "Tailored content: In-house courses use your scope, methods and records."
+        ]
+      }
+    ],
+    "faqs": {
+      "title": "ISO/IEC 17025 training frequently asked questions",
+      "items": [
+        {
+          "question": "Is ISO/IEC 17025 training the same as accreditation?",
+          "answer": "No. Training builds staff competence. Laboratory accreditation requires an independent assessment of the laboratory and its scope by an accreditation body."
+        },
+        {
+          "question": "Which course should we start with?",
+          "answer": "Most laboratories start with Awareness Training for all staff, then Internal Auditor Training for nominated auditors, followed by Measurement Uncertainty and Proficiency Testing for technical staff.",
+          "courseLinks": [
+            {
+              "id": "awareness",
+              "label": "Awareness Training"
+            },
+            {
+              "id": "internal-auditor",
+              "label": "Internal Auditor Training"
+            },
+            {
+              "id": "measurement-uncertainty",
+              "label": "Measurement Uncertainty"
+            },
+            {
+              "id": "proficiency-testing",
+              "label": "Proficiency Testing"
+            }
+          ]
+        },
+        {
+          "question": "Do participants receive a certificate?",
+          "answer": "Yes. Participants receive a GLOBAQ certificate of completion. The ISO/IEC 17025 Internal Auditor and Lead Auditor courses are Exemplar Global approved."
+        },
+        {
+          "question": "Can training be delivered at our laboratory?",
+          "answer": "Yes. In-house delivery lets us use your own methods, equipment and records as examples."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next step",
+      "body": "Tell us which courses you need, how many participants and your preferred dates. Email info@globaqksa.com or call or WhatsApp +966 53 076 7286.",
+      "action": "Request a Training Proposal",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/iso-17025-awareness-training/",
+    "legacyPaths": [],
+    "serviceId": "awareness",
+    "title": "ISO/IEC 17025 Awareness Training in Saudi Arabia",
+    "metaTitle": "ISO 17025 Awareness Training in Saudi Arabia | GLOBAQ",
+    "metaDescription": "1-day ISO 17025 awareness training in Saudi Arabia for laboratory staff: impartiality, competence, methods, traceability and reporting.",
+    "tagline": "Understand ISO/IEC 17025 and your role in laboratory quality and competence.",
+    "intro": "Introduces ISO/IEC 17025:2017 concepts, including impartiality, competence, processes and management system responsibilities.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-awareness.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-awareness-mobile.webp",
+      "alt": "An instructor and two laboratory staff reviewing a procedure sheet at a calibration bench",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: 1 day | Delivery: in-house, public classroom or online live | Level: foundation, no prerequisites | Certificate: GLOBAQ certificate of completion",
+      "schema": {
+        "timeRequired": "P1D",
+        "educationalLevel": "foundation",
+        "coursePrerequisites": "No prerequisites",
+        "educationalCredentialAwarded": "GLOBAQ certificate of completion"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Laboratory employees, supervisors, new quality personnel and technical staff who need foundational awareness.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Purpose and scope of ISO/IEC 17025",
+          "Impartiality, confidentiality and laboratory organization",
+          "Personnel competence, methods and technical records",
+          "Equipment, traceability and reporting overview",
+          "Management system responsibilities and improvement"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Use short explanations, realistic laboratory examples and guided discussion to connect each requirement with day-to-day responsibilities.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Understand the laboratory accreditation framework",
+          "Recognize individual responsibilities and relevant records",
+          "Identify everyday practices that support trustworthy results"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "Better baseline awareness and more consistent understanding across laboratory teams."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is this course suitable for non-auditors?",
+          "answer": "Yes. It is intended as foundational awareness rather than auditor qualification."
+        },
+        {
+          "question": "Who should attend ISO/IEC 17025 awareness training?",
+          "answer": "All laboratory staff, including analysts, technicians, supervisors and new quality personnel, ideally at the start of an accreditation project."
+        },
+        {
+          "question": "What should we take after awareness training?",
+          "answer": "Nominated staff usually continue with ISO/IEC 17025 Internal Auditor Training, and technical staff with Measurement Uncertainty or Proficiency Testing Training.",
+          "courseLinks": [
+            {
+              "id": "internal-auditor",
+              "label": "ISO/IEC 17025 Internal Auditor Training"
+            },
+            {
+              "id": "measurement-uncertainty",
+              "label": "Measurement Uncertainty"
+            },
+            {
+              "id": "proficiency-testing",
+              "label": "Proficiency Testing"
+            }
+          ]
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/iso-17025-lead-auditor-training/",
+    "legacyPaths": [],
+    "serviceId": "lead-auditor",
+    "title": "ISO/IEC 17025 Lead Auditor Training in Saudi Arabia",
+    "metaTitle": "ISO 17025 Lead Auditor Training in Saudi Arabia | GLOBAQ",
+    "metaDescription": "ISO 17025 lead auditor training in Saudi Arabia: plan, lead and report laboratory audits in line with ISO 19011. Exemplar Global approved.",
+    "tagline": "Develop the capability to plan and lead laboratory audits.",
+    "intro": "Training focuses on audit leadership, audit programme planning, evidence gathering, team coordination and reporting for laboratory management systems.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-lead-auditor.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-lead-auditor-mobile.webp",
+      "alt": "A trainer leading a laboratory audit role-play around a table",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: tailored to your scope (quoted on request) | Delivery: in-house, public classroom or online live | Level: advanced; prior ISO/IEC 17025 knowledge recommended | Recognition: Exemplar Global approved",
+      "schema": {
+        "educationalLevel": "advanced",
+        "educationalCredentialAwarded": "Exemplar Global–approved course certificate"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Experienced auditors, quality managers and personnel responsible for leading audit teams.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Audit principles and ISO 19011 guidance",
+          "Audit objectives, scope, criteria and planning",
+          "Managing audit teams and conducting meetings",
+          "Interviewing and sampling objective evidence",
+          "Nonconformity reporting, follow-up and auditor ethics"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Work through a laboratory audit scenario from planning through reporting, with attention to impartiality and technical competence evidence.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Prepare an audit plan and working documents",
+          "Lead meetings and evidence-based audit activities",
+          "Communicate findings and follow-up actions"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "More structured laboratory audits and stronger audit-team leadership."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does the course itself make someone an accredited lead auditor?",
+          "answer": "No. Participants receive an Exemplar Global–approved course certificate on successful completion. Any professional auditor registration depends on the requirements of the relevant registration scheme."
+        },
+        {
+          "question": "What is the difference between internal auditor and lead auditor training?",
+          "answer": "Internal auditor training prepares staff to audit their own laboratory. Lead auditor training goes further, covering audit programme management, leading audit teams and auditing other organizations, such as suppliers or subcontracted laboratories.",
+          "courseLinks": [
+            {
+              "id": "internal-auditor",
+              "label": "Internal auditor training"
+            }
+          ]
+        },
+        {
+          "question": "Is this course useful for laboratory quality managers?",
+          "answer": "Yes. Quality managers who manage internal audit programmes or audit external laboratories benefit from lead auditor skills."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/iso-17025-internal-auditor-training/",
+    "legacyPaths": [],
+    "serviceId": "internal-auditor",
+    "title": "ISO/IEC 17025 Internal Auditor Training in Saudi Arabia",
+    "metaTitle": "ISO 17025 Internal Auditor Training Saudi Arabia | GLOBAQ",
+    "metaDescription": "2-day ISO 17025 internal auditor training in Saudi Arabia: audit planning, laboratory evidence, findings and corrective action, based on ISO 19011.",
+    "tagline": "Build practical internal auditing competence for testing and calibration laboratories.",
+    "intro": "Participants learn to plan internal audits, gather technical and management system evidence, write useful findings and support corrective actions.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-internal-auditor.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-internal-auditor-mobile.webp",
+      "alt": "Laboratory staff practising an internal audit beside a calibration instrument",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: 2 days | Delivery: in-house, public classroom or online live | Level: intermediate; awareness of ISO/IEC 17025 recommended | Recognition: Exemplar Global approved",
+      "schema": {
+        "timeRequired": "P2D",
+        "educationalLevel": "intermediate"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Laboratory quality staff, technical employees and nominated internal auditors.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Audit principles and ISO/IEC 17025 requirements",
+          "Risk-based audit programme planning",
+          "Checklists, interviews and sampling",
+          "Reporting and classification of findings",
+          "Corrective action follow-up and auditor conduct"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Use case studies and practical audit exercises based on laboratory processes, equipment and records.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Prepare and conduct a laboratory internal audit",
+          "Write clear, evidence-based findings",
+          "Understand audit reporting and corrective action follow-up"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "A stronger internal audit programme and improved readiness for external assessments."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does GLOBAQ offer an approved internal auditor course?",
+          "answer": "Yes. GLOBAQ offers a two-day, Exemplar Global–approved ISO/IEC 17025 internal auditor training course, delivered in-house, in public classrooms or online."
+        },
+        {
+          "question": "How many internal auditors does a laboratory need?",
+          "answer": "Enough to cover all management and technical requirements while keeping auditors independent of the work they audit. Small laboratories often train two or three staff."
+        },
+        {
+          "question": "Does the course cover auditing technical requirements?",
+          "answer": "Yes. Exercises include auditing equipment records, method validation, uncertainty, proficiency testing and test reports, not just documentation."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/measurement-uncertainty-training/",
+    "legacyPaths": [],
+    "serviceId": "measurement-uncertainty",
+    "title": "Measurement Uncertainty Training in Saudi Arabia",
+    "metaTitle": "Measurement Uncertainty Training in Saudi Arabia | GLOBAQ",
+    "metaDescription": "Measurement uncertainty training in Saudi Arabia for testing and calibration labs: sources, Type A and B evaluation, uncertainty budgets and reporting.",
+    "tagline": "Apply uncertainty evaluation to testing and calibration results.",
+    "intro": "Training develops understanding of measurement uncertainty and how to identify, evaluate and communicate uncertainty in relevant laboratory activities.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-measurement-uncertainty.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-measurement-uncertainty-mobile.webp",
+      "alt": "A metrology instructor and a trainee reviewing a precision balance and reference weights",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: tailored to your scope (quoted on request) | Delivery: in-house, public classroom or online live | Level: technical; basic statistics helpful | Includes: worked uncertainty budgets and exercises",
+      "schema": {
+        "educationalLevel": "technical"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Calibration professionals, testing analysts, laboratory technical managers and personnel preparing uncertainty budgets.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Measurement model and sources of uncertainty",
+          "Type A and Type B evaluations where relevant",
+          "Combined and expanded uncertainty concepts",
+          "Worked examples, uncertainty budgets and reporting",
+          "Review and updating of uncertainty estimates"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Introduce examples based on realistic measurement processes and demonstrate a systematic approach to recording assumptions and calculations.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Recognize major uncertainty contributors",
+          "Build or review an uncertainty budget",
+          "Communicate uncertainty appropriately for the method"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "Better technical decision-making and more consistent uncertainty evaluation."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is uncertainty required for every test in exactly the same way?",
+          "answer": "The applicable evaluation depends on the activity, method and ISO/IEC 17025 requirements. Training should reflect the laboratory’s actual measurement processes."
+        },
+        {
+          "question": "What is the difference between Type A and Type B uncertainty evaluation?",
+          "answer": "Type A evaluation uses statistical analysis of repeated measurements. Type B uses other information, such as calibration certificates, manufacturer specifications, resolution and published data."
+        },
+        {
+          "question": "Can the training use our own methods?",
+          "answer": "Yes. In-house training can build uncertainty budgets for your own tests or calibrations."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/proficiency-testing-training/",
+    "legacyPaths": [],
+    "serviceId": "proficiency-testing",
+    "title": "Proficiency Testing Training in Saudi Arabia",
+    "metaTitle": "Proficiency Testing Training in Saudi Arabia | GLOBAQ",
+    "metaDescription": "Proficiency testing training in Saudi Arabia: plan PT participation, select providers, interpret z-scores and act on results under ISO 17025.",
+    "tagline": "Use proficiency testing as evidence of laboratory performance.",
+    "intro": "Training helps laboratories plan PT participation, select suitable providers, interpret reports and take proportionate action when results identify concerns.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-proficiency-testing.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-proficiency-testing-mobile.webp",
+      "alt": "Laboratory staff reviewing a proficiency-testing report beside metal reference artifacts",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: tailored to your scope (quoted on request) | Delivery: in-house, public classroom or online live | Level: intermediate | Includes: real PT report interpretation exercises",
+      "schema": {
+        "educationalLevel": "intermediate"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Laboratory quality managers, technical supervisors and staff responsible for PT planning or result review.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Purpose of proficiency testing and comparison with other quality checks",
+          "Programme planning and provider selection",
+          "Participation and control of submitted results",
+          "Interpretation of PT reports and performance indicators",
+          "Investigation, corrective actions and programme review"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Apply example PT reports to demonstrate evaluation, recordkeeping and improvement decisions.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Design a scope-based PT participation plan",
+          "Interpret the results of a PT round",
+          "Link concerns to investigation and corrective action"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "Stronger monitoring of result validity and documented technical performance."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is PT sufficient on its own to demonstrate competence?",
+          "answer": "No. It is one important element within a wider system of technical competence and quality assurance."
+        },
+        {
+          "question": "How often should a laboratory take part in proficiency testing?",
+          "answer": "Frequency depends on your scope, risk and accreditation body policy. A PT plan should cover the main technical areas of the scope over the accreditation cycle."
+        },
+        {
+          "question": "What should we do after an unsatisfactory PT result?",
+          "answer": "Treat it as nonconforming work: investigate the root cause, assess the impact on reported results, take corrective action and verify its effectiveness.",
+          "courseLinks": [
+            {
+              "id": "root-cause-analysis",
+              "label": "root cause"
+            }
+          ]
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/calibration-program-handling-training/",
+    "legacyPaths": [],
+    "serviceId": "calibration-program-handling",
+    "title": "Calibration Program Handling Training in Saudi Arabia",
+    "metaTitle": "Calibration Management Training in Saudi Arabia | GLOBAQ",
+    "metaDescription": "Calibration management training in Saudi Arabia: equipment status, calibration intervals, certificate review, traceability and out-of-tolerance action.",
+    "tagline": "Manage calibration programmes, traceability and equipment records confidently.",
+    "intro": "Training addresses the organization and control of calibration activities needed to support valid measurement results and reliable equipment use.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-calibration-program-handling.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-calibration-program-handling-mobile.webp",
+      "alt": "Laboratory staff reviewing calibration records beside a handheld measuring instrument",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: tailored to your scope (quoted on request) | Delivery: in-house, public classroom or online live | Level: intermediate | Includes: building a calibration schedule and reviewing real certificates",
+      "schema": {
+        "educationalLevel": "intermediate"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Laboratory equipment custodians, quality staff, calibration coordinators and technical managers.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Equipment identification and calibration status",
+          "Calibration intervals and planning",
+          "Certificates, acceptance criteria and records",
+          "Metrological traceability and provider considerations",
+          "Out-of-tolerance response and impact review"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Build a laboratory-specific calibration schedule and review example equipment records and calibration certificates.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Maintain a controlled calibration programme",
+          "Review equipment calibration evidence",
+          "Handle overdue or unsatisfactory calibration results"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "Improved equipment control and more dependable technical records."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is calibration training the same as calibrating equipment?",
+          "answer": "No. This course focuses on calibration programme management and understanding records; hands-on equipment calibration requires separately defined technical competence."
+        },
+        {
+          "question": "How do we decide calibration intervals?",
+          "answer": "Intervals should be based on manufacturer guidance, usage, stability history, intermediate check results and risk, and reviewed periodically."
+        },
+        {
+          "question": "What should we check on a calibration certificate?",
+          "answer": "Traceability, the calibration laboratory's accredited scope, measured values, uncertainty and whether the results meet your acceptance criteria."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/interlaboratory-comparisons-training/",
+    "legacyPaths": [],
+    "serviceId": "interlaboratory-comparisons",
+    "title": "Interlaboratory Comparisons Training in Saudi Arabia",
+    "metaTitle": "Interlaboratory Comparison Training KSA | GLOBAQ",
+    "metaDescription": "Interlaboratory comparison training in Saudi Arabia: plan comparisons, evaluate results and use them to monitor validity of results under ISO 17025.",
+    "tagline": "Understand laboratory comparisons and the evidence they provide.",
+    "intro": "Training explains how interlaboratory comparisons can support monitoring the validity of results and improve confidence in technical performance.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-interlaboratory-comparisons.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-interlaboratory-comparisons-mobile.webp",
+      "alt": "Laboratory staff comparing measurement results for a reference block",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: tailored to your scope (quoted on request) | Delivery: in-house, public classroom or online live | Level: intermediate | Includes: example comparison report evaluation",
+      "schema": {
+        "educationalLevel": "intermediate"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Laboratory quality and technical staff managing comparisons or reviewing data.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Purpose and types of interlaboratory comparison",
+          "Selection and suitability of comparison activities",
+          "Planning, participation and records",
+          "Results evaluation and performance review",
+          "Investigation and improvement when comparisons reveal concerns"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Work through example comparison reports and document selection, participation and follow-up decisions.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Understand comparison objectives and records",
+          "Assess results and investigate anomalies",
+          "Integrate comparison findings into improvement planning"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "More systematic comparisons and stronger evidence for technical competence."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Are interlaboratory comparisons always the same as proficiency testing?",
+          "answer": "Not necessarily. PT is a particular form of interlaboratory comparison, with specific objectives and arrangements.",
+          "courseLinks": [
+            {
+              "id": "proficiency-testing",
+              "label": "PT"
+            }
+          ]
+        },
+        {
+          "question": "When are interlaboratory comparisons used instead of proficiency testing?",
+          "answer": "When a suitable PT scheme is not available for a test or calibration, a laboratory can arrange comparisons with other competent laboratories."
+        },
+        {
+          "question": "How are interlaboratory comparison results evaluated?",
+          "answer": "Common approaches include z-scores and En numbers, depending on the design of the comparison and the data available."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/laboratory-risk-assessment-training/",
+    "legacyPaths": [],
+    "serviceId": "risk-assessment",
+    "title": "Laboratory Risk Assessment Training in Saudi Arabia",
+    "metaTitle": "Laboratory Risk Assessment Training KSA | GLOBAQ",
+    "metaDescription": "Laboratory risk assessment training in Saudi Arabia: risks to impartiality and valid results, risk registers and proportionate actions under ISO 17025.",
+    "tagline": "Manage technical and operational risks in laboratory activities.",
+    "intro": "Training helps laboratory personnel recognize risks and opportunities affecting the validity of results, impartiality, safety and process consistency.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-risk-assessment.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-risk-assessment-mobile.webp",
+      "alt": "Laboratory staff reviewing a risk register beside a calibration bench",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: tailored to your scope (quoted on request) | Delivery: in-house, public classroom or online live | Level: intermediate | Includes: building a laboratory risk register",
+      "schema": {
+        "educationalLevel": "intermediate"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Laboratory managers, quality and technical personnel and process owners.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Identifying laboratory risks and opportunities",
+          "Assessing significance and prioritizing controls",
+          "Equipment, method, competence and data risks",
+          "Documenting action plans and responsibilities",
+          "Reviewing control effectiveness"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Use scenarios drawn from technical workflows to move from risk identification to practical action planning.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Develop an actionable risk register or equivalent tool",
+          "Select proportionate actions",
+          "Review effectiveness over time"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "More consistent risk-based decisions and clearer responsibilities."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does ISO/IEC 17025 require a specific risk management template?",
+          "answer": "No single template is prescribed. The laboratory should apply approaches appropriate to its risks and activities."
+        },
+        {
+          "question": "What risks must an ISO/IEC 17025 laboratory consider?",
+          "answer": "Risks to impartiality, and risks and opportunities affecting the validity of results, such as staff competence, equipment failure, environmental conditions, data integrity and subcontracting."
+        },
+        {
+          "question": "Can we use ISO 31000 methods for laboratory risk?",
+          "answer": "Yes. ISO 31000 principles can be applied, scaled to the size and complexity of the laboratory."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  },
+  {
+    "path": "/services/laboratory-management/laboratory-root-cause-analysis-training/",
+    "legacyPaths": [],
+    "serviceId": "root-cause-analysis",
+    "title": "Laboratory Root Cause Analysis Training in Saudi Arabia",
+    "metaTitle": "Root Cause Analysis Training for Labs KSA | GLOBAQ",
+    "metaDescription": "Root cause analysis training for laboratories in Saudi Arabia: 5 Whys, fishbone, corrective action and effectiveness checks for ISO 17025 findings.",
+    "tagline": "Identify root causes and prevent recurrence of laboratory nonconformities.",
+    "intro": "Training builds practical competence to investigate errors, deviations, unsatisfactory PT results and audit findings, then develop corrective actions that address underlying causes.",
+    "heroImage": {
+      "src": "/home-media/iso-17025-lab-root-cause-analysis.webp",
+      "mobileSrc": "/home-media/iso-17025-lab-root-cause-analysis-mobile.webp",
+      "alt": "A laboratory quality team reviewing measurement results and investigating a discrepancy",
+      "width": 1280,
+      "height": 960
+    },
+    "primaryAction": "Request Laboratory Training Details",
+    "courseDetails": {
+      "atAGlance": "Course at a glance: Duration: tailored to your scope (quoted on request) | Delivery: in-house, public classroom or online live | Level: intermediate | Includes: investigating real audit and PT findings",
+      "schema": {
+        "educationalLevel": "intermediate"
+      }
+    },
+    "sections": [
+      {
+        "id": "audience",
+        "title": "Who This Service Is For",
+        "body": "Quality officers, laboratory supervisors, technical personnel and internal auditors.",
+        "nav": "Who It’s For"
+      },
+      {
+        "id": "scope",
+        "title": "Scope of Service / Training Topics",
+        "items": [
+          "Distinguishing symptoms, causes and contributing factors",
+          "Common tools such as 5 Whys and cause-and-effect analysis",
+          "Evidence gathering and investigation documentation",
+          "Corrective action planning and assignment",
+          "Effectiveness checks and learning from recurrence"
+        ],
+        "nav": "Training Topics"
+      },
+      {
+        "id": "approach",
+        "title": "Our Practical Approach",
+        "body": "Use example audit findings or technical nonconformities to practice investigating causes and assessing corrective action adequacy.",
+        "nav": "Our Approach"
+      },
+      {
+        "id": "outputs",
+        "title": "Expected Outputs / Learning Outcomes",
+        "items": [
+          "Produce structured root cause assessments",
+          "Link actions to verified causes",
+          "Evaluate whether actions prevent recurrence"
+        ],
+        "nav": "Learning Outcomes"
+      },
+      {
+        "id": "benefits",
+        "title": "Benefits for Your Laboratory",
+        "body": "More effective corrective action and continual improvement."
+      },
+      {
+        "id": "credentials",
+        "title": "Why choose GLOBAQ?",
+        "body": "GLOBAQ's trainers and consultants have implemented ISO/IEC 17025 systems and supported laboratories through accreditation assessments. Our courses use real laboratory case studies and exercises, can be delivered in-house using your own methods and records, and follow our Simple, Effective and Timely (SET) approach."
+      }
+    ],
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does root cause analysis simply mean correcting an individual mistake?",
+          "answer": "No. It investigates why the problem arose and whether systemic controls need improvement."
+        },
+        {
+          "question": "Which root cause analysis tools are covered?",
+          "answer": "Common tools such as 5 Whys, cause-and-effect (fishbone) diagrams and fault tree thinking, applied to laboratory nonconformities."
+        },
+        {
+          "question": "Will this help us respond to accreditation body findings?",
+          "answer": "Yes. Strong root cause analysis is essential for corrective actions that accreditation bodies will accept."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Next Step",
+      "body": "Contact GLOBAQ at info@globaqksa.com, or call or WhatsApp +966 53 076 7286, to request Laboratory Training Details.",
+      "action": "Request Laboratory Training Details",
+      "whatsapp": "WhatsApp Us",
+      "backLabel": "Back to Laboratory Accreditation Support"
+    }
+  }
+]

@@ -12,7 +12,7 @@
   "groups": [
     {
       "id": "core-management-systems",
-      "title": "Core management systems and process improvement",
+      "title": "Core management systems",
       "jumpLabel": "Core management systems",
       "services": [
         {
@@ -61,18 +61,21 @@
           "id": "iso-31000",
           "title": "Risk Management",
           "standard": "ISO 31000",
+          "detailPath": "/services/iso-31000-consultancy/",
           "description": "Integrate risk-based thinking into strategic and operational decisions. Our consultancy supports risk framework review, risk criteria, identification and analysis, treatment planning, monitoring and reporting."
         },
         {
           "id": "iso-42001",
           "title": "Artificial Intelligence Management System",
           "standard": "ISO/IEC 42001",
+          "detailPath": "/services/iso-42001-consultancy/",
           "description": "Establish responsible AI governance and manage AI-related risks. Our consultancy supports AI system inventory and scope, AI risk and impact assessment, governance roles and policies, lifecycle controls, monitoring and certification readiness."
         },
         {
           "id": "iso-39001",
           "title": "Road Traffic Safety Management System",
           "standard": "ISO 39001",
+          "detailPath": "/services/iso-39001-consultancy/",
           "description": "Strengthen road traffic safety and fleet risk management. Our consultancy supports road traffic safety gap assessment, exposure and risk factors, safety objectives, operational controls, incident review and audit readiness."
         }
       ]
@@ -86,12 +89,14 @@
           "id": "iso-50001",
           "title": "Energy Management System",
           "standard": "ISO 50001",
+          "detailPath": "/services/iso-50001-consultancy/",
           "description": "Improve energy performance and identify energy efficiency opportunities. Our consultancy supports energy review, significant energy uses, energy baselines and indicators, energy objectives and action plans, monitoring and certification readiness."
         },
         {
           "id": "iso-55001",
           "title": "Asset Management System",
           "standard": "ISO 55001",
+          "detailPath": "/services/iso-55001-consultancy/",
           "description": "Align asset lifecycle decisions, performance and organizational objectives. Our consultancy supports asset management gap assessment, objectives and strategic asset management planning, lifecycle planning, risk and performance controls, audit readiness."
         }
       ]
@@ -108,30 +113,35 @@
               "id": "iso-26000",
               "title": "Social Responsibility",
               "standard": "ISO 26000",
+              "detailPath": "/services/iso-26000-consultancy/",
               "description": "Embed responsible business practices and stakeholder engagement. Our consultancy supports social responsibility review, stakeholder mapping, human rights and labour practices, ethical conduct and environmental responsibility, action planning."
             },
             {
               "id": "iso-20121",
               "title": "Event Sustainability Management System",
               "standard": "ISO 20121",
+              "detailPath": "/services/iso-20121-consultancy/",
               "description": "Integrate sustainability into event planning and delivery. Our consultancy supports event sustainability gap assessment, stakeholder needs, environmental, social and economic issues, supplier controls, performance evaluation and certification readiness."
             },
             {
               "id": "iso-59004",
               "title": "Circular Economy Principles and Implementation",
               "standard": "ISO 59004",
+              "detailPath": "/services/iso-59004-consultancy/",
               "description": "Apply circular economy principles to strategy and operations. Our consultancy supports current-state assessment, resource flow review, circular economy principles, opportunity prioritization, implementation roadmap."
             },
             {
               "id": "iso-59010",
               "title": "Circular Economy Transition",
               "standard": "ISO 59010",
+              "detailPath": "/services/iso-59010-consultancy/",
               "description": "Transition toward circular business models and value networks. Our consultancy supports business model assessment, value network mapping, circular opportunities, transition action planning, performance monitoring."
             },
             {
               "id": "iso-59020",
               "title": "Circularity Performance Measurement",
               "standard": "ISO 59020",
+              "detailPath": "/services/iso-59020-consultancy/",
               "description": "Measure circularity performance and identify improvement opportunities. Our consultancy supports measurement boundaries, indicator selection, data quality review, measurement and reporting, improvement planning."
             }
           ]
@@ -143,29 +153,34 @@
               "id": "iso-14064",
               "title": "Greenhouse Gas Management",
               "standard": "ISO 14064",
+              "detailPath": "/services/iso-14064-consultancy/",
               "description": "Develop credible greenhouse gas inventories and emissions reduction project accounting. Our consultancy supports organizational boundaries and GHG inventory under ISO 14064-1, emissions data and calculation methods, ISO 14064-2 project accounting, reporting and verification readiness."
             },
             {
               "id": "iso-14090",
               "title": "Climate Change Adaptation",
               "standard": "ISO 14090",
+              "detailPath": "/services/iso-14090-consultancy/",
               "description": "Build resilience to current and future climate impacts. Our consultancy supports climate context review, vulnerability and risk assessment using ISO 14091 where relevant, adaptation priorities, implementation planning, monitoring."
             },
             {
               "id": "iso-14068",
               "title": "Carbon Neutrality",
               "standard": "ISO 14068",
+              "detailPath": "/services/iso-14068-consultancy/",
               "description": "Develop a credible approach to carbon neutrality and transparent reporting. Our consultancy supports carbon footprint boundary review, emissions reduction priorities, carbon neutrality management planning, residual emissions and appropriate credits, reporting evidence."
             },
             {
               "id": "iwa-42",
               "title": "Net Zero Guidelines",
               "standard": "IWA 42",
+              "detailPath": "/services/iwa-42-net-zero-consultancy/",
               "description": "Develop a structured pathway toward net zero greenhouse gas emissions. Our consultancy supports net zero commitment and scope, emissions baseline, interim and long-term targets, reduction roadmap, progress monitoring."
             },
             {
               "id": "climate-transition-planning",
               "title": "Climate Change Mitigation and Transition Planning",
+              "detailPath": "/services/climate-transition-planning/",
               "description": "Translate climate commitments into coordinated decarbonization actions. Our consultancy supports transition risk and opportunity review, decarbonization options, implementation milestones, responsibilities and resource planning, progress reporting."
             }
           ]
@@ -181,18 +196,21 @@
           "id": "iso-14065",
           "title": "Environmental Information Validation and Verification Bodies",
           "standard": "ISO 14065",
+          "detailPath": "/services/iso-14065-consultancy/",
           "description": "Strengthen competence and impartiality in environmental information assurance. Our consultancy supports applicable programme requirements, competence criteria, impartiality controls, validation and verification processes, accreditation readiness."
         },
         {
           "id": "iso-17029",
           "title": "Validation and Verification Bodies",
           "standard": "ISO/IEC 17029",
+          "detailPath": "/services/iso-17029-consultancy/",
           "description": "Establish competent, consistent and impartial validation and verification processes. Our consultancy supports scope and programme review, impartiality and competence controls, engagement and evidence procedures, independent review and decision processes, accreditation readiness."
         },
         {
           "id": "iso-17020",
           "title": "Inspection Body Accreditation",
           "standard": "ISO/IEC 17020",
+          "detailPath": "/services/iso-17020-consultancy/",
           "description": "Strengthen impartiality, competence and consistency in inspection activities. Our consultancy supports gap assessment, impartiality and independence controls, personnel competence, inspection procedures and records, internal audit and accreditation readiness."
         },
         {
@@ -201,8 +219,8 @@
           "standard": "ISO/IEC 17025",
           "description": "Strengthen technical competence and the reliability of test and calibration results. Our consultancy supports gap assessment, method validation and measurement uncertainty, impartiality and quality controls, internal audit and accreditation readiness.",
           "link": {
-            "to": "/services/laboratory-management-services",
-            "title": "Explore laboratory accreditation support"
+            "to": "/services/laboratory-management/",
+            "title": "Learn More"
           }
         }
       ]

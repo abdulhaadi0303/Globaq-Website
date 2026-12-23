@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
+import Breadcrumbs from "./Breadcrumbs";
 import SEO from "./SEO";
 import PageSchema from "./PageSchema";
 
@@ -120,6 +121,7 @@ function AboutUs() {
 
             <div className="py-20 md:py-28 px-4 md:px-8 bg-gradient-to-br from-gray-50 to-orange-50">
                 <div className="max-w-4xl mx-auto text-center">
+                    <Breadcrumbs path="/AboutUs" className="mb-5 text-left" />
                     <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 leading-tight mb-6">
                         Your ISO 9001 Quality Management Consulting Partner in the{" "}
                         <span className="text-orange-500">Eastern Province</span>

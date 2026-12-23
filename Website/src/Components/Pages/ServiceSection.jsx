@@ -1,7 +1,7 @@
 /* eslint-disable react/prop-types -- Section props come from local page content. */
 export default function ServiceSection({ id, title, background = "bg-white", children }) {
   return (
-    <section id={id} className={`scroll-mt-44 py-14 lg:py-20 ${background}`}>
+    <section id={id} className={`scroll-mt-[calc(var(--site-header-height,80px)+1rem)] py-14 lg:py-20 ${background}`}>
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="mb-8 max-w-4xl" data-reveal>
           <span aria-hidden="true" className="mb-5 block h-1 w-14 rounded-full bg-orange-500" />

@@ -1,6 +1,11 @@
 import { landing as auditAssistance, services as auditServices } from "./Pages/Audit Assistance/content.json";
 import isoConsultancy from "./Pages/ISOConsultancy/content.json";
 
+import laboratory from "./Pages/Laboratory Quality Management System Services/landing-content.json";
+import { laboratoryCourses } from "./Pages/Laboratory Quality Management System Services/laboratoryTraining";
+
+const laboratoryRoutes = Object.fromEntries(laboratory.services.items.map(({ id, to }) => [id, to]));
+
 const dropdownData = [
 
   // 1 - Management System Audits
@@ -16,10 +21,18 @@ const dropdownData = [
       {
         label: "Project Quality Assessments",
         route: "services/management-system-audits-saudi-arabia/project-quality-assessments/",
+        inlineSubmenu: true,
+        subItems: [
+          { label: "Schedule Q - Quality Assessment", route: "services/management-system-audits-saudi-arabia/project-quality-assessments/#saudi-aramco-schedule-q-quality-assessment" },
+        ],
       },
       {
         label: "Project Safety Assessment",
         route: "services/management-system-audits-saudi-arabia/project-safety-assessment/",
+        inlineSubmenu: true,
+        subItems: [
+          { label: "Schedule D - Safety Assessment", route: "services/management-system-audits-saudi-arabia/project-safety-assessment/#saudi-aramco-schedule-d-safety-assessment-and-cssp-review" },
+        ],
       },
     ],
   },
@@ -36,7 +49,7 @@ const dropdownData = [
         subItems: [
           { label: "ISO Lead Auditor Training", route: "services/trainings/iso-lead-auditor-training/" },
           { label: "ISO Internal Auditor Training", route: "services/trainings/iso-internal-auditor-training/" },
-          { label: "ISO Awareness Training", route: "services/trainings/iso-awareness-training/" },
+          { label: "ISO Awareness and Foundation Training", route: "services/trainings/iso-awareness-training/" },
           { label: "ISO Implementation Training", route: "services/trainings/iso-implementation-training/" },
         ],
       },
@@ -44,9 +57,10 @@ const dropdownData = [
         label: "Other Trainings",
         inlineSubmenu: true,
         subItems: [
-          { label: "Six Sigma Training", route: "services/trainings/six-sigma-training/" },
-          { label: "Sustainability Training", route: "services/trainings/sustainability-training/" },
-          { label: "Risk Assessment Training", route: "services/trainings/risk-assessment-training/" },
+          { label: "Six Sigma & Lean Six Sigma Training", route: "services/trainings/six-sigma-training/" },
+          { label: "ESG & Sustainability Training", route: "services/trainings/sustainability-training/" },
+          { label: "Risk Assessment & HIRAC Training", route: "services/trainings/risk-assessment-training/" },
+          { label: "Root Cause Analysis Training", route: "services/trainings/#root-cause-analysis-training" },
           { label: "HACCP Awareness Training", route: "services/trainings/haccp-training/" },
           { label: "Saudi Aramco Awareness Training", route: "services/trainings/saudi-aramco-awareness-training/" },
           { label: "Management System Implementation Training", route: "services/trainings/implementation-training/" },
@@ -61,38 +75,34 @@ const dropdownData = [
     grouped: true,
     items: isoConsultancy.groups.flatMap((group) => group.subgroups ?? [group]).map(({ title, services }) => ({
       label: title,
-      subItems: services.map(({ id, title: serviceTitle, standard, detailPath }) => ({
+      subItems: services.map(({ id, title: serviceTitle, standard, detailPath, link }) => ({
         label: serviceTitle,
         standard,
-        route: detailPath ?? `${isoConsultancy.path}#${id}`,
+        route: detailPath ?? link?.to ?? `${isoConsultancy.path}#${id}`,
+        sectionOrigin: !detailPath && link ? isoConsultancy.path : undefined,
       })),
     })),
   },
 
   // 4 - Lab Quality Management System Services
   {
-    title: "Laboratory Management Services (17025)",
-    activeRoutes: ["services/laboratory-management-services", "LaboratoryQualityManagementSystemServices"],
+    title: "Laboratory Accreditation Support Services",
+    route: laboratory.path,
+    activeRoutes: [laboratory.legacyPath, "LaboratoryQualityManagementSystemServices"],
     items: [
-      { label: "Consultancy" , route: "LaboratoryQualityManagementSystemServices/Consultancy" },
+      { label: "ISO/IEC 17025 Laboratory Accreditation Consultancy", route: laboratoryRoutes.consultancy },
       {
-        label: "Training", route: "LaboratoryQualityManagementSystemServices/Training",
-        subItems: [
-          "ISO/IEC 17025:2017 Awareness training",
-          "ISO/IEC 17025:2017 Internal auditor training",
-          "Measurement uncertainty training",
-          "Proficiency testing training",
-          "Risk assessment training",
-          "Root cause analysis training",
-        ].map((item) => ({
-          label: item,
-          route: "LaboratoryQualityManagementSystemServices/Training"
+        label: "Laboratory Training Programmes",
+        route: laboratoryRoutes.training,
+        inlineSubmenu: true,
+        subItems: laboratoryCourses.filter(({ path }) => path).map(({ title, legacyLabel, path, published }) => ({
+          label: published ? title : legacyLabel,
+          route: path,
         })),
       },
-      { label: "Implementation Support" ,route: "LaboratoryQualityManagementSystemServices/ImplementationSupport"},
-      { label: "Third Party Internal Audit" ,route: "LaboratoryQualityManagementSystemServices/3rdPartyInternalAudit"},
-      { label: "Support for Internal Audit" ,route: "LaboratoryQualityManagementSystemServices/SupportforInternalAudit"},
-      { label: "Support for Accreditation Process" ,route: "LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess"},
+      { label: "ISO/IEC 17025 Implementation Support", route: laboratoryRoutes.implementation },
+      { label: "Laboratory Internal Audit Support", route: laboratoryRoutes.audit },
+      { label: "Laboratory Accreditation Process Support", route: laboratoryRoutes.accreditation },
     ],
   },
   // 5- Audit Assistance

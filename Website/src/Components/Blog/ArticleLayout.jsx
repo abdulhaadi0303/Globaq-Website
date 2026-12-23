@@ -1,7 +1,8 @@
 /* eslint-disable react/prop-types -- Article metadata and sections come from the blog modules. */
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { FiCheckCircle, FiChevronDown, FiChevronRight, FiClock } from "react-icons/fi";
+import { FiCheckCircle, FiChevronDown, FiClock } from "react-icons/fi";
+import Breadcrumbs from "../Breadcrumbs";
 import SEO from "../SEO";
 import PageSchema from "../PageSchema";
 import BlogContactBand from "./BlogContactBand";
@@ -106,13 +107,7 @@ export default function ArticleLayout({ post, sections, inquiry, supportingImage
         />
         <div className="blog-wrap article-hero-inner">
           <div className="blog-hero-top">
-            <nav className="blog-breadcrumbs" aria-label="Breadcrumb">
-              <ol>
-                <li><Link to="/">Home</Link></li>
-                <li><FiChevronRight aria-hidden="true" /><Link to={BLOG_PATH}>Blog</Link></li>
-                <li><FiChevronRight aria-hidden="true" /><span aria-current="page">{post.breadcrumb ?? post.title}</span></li>
-              </ol>
-            </nav>
+            <Breadcrumbs path={path} parentPath={BLOG_PATH} label={post.title} className="blog-breadcrumbs" />
             <img className="blog-hero-logo" src="/Logo.webp" alt="GLOBAQ" width="1600" height="398" />
           </div>
           <div className="article-hero-copy" data-blog-reveal>

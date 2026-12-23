@@ -477,26 +477,6 @@
   font-size: .875rem;
 }
 
-.blog-breadcrumbs ol,
-.blog-breadcrumbs li {
-  display: flex;
-  align-items: baseline;
-  gap: .45rem;
-}
-
-.blog-breadcrumbs ol {
-  flex-wrap: wrap;
-}
-
-.blog-breadcrumbs li:last-child {
-  flex: 0 1 auto;
-}
-
-.blog-breadcrumbs svg {
-  align-self: center;
-  flex: none;
-}
-
 .blog-breadcrumbs a:hover,
 .article-hero .blog-tag:hover {
   text-decoration: underline;

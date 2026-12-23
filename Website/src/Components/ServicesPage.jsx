@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
+import Breadcrumbs from "./Breadcrumbs";
 import SEO from "./SEO";
 import PageSchema from "./PageSchema";
 
@@ -24,11 +25,6 @@ function ServicesPage() {
             description: "Expert audit assistance and comprehensive solutions to ensure successful compliance assessments.",
             fullDescription: "We provide expert audit assistance and comprehensive solutions to ensure successful compliance assessments. Our experienced team supports organizations through internal audits, third-party audits, and compliance reviews with proven methodologies."
         }, 
-        "laboratory-management-services": {
-            title: "Laboratory Management System Services",
-            description: "Complete laboratory management services and ISO/IEC 17025:2017 accreditation support.",
-            fullDescription: "Our laboratory management system services provide complete support for ISO/IEC 17025:2017 accreditation. We offer consultancy, training, implementation support, and ongoing assistance to ensure your laboratory meets the highest international standards."
-        },
         "iso-consultancy": {
             title: "ISO Consultancy",
             description: "Expert ISO consultancy services helping organizations achieve and maintain ISO certifications.",
@@ -158,6 +154,7 @@ function ServicesPage() {
 
                 
             <div className="max-w-6xl mx-auto px-4 md:px-8">
+                <Breadcrumbs path={location.pathname} label={service.title} className="mb-5" />
                 {/* Header Section */}
                 <div className="text-center mb-16">
                     <div className="flex items-center justify-center mb-8">

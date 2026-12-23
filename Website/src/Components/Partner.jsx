@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import Breadcrumbs from "./Breadcrumbs";
 import SEO from './SEO';
 
 const GoogleSheets_PartnerForm  = "https://script.google.com/macros/s/AKfycbxj76heGerfAqTeM5VwhR_pi_-0vtMvo9Zw7SxK9-eqnU2x32oRb8INHYYcySw0spvn/exec";
@@ -204,6 +205,7 @@ console.log('Submitting partner application:', submissionData);
         path="/Partner"
       />
       <div className="max-w-4xl mx-auto">
+        <Breadcrumbs path="/Partner" label="Become a Partner" className="mb-5" />
         {/* Header with floating animation */}
         <div className="text-center mb-12 animate-fade-in">
           <div className="inline-block p-6 bg-white rounded-full shadow-lg mb-6 transform hover:scale-105 transition-transform duration-300">

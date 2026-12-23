@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { FiChevronDown, FiChevronRight, FiClock, FiSearch } from "react-icons/fi";
+import { FiChevronDown, FiClock, FiSearch } from "react-icons/fi";
+import Breadcrumbs from "../Breadcrumbs";
 import SEO from "../SEO";
 import BlogContactBand from "./BlogContactBand";
 import posts from "./posts.json";
@@ -60,12 +61,7 @@ export default function BlogIndex() {
           />
           <div className="blog-wrap blog-masthead-inner">
             <div className="blog-hero-top">
-              <nav className="blog-breadcrumbs" aria-label="Breadcrumb">
-                <ol>
-                  <li><Link to="/">Home</Link></li>
-                  <li><FiChevronRight aria-hidden="true" /><span aria-current="page">Blog</span></li>
-                </ol>
-              </nav>
+              <Breadcrumbs path={BLOG_PATH} className="blog-breadcrumbs" />
               <img className="blog-hero-logo" src="/Logo.webp" alt="GLOBAQ" width="1600" height="398" />
             </div>
             <div className="blog-masthead-copy">

@@ -1,0 +1,186 @@
+{
+  "path": "/services/laboratory-management/",
+  "legacyPath": "/services/laboratory-management-services",
+  "title": "ISO/IEC 17025 Consultancy and Laboratory Accreditation Support in Saudi Arabia",
+  "metaTitle": "ISO 17025 Consultancy & Accreditation Saudi Arabia | GLOBAQ",
+  "metaDescription": "ISO 17025 consultancy and accreditation support in Saudi Arabia: gap analysis, LQMS, training, internal audit and SAAC assessment support.",
+  "tagline": "Get your testing or calibration laboratory accredited, with an expert partner at every step.",
+  "intro": "GLOBAQ provides ISO/IEC 17025 consultancy and laboratory accreditation support in Saudi Arabia. We help testing and calibration laboratories build a practical laboratory quality management system (LQMS), train their teams, prove technical competence and prepare for assessment by the Saudi Accreditation Center (SAAC) or another recognized accreditation body. We stay with you through the application, the assessment visits and the closure of findings.",
+  "heroImage": {
+    "src": "/home-media/iso-17025-laboratory-accreditation.webp",
+    "mobileSrc": "/home-media/iso-17025-laboratory-accreditation-mobile.webp",
+    "alt": "Laboratory quality professionals reviewing a record beside calibration equipment",
+    "width": 1280,
+    "height": 960
+  },
+  "actions": {
+    "readiness": "Book a Free 30-Minute Readiness Call",
+    "proposal": "Request a Proposal",
+    "finalProposal": "Request ISO/IEC 17025 Proposal",
+    "whatsapp": "WhatsApp Us"
+  },
+  "overview": {
+    "title": "What is ISO/IEC 17025?",
+    "body": "ISO/IEC 17025:2017 is the international standard for the competence, impartiality and consistent operation of testing and calibration laboratories. Unlike ISO 9001, it is not a certification. Laboratories are accredited by an independent accreditation body, which assesses both the management system and the technical competence behind every test or calibration in the requested scope.",
+    "lead": "The standard covers five areas:",
+    "clauses": [
+      "General requirements: Impartiality and confidentiality.",
+      "Structural requirements: Legal identity, organization, responsibilities and authorities.",
+      "Resource requirements: Personnel competence, facilities and environmental conditions, equipment, metrological traceability and externally provided products and services.",
+      "Process requirements: Review of requests, method selection, verification and validation, sampling, technical records, measurement uncertainty, ensuring the validity of results, reporting, complaints and nonconforming work.",
+      "Management system requirements: Documentation, risks and opportunities, corrective action, internal audit and management review."
+    ]
+  },
+  "benefits": {
+    "title": "Why ISO/IEC 17025 accreditation matters in Saudi Arabia",
+    "items": [
+      "Win more work: Major clients, government entities and projects in oil and gas, construction and industry often require test and calibration results from accredited laboratories.",
+      "Be found by clients: Accredited laboratories are listed in the accreditation body's public directory of accredited laboratories.",
+      "International acceptance: SAAC is recognized under the ILAC arrangement for testing and calibration laboratories, which supports acceptance of accredited results across borders.",
+      "Reliable results: Fewer retests, disputes and complaints because methods, equipment and staff competence are controlled."
+    ]
+  },
+  "services": {
+    "title": "Our laboratory accreditation support services",
+    "items": [
+      {
+        "title": "ISO/IEC 17025 Consultancy",
+        "body": "Gap analysis, LQMS design and a clear roadmap to accreditation, tailored to your tests or calibrations.",
+        "label": "Learn More",
+        "to": "/services/laboratory-management/iso-17025-consultancy/",
+        "id": "consultancy"
+      },
+      {
+        "title": "ISO/IEC 17025 Training Courses",
+        "body": "Nine laboratory courses, from awareness and auditor training to measurement uncertainty and proficiency testing.",
+        "label": "Explore Training",
+        "to": "/services/laboratory-management/trainings/",
+        "id": "training"
+      },
+      {
+        "title": "ISO/IEC 17025 Implementation Support",
+        "body": "On-site support to turn procedures into daily practice, records and evidence.",
+        "label": "Learn More",
+        "to": "/services/laboratory-management/iso-17025-implementation-support/",
+        "id": "implementation"
+      },
+      {
+        "title": "Laboratory Internal Audit Support",
+        "body": "Independent internal audits of management and technical requirements, with auditor mentoring.",
+        "label": "Learn More",
+        "to": "/services/laboratory-management/laboratory-internal-audit-support/",
+        "id": "audit"
+      },
+      {
+        "title": "Accreditation Process Support",
+        "body": "Application preparation, coordination with the accreditation body, assessment visits and closure of findings.",
+        "label": "Learn More",
+        "to": "/services/laboratory-management/laboratory-accreditation-process-support/",
+        "id": "accreditation"
+      }
+    ]
+  },
+  "process": {
+    "title": "Our 10-step route to ISO/IEC 17025 accreditation",
+    "steps": [
+      "Step 1: Gap analysis: Review your current practices, scope and evidence.",
+      "Step 2: Project plan: Agree priorities, owners and a target accreditation date.",
+      "Step 3: Staff training: Build awareness and technical competence across the team.",
+      "Step 4: Management system development: Quality manual, procedures, forms and technical records.",
+      "Step 5: Internal auditor training: Qualify your own internal auditors.",
+      "Step 6: System implementation: Generate the records and evidence assessors will review.",
+      "Step 7: Internal audit cycles: Verify management and technical requirements.",
+      "Step 8: Management review: Review performance, risks and readiness.",
+      "Step 9: Readiness confirmation: Our lead consultant confirms readiness before you apply.",
+      "Step 10: Accreditation support: Application, assessment visits and closure of findings."
+    ]
+  },
+  "readiness": {
+    "title": "Is your laboratory ready for ISO/IEC 17025 accreditation?",
+    "intro": "Ask yourself these six questions. Each “no” is a gap we can help you close.",
+    "questions": [
+      "Is your accreditation scope defined, with the exact tests or calibrations and methods?",
+      "Are all staff authorized for the activities they perform, with competence records?",
+      "Is every critical piece of equipment calibrated with traceable certificates?",
+      "Have your methods been verified or validated, with records?",
+      "Do you take part in proficiency testing or interlaboratory comparisons?",
+      "Have you completed at least one internal audit and management review?"
+    ]
+  },
+  "laboratories": {
+    "title": "Laboratories we support",
+    "body": "Construction materials and geotechnical testing; petroleum, oil and gas testing; environmental, water and food testing; chemical and metallurgical testing; mechanical testing and NDT; calibration laboratories (dimensional, pressure, temperature, mass and electrical); in-house industrial quality control laboratories; and university and research laboratories."
+  },
+  "topics": {
+    "title": "Technical topics we help you master",
+    "body": "Metrological traceability and calibration programmes; method verification and validation; measurement uncertainty estimation; proficiency testing and interlaboratory comparisons; quality control of results; decision rules and statements of conformity; impartiality and risk; technical records and reporting; corrective action and root cause analysis."
+  },
+  "credentials": {
+    "title": "Why choose GLOBAQ for ISO/IEC 17025?",
+    "items": [
+      "Hands-on ISO/IEC 17025 experience: Our lead consultant has implemented ISO/IEC 17025 and ISO/IEC 17020 systems for testing, calibration and inspection organizations.",
+      "End-to-end accreditation support: From gap analysis to the application, assessment visits and closure of accreditation body findings.",
+      "Exemplar Global–approved training: ISO/IEC 17025 internal auditor and lead auditor courses, plus measurement uncertainty and proficiency testing training.",
+      "Experienced auditors: CQI-IRCA lead auditors and Saudi Aramco–approved auditors on our team. GLOBAQ is itself ISO 9001:2015 certified.",
+      "Practical, not paperwork: Our Simple, Effective and Timely (SET) approach builds records your analysts will actually keep.",
+      "Local presence: Based in Al Khobar, supporting laboratories in Dammam, Jubail, Riyadh, Jeddah and across the Kingdom."
+    ]
+  },
+  "related": {
+    "title": "Related services",
+    "body": "Inspection bodies can explore ISO/IEC 17020 Inspection Body Accreditation. Validation and verification bodies can explore ISO/IEC 17029 and ISO 14065. Organizations with wider systems can integrate laboratory controls with ISO 9001 Quality Management.",
+    "links": [
+      {
+        "label": "ISO/IEC 17020 Inspection Body Accreditation",
+        "id": "iso-17020"
+      },
+      {
+        "label": "ISO/IEC 17029",
+        "id": "iso-17029"
+      },
+      {
+        "label": "ISO 14065",
+        "id": "iso-14065"
+      },
+      {
+        "label": "ISO 9001 Quality Management",
+        "id": "iso-9001"
+      }
+    ]
+  },
+  "faqs": {
+    "title": "ISO/IEC 17025 frequently asked questions",
+    "items": [
+      {
+        "question": "What is the difference between ISO/IEC 17025 accreditation and ISO 9001 certification?",
+        "answer": "ISO 9001 certification confirms a quality management system. ISO/IEC 17025 accreditation confirms that a laboratory is technically competent to produce valid results for a defined scope of tests or calibrations. Accreditation is granted by an accreditation body, not a certification body."
+      },
+      {
+        "question": "Who grants ISO/IEC 17025 accreditation in Saudi Arabia?",
+        "answer": "The Saudi Accreditation Center (SAAC) is the national accreditation body. Depending on client requirements, laboratories may also use the GCC Accreditation Center (GAC) or another accreditation body recognized under the ILAC arrangement. GLOBAQ supports you whichever body you choose; we do not grant accreditation."
+      },
+      {
+        "question": "How long does ISO/IEC 17025 accreditation take?",
+        "answer": "Most laboratories need 6 to 12 months from gap analysis to accreditation decision. The timeline depends on scope size, existing practices, proficiency testing availability and the accreditation body's assessment schedule."
+      },
+      {
+        "question": "How much does ISO/IEC 17025 accreditation cost?",
+        "answer": "There are two parts: consultancy fees and the accreditation body's application, assessment and annual fees. Both depend on the number of tests or calibrations, sites and staff. GLOBAQ provides a fixed consultancy quotation after a short scoping call."
+      },
+      {
+        "question": "Can medical laboratories use ISO/IEC 17025?",
+        "answer": "Medical laboratories are normally accredited to ISO 15189. ISO/IEC 17025 applies to testing and calibration laboratories in other sectors."
+      },
+      {
+        "question": "Can you help us extend our scope or close assessment findings?",
+        "answer": "Yes. We support scope extensions, surveillance and reassessment preparation, root cause analysis and corrective actions for accreditation body findings."
+      }
+    ]
+  },
+  "enquiry": {
+    "title": "Start your accreditation journey",
+    "body": "Tell us about your laboratory, its tests or calibrations and your target accreditation date. Email info@globaqksa.com, call or WhatsApp +966 53 076 7286, or use the enquiry form for a tailored proposal.",
+    "email": "info@globaqksa.com",
+    "phone": "+966 53 076 7286"
+  }
+}

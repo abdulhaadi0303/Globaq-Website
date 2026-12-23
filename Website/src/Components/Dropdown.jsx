@@ -2,7 +2,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import dropdownData from "./data.jsx";
-import { getNavigationCurrent, getNavigationHref, headerLinks } from "./navigation";
+import { getDropdownCurrent, getNavigationCurrent, getNavigationHref, getNavigationLinkState, headerLinks } from "./navigation";
 
 const activeLinkStyle = "[&[aria-current]]:text-orange-700";
 
@@ -131,15 +131,16 @@ function GroupedDropdownItems({ groups, onNavigate }) {
         <div key={label} className="min-w-0 rounded-lg border border-orange-100 bg-orange-50/50 p-2">
           <p className="px-2 pb-2 pt-1 text-sm font-bold leading-snug text-orange-900">{label}</p>
           <ul aria-label={label} className="space-y-0.5">
-            {subItems.map(({ label: service, standard, route }) => (
+            {subItems.map(({ label: service, standard, route, sectionOrigin }) => (
               <li key={route}>
                 <Link
                   to={getNavigationHref(route)}
+                  state={getNavigationLinkState(route, sectionOrigin)}
                   onClick={onNavigate}
                   className="block rounded-md px-2 py-1.5 text-sm leading-snug text-gray-800 hover:bg-orange-100 hover:text-orange-950 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600"
                 >
                   {standard && <span className="block font-semibold">{standard}</span>}
-                  {service}
+                  <span className={standard ? undefined : "block text-balance font-semibold"}>{service}</span>
                 </Link>
               </li>
             ))}
@@ -291,7 +292,8 @@ function HeaderLink({ item, pathname }) {
 }
 
 function DropdownMenu() {
-  const { pathname } = useLocation();
+  const location = useLocation();
+  const { pathname } = location;
   const row1Dropdowns = dropdownData.slice(0, 2);
   const row2Dropdowns = dropdownData.slice(2);
 
@@ -303,7 +305,7 @@ function DropdownMenu() {
           <HeaderLink item={headerLinks.home} pathname={pathname} />
           <HeaderLink item={headerLinks.about} pathname={pathname} />
           {row1Dropdowns.map((dropdown) => (
-            <Dropdown key={dropdown.title} {...dropdown} current={getNavigationCurrent(pathname, dropdown)} />
+            <Dropdown key={dropdown.title} {...dropdown} current={getDropdownCurrent(location, dropdown)} />
           ))}
           <HeaderLink item={headerLinks.blog} pathname={pathname} />
           <HeaderLink item={headerLinks.contact} pathname={pathname} />
@@ -312,7 +314,7 @@ function DropdownMenu() {
         {/* Row 2: Remaining dropdowns */}
         <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
           {row2Dropdowns.map((dropdown) => (
-            <Dropdown key={dropdown.title} {...dropdown} current={getNavigationCurrent(pathname, dropdown)} />
+            <Dropdown key={dropdown.title} {...dropdown} current={getDropdownCurrent(location, dropdown)} />
           ))}
         </div>
       </div>

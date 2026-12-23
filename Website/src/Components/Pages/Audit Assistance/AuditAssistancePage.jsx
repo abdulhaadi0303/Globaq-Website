@@ -9,8 +9,9 @@ import ServiceExplorer from "../ServiceExplorer";
 import ServiceHero from "../ServiceHero";
 import ServiceSection from "../ServiceSection";
 import useServiceReveals from "../useServiceReveals";
-import { enquiry, landing, services as auditServices } from "./content.json";
+import { enquiry, services as auditServices } from "./content.json";
 import isoConsultancy from "../ISOConsultancy/content.json";
+import laboratory from "../Laboratory Quality Management System Services/landing-content.json";
 
 const siteUrl = "https://globaqksa.com";
 const enquiryPath = "/ContactUs";
@@ -22,7 +23,10 @@ const serviceCards = Object.values(auditServices);
 const relatedServices = {
   isoConsultancy: { title: "ISO Consultancy", to: isoConsultancy.path },
   vendorAssessment: { title: "Vendor Assessment", to: "/services/management-system-audits-saudi-arabia/vendor-assessment/" },
-  laboratoryAccreditation: { title: "Laboratory Accreditation Support", to: "/LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess" },
+  laboratoryAccreditation: {
+    title: "Laboratory Accreditation Support",
+    to: laboratory.services.items.find(({ id }) => id === "accreditation").to,
+  },
 };
 const sectionLabels = {
   "audit-readiness": "Overview",
@@ -135,12 +139,6 @@ export default function AuditAssistancePage({ content, image, service = "general
   const pageRef = useServiceReveals();
   const pageUrl = `${siteUrl}${content.path}`;
   const services = content.sections.find(({ id }) => id === "audit-assistance-services");
-  const currentService = auditServices[service];
-  const breadcrumbs = [
-    { name: "Home", path: "/" },
-    ...(currentService ? [{ name: "Audit Assistance", path: landing.path }] : []),
-    { name: currentService?.title ?? "Audit Assistance", path: content.path },
-  ];
 
   return (
     <article ref={pageRef} className="bg-white pt-[76px] text-base leading-relaxed text-gray-800 max-md:pt-[50px] [&_p]:mb-4 [&_p]:text-gray-600">
@@ -154,13 +152,6 @@ export default function AuditAssistancePage({ content, image, service = "general
         provider: { "@type": "LocalBusiness", name: "GLOBAQ KSA", url: siteUrl },
         areaServed: { "@type": "Country", name: "Saudi Arabia" },
       }} />
-      <PageSchema id="page-schema-audit-breadcrumb" data={{
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: breadcrumbs.map(({ name, path }, index) => ({
-          "@type": "ListItem", position: index + 1, name, item: `${siteUrl}${path}`,
-        })),
-      }} />
       <ServiceHero
         title={content.title}
         titleAccent={titleAccent}
@@ -168,16 +159,7 @@ export default function AuditAssistancePage({ content, image, service = "general
         image={image}
         primaryAction={{ to: enquiryPath, label: content.cta }}
         explore={services && { href: `#${services.id}`, label: services.title }}
-        breadcrumb={
-          <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            {breadcrumbs.map(({ name, path }, index) => (
-              <li key={path} className="inline-flex items-center gap-2">
-                {index > 0 && <span aria-hidden="true" className="text-gray-500">/</span>}
-                {path === content.path ? <span aria-current="page">{name}</span> : <Link to={path} className={textLink}>{name}</Link>}
-              </li>
-            ))}
-          </ol>
-        }
+        breadcrumbPath={content.path}
       >
         <p>{content.intro}</p>
       </ServiceHero>

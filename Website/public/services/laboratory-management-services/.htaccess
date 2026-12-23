@@ -1,0 +1,2 @@
+# Preserve existing links to the Laboratory Management Services landing page.
+RedirectMatch 301 ^/services/laboratory-management-services(?:/index\.html|/)?$ /services/laboratory-management/

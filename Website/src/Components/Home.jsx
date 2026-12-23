@@ -1,4 +1,5 @@
 /* eslint-disable react/prop-types -- Homepage headings and carousel controls use local data. */
+import laboratory from "./Pages/Laboratory Quality Management System Services/landing-content.json";
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { FiAward, FiBookOpen, FiChevronLeft, FiChevronRight, FiEye, FiShield, FiSun, FiTarget, FiTool, FiUsers, FiZap } from "react-icons/fi";
@@ -45,7 +46,7 @@ const services = [
     {
         title: "Laboratory Management System Services",
         description: "Complete laboratory management services and ISO/IEC 17025:2017 accreditation support.",
-        route: "/services/laboratory-management-services"
+        route: laboratory.path
     },
     {
         title: "ISO Consultancy",

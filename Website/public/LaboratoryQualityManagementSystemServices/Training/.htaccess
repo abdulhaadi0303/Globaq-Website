@@ -1,0 +1,2 @@
+# Preserve the previous training URL. Course fragments are resolved by the training overview.
+RedirectMatch 301 ^/LaboratoryQualityManagementSystemServices/Training(?:/index\.html|/)?$ /services/laboratory-management/trainings/

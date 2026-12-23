@@ -11,6 +11,8 @@
 const blogPosts = require('../src/Components/Blog/posts.json');
 const { landing: auditAssistance, internal: internalAudit, thirdParty: thirdPartyAudit, preQualification } = require('../src/Components/Pages/Audit Assistance/content.json');
 const isoConsultancy = require('../src/Components/Pages/ISOConsultancy/content.json');
+const laboratory = require('../src/Components/Pages/Laboratory Quality Management System Services/landing-content.json');
+const laboratoryDetails = require('../src/Components/Pages/Laboratory Quality Management System Services/detail-content.json');
 const consultancyDetailRoutes = isoConsultancy.groups
   .flatMap(({ services, subgroups }) => services ?? subgroups.flatMap((group) => group.services))
   .filter(({ detailPath }) => detailPath)
@@ -32,7 +34,8 @@ module.exports = [
   { path: '/services/ms-audits', priority: 0.9 },
   { path: '/services/trainings/', priority: 0.9 },
   { path: auditAssistance.path, priority: 0.9 },
-  { path: '/services/laboratory-management-services', priority: 0.9 },
+  { path: laboratory.path, priority: 0.9 },
+  { path: laboratory.legacyPath, noindex: true },
   { path: isoConsultancy.path, priority: 0.9 },
   ...consultancyDetailRoutes,
   { path: '/services/ccc-consultancy', priority: 0.7 },
@@ -70,12 +73,9 @@ module.exports = [
   { path: '/AuditAssistance/ISOThirdPartyAudits', noindex: true },
   { path: '/AuditAssistance/ISOInternalAudits', noindex: true },
 
-  { path: '/LaboratoryQualityManagementSystemServices/Consultancy', priority: 0.7 },
-  { path: '/LaboratoryQualityManagementSystemServices/Training', priority: 0.7 },
-  { path: '/LaboratoryQualityManagementSystemServices/ImplementationSupport', priority: 0.7 },
-  { path: '/LaboratoryQualityManagementSystemServices/3rdPartyInternalAudit', priority: 0.7 },
-  { path: '/LaboratoryQualityManagementSystemServices/SupportforInternalAudit', priority: 0.7 },
-  { path: '/LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess', priority: 0.7 },
+  ...laboratoryDetails.map(({ path }) => ({ path, priority: 0.8 })),
+  ...laboratoryDetails.flatMap(({ legacyPaths }) => legacyPaths.map((path) => ({ path, noindex: true }))),
+  { path: '/LaboratoryQualityManagementSystemServices/Training', noindex: true },
 
   // Utility/thank-you page — keep out of the sitemap and tell Google not to index it.
   { path: '/ThanksPage', priority: 0.1, noindex: true },

@@ -31,13 +31,6 @@ const pageSchema = {
       areaServed: { "@type": "Country", name: "Saudi Arabia" },
     },
     {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: siteUrl + "/" },
-        { "@type": "ListItem", position: 2, name: "ISO Consultancy", item: pageUrl },
-      ],
-    },
-    {
       "@type": "FAQPage",
       mainEntity: content.faqs.map(({ question, answer }) => ({
         "@type": "Question",
@@ -68,23 +61,21 @@ function ServiceCard({ service, delay }) {
         {details && (
           <Link
             to={details.to}
-            aria-label={detailPath ? `Learn More about ${subject}` : undefined}
-            className={`inline-flex min-h-11 items-center gap-2 text-sm ${detailPath ? `rounded-lg bg-orange-700 px-3 font-semibold text-white hover:bg-orange-800 ${focus}` : textLink}`}
+            aria-label={`Learn More about ${subject}`}
+            className={`inline-flex min-h-11 items-center gap-2 text-sm rounded-lg bg-orange-700 px-3 font-semibold text-white hover:bg-orange-800 ${focus}`}
           >
             {details.title}
             <FiArrowRight aria-hidden="true" className="h-4 w-4 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5" />
           </Link>
         )}
-        {(detailPath || !link) && (
-          <Link
-            to={getConsultancyEnquiryHref(subject)}
-            aria-label={`Enquire about ${subject}`}
-            className={`inline-flex min-h-11 items-center gap-2 text-sm ${textLink} ${detailPath ? "rounded-lg border border-orange-200 bg-white px-3 hover:bg-orange-50" : ""}`}
-          >
-            Enquire
-            {!detailPath && <FiArrowRight aria-hidden="true" className="h-4 w-4 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-1" />}
-          </Link>
-        )}
+        <Link
+          to={getConsultancyEnquiryHref(subject, link ? { laboratory: "17025" } : undefined)}
+          aria-label={`Enquire about ${subject}`}
+          className={`inline-flex min-h-11 items-center gap-2 text-sm ${textLink} ${details ? "rounded-lg border border-orange-200 bg-white px-3 hover:bg-orange-50" : ""}`}
+        >
+          Enquire
+          {!details && <FiArrowRight aria-hidden="true" className="h-4 w-4 shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-1" />}
+        </Link>
       </div>
     </li>
   );
@@ -111,13 +102,7 @@ export default function ISOConsultancy() {
         }}
         primaryAction={{ to: consultation, label: "Request a Consultation" }}
         explore={{ href: "#iso-enquiry", label: "Get a Quote" }}
-        breadcrumb={
-          <ol className="flex flex-wrap items-center gap-2">
-            <li><Link to="/" className={textLink}>Home</Link></li>
-            <li aria-hidden="true">/</li>
-            <li aria-current="page">ISO Consultancy</li>
-          </ol>
-        }
+        breadcrumbPath={content.path}
       >
         <p className="max-w-2xl">{content.intro}</p>
       </ServiceHero>

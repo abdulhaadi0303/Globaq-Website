@@ -46,12 +46,11 @@ import isoConsultancy from "./Pages/ISOConsultancy/content.json";
 import { consultancyServices } from "./Pages/ISOConsultancy/consultancyLinks";
 
 // Laboratory Services
-import Consultancy from "./Pages/Laboratory Quality Management System Services/Consultancy.jsx";
-import Training from "./Pages/Laboratory Quality Management System Services/Training.jsx";
-import ImplementationSupport from "./Pages/Laboratory Quality Management System Services/ImplementationSupport.jsx";
-import PartyInternalAudit from "./Pages/Laboratory Quality Management System Services/3rdPartyInternalAudit.jsx";
-import SupportforInternalAudit from "./Pages/Laboratory Quality Management System Services/SupportforInternalAudit.jsx";
-import SupportforAccreditationProcess from "./Pages/Laboratory Quality Management System Services/SupportforAccreditationProcess.jsx";
+import LaboratoryAccreditation from "./Pages/Laboratory Quality Management System Services/LaboratoryAccreditation.jsx";
+import laboratory from "./Pages/Laboratory Quality Management System Services/landing-content.json";
+import LaboratoryServiceDetail from "./Pages/Laboratory Quality Management System Services/LaboratoryServiceDetail.jsx";
+import laboratoryDetails from "./Pages/Laboratory Quality Management System Services/detail-content.json";
+import LaboratoryTrainingRoute from "./Pages/Laboratory Quality Management System Services/Training.jsx";
 
 // Audit Assistance
 import AuditAssistance from "./Pages/Audit Assistance/AuditAssistance";
@@ -120,10 +119,8 @@ function App() {
             path="/services/ms-audits"
             element={<ServicesPage />}
           />
-          <Route
-            path="/services/laboratory-management-services"
-            element={<ServicesPage />}
-          />
+          <Route path={laboratory.path} element={<LaboratoryAccreditation />} />
+          <Route path={laboratory.legacyPath} element={<Navigate to={laboratory.path} replace />} />
           <Route
             path="/services/ccc-consultancy"
             element={<ServicesPage />}
@@ -224,29 +221,19 @@ function App() {
           />
 
           {/* Laboratory Services */}
-          <Route
-            path="LaboratoryQualityManagementSystemServices/Consultancy"
-            element={<Consultancy />}
-          />
+          {laboratoryDetails.map((page) => (
+            <Route
+              key={page.path}
+              path={page.path}
+              element={page.serviceId === "training" ? <LaboratoryTrainingRoute page={page} /> : <LaboratoryServiceDetail page={page} />}
+            />
+          ))}
+          {laboratoryDetails.flatMap(({ path, legacyPaths }) => legacyPaths.map((legacyPath) => (
+            <Route key={legacyPath} path={legacyPath} element={<Navigate to={path} replace />} />
+          )))}
           <Route
             path="LaboratoryQualityManagementSystemServices/Training"
-            element={<Training />}
-          />
-          <Route
-            path="LaboratoryQualityManagementSystemServices/ImplementationSupport"
-            element={<ImplementationSupport />}
-          />
-          <Route
-            path="LaboratoryQualityManagementSystemServices/3rdPartyInternalAudit"
-            element={<PartyInternalAudit />}
-          />
-          <Route
-            path="LaboratoryQualityManagementSystemServices/SupportforInternalAudit"
-            element={<SupportforInternalAudit />}
-          />
-          <Route
-            path="LaboratoryQualityManagementSystemServices/SupportforAccreditationProcess"
-            element={<SupportforAccreditationProcess />}
+            element={<LaboratoryTrainingRoute />}
           />
         </Route>
       </Routes>

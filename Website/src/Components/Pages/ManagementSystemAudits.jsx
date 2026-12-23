@@ -1,6 +1,7 @@
 /* eslint-disable react/prop-types -- Presentational helpers receive the local content arrays below. */
 import { useEffect, useRef, useId, useState } from "react";
 import { Link } from "react-router-dom";
+import Breadcrumbs from "../Breadcrumbs";
 import SEO from "../SEO";
 import PageSchema from "../PageSchema";
 import AuditProcessDiagram from "./AuditProcessDiagram";
@@ -1184,6 +1185,7 @@ export default function ManagementSystemAudits() {
       <header data-landing-section className="overflow-hidden border-b border-orange-100 bg-gradient-to-br from-orange-50 via-white to-gray-50 py-12 lg:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.2fr_0.85fr] lg:gap-14">
           <div>
+            <Breadcrumbs path="/services/management-system-audits-saudi-arabia/" className="mb-7" />
             <h1 data-reveal data-delay="0" className="mb-6 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl">Management System Audits <span className="text-orange-700">in Saudi Arabia</span></h1>
             <h2 data-reveal data-delay="120" className="mb-5 max-w-2xl text-lg font-semibold leading-relaxed">{hero.title}</h2>
             <div data-reveal data-delay="220"><Copy blocks={hero.intro.filter((block) => block.type !== "cta")} /></div>

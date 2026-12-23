@@ -1,0 +1,2 @@
+# Preserve bookmarks and backlinks to the previous laboratory service URL.
+RedirectMatch 301 ^/LaboratoryQualityManagementSystemServices/Consultancy(?:/index\.html|/)?$ /services/laboratory-management/iso-17025-consultancy/

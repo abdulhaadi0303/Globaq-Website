@@ -1,13 +1,31 @@
-import React, { useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useState } from 'react';
+import { useLocation, useSearchParams } from 'react-router-dom';
 
 import contactimg from '../assets/contact.webp';
+import Breadcrumbs from "./Breadcrumbs";
 import SEO from './SEO';
 import PageSchema from './PageSchema';
+import { laboratoryEnquirySubjects } from './Pages/Laboratory Quality Management System Services/laboratoryTraining';
+import { trackLaboratoryContact } from './Pages/Laboratory Quality Management System Services/laboratoryTracking';
+
+const laboratoryFields = [
+  { name: 'phone', label: 'Phone Number', type: 'tel' },
+  { name: 'laboratoryType', label: 'Laboratory Type', type: 'text' },
+  { name: 'scope', label: 'Accreditation Scope (Tests or Calibrations)', type: 'text' },
+  { name: 'accreditationBody', label: 'Accreditation Body', type: 'text' },
+  { name: 'targetDate', label: 'Target Accreditation Date', type: 'date' },
+  { name: 'selectedService', label: 'Selected Course or Service' },
+];
+const inputClass = 'w-full p-4 border border-gray-200 rounded-xl focus:ring-4 focus:ring-blue-500/20 focus:border-blue-500 transition-all duration-300 hover:border-blue-300 bg-white/60 backdrop-blur-sm';
 
 const ContactForm = () => {
   const [searchParams] = useSearchParams();
+  const { state } = useLocation();
   const enquiry = searchParams.get('enquiry')?.trim();
+  const laboratoryEnquiry = searchParams.get('laboratory') === '17025';
+  const laboratoryService = laboratoryEnquirySubjects.find(({ id }) => id === searchParams.get('service'));
+  const readinessResponses = laboratoryEnquiry ? state?.readinessResponses : '';
+  const enquiryIntro = enquiry ? `I would like to enquire about ${enquiry}.` : '';
   const [formData, setFormData] = useState({
     firstName: '',
     lastName: '',
@@ -15,7 +33,9 @@ const ContactForm = () => {
     country: '',
     city: '',
     company: '',
-    message: enquiry ? `I would like to enquire about ${enquiry}.` : '',
+    message: readinessResponses
+      ? `${enquiryIntro}\n\nLaboratory readiness check\n${readinessResponses}`
+      : enquiryIntro,
   });
 
   const [submissionStatus, setSubmissionStatus] = useState(null);
@@ -31,13 +51,19 @@ const ContactForm = () => {
   };
 
   // Handle form submission
-  const handleSubmit = async () => {
-    // Basic validation for required fields
-    if (!formData.firstName || !formData.lastName || !formData.email) {
-      alert('Please fill in all required fields');
-      return;
-    }
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const values = new FormData(form);
+    // Keep laboratory details in the existing message field saved by the enquiry integration.
+    const laboratoryDetails = laboratoryEnquiry
+      ? laboratoryFields.flatMap(({ name, label }) => {
+          const value = values.get(name)?.trim();
+          return value ? [`${label}: ${value}`] : [];
+        })
+      : [];
 
+    if (laboratoryEnquiry) trackLaboratoryContact('enquiry_form');
     setIsSubmitting(true);
     setSubmissionStatus(null);
 
@@ -45,12 +71,13 @@ const ContactForm = () => {
       // Add submission date to form data
       const submissionData = {
         ...formData,
+        message: [formData.message, laboratoryDetails.join('\n')].filter(Boolean).join('\n\n'),
         submissionDate: new Date().toISOString(),
         submissionTimestamp: new Date().toLocaleString(),
       };
 
       // Your Google Apps Script Web App URL
-      const response = await fetch('https://script.google.com/macros/s/AKfycbwE8OvJzRHpStCyzSRL7wdUza42T0CsQrIu4vIqfVVCR6jvAeSPkhs1F-yDW694bjyD/exec', {
+      await fetch('https://script.google.com/macros/s/AKfycbwE8OvJzRHpStCyzSRL7wdUza42T0CsQrIu4vIqfVVCR6jvAeSPkhs1F-yDW694bjyD/exec', {
         method: 'POST',
         body: JSON.stringify(submissionData),
         headers: {
@@ -63,6 +90,7 @@ const ContactForm = () => {
       setSubmissionStatus('success');
       
       // Reset form after successful submission
+      form.reset();
       setFormData({
         firstName: '',
         lastName: '',
@@ -71,7 +99,6 @@ const ContactForm = () => {
         city: '',
         company: '',
         message: '',
-        submissionData: '',
       });
 
     } catch (error) {
@@ -108,6 +135,7 @@ const ContactForm = () => {
             }}
         />
       <div className="max-w-4xl mx-auto">
+        <Breadcrumbs path="/ContactUs" className="mb-5" />
         {/* Header Section */}
         <div className="text-center mb-12 animate-fade-in">
           <div className="inline-block p-6 bg-white rounded-full shadow-lg mb-6 transform hover:scale-105 transition-transform duration-300">
@@ -121,7 +149,7 @@ const ContactForm = () => {
             Contact Us
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+            We&apos;d love to hear from you. Send us a message and we&apos;ll respond as soon as possible.
           </p>
         </div>
 
@@ -151,7 +179,7 @@ const ContactForm = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold">Message Sent Successfully!</h3>
-                    <p className="text-sm opacity-90">Thank you for your message! We'll get back to you soon. Your message has been saved to our records.</p>
+                    <p className="text-sm opacity-90">Thank you for your message! We&apos;ll get back to you soon. Your message has been saved to our records.</p>
                   </div>
                 </div>
               </div>
@@ -173,15 +201,16 @@ const ContactForm = () => {
               </div>
             )}
 
-            <div className="space-y-6">
+            <form className="space-y-6" onSubmit={handleSubmit}>
               {/* Name Fields Row */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="group">
-                  <label className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
+                  <label htmlFor="contact-firstName" className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
                     First Name <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="text"
+                    id="contact-firstName"
                     name="firstName"
                     value={formData.firstName}
                     required
@@ -192,11 +221,12 @@ const ContactForm = () => {
                 </div>
 
                 <div className="group">
-                  <label className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
+                  <label htmlFor="contact-lastName" className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
                     Last Name <span className="text-red-500">*</span>
                   </label>
                   <input
                     type="text"
+                    id="contact-lastName"
                     name="lastName"
                     value={formData.lastName}
                     required
@@ -209,11 +239,12 @@ const ContactForm = () => {
 
               {/* Email Field */}
               <div className="group">
-                <label className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
+                <label htmlFor="contact-email" className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
                   Email Address <span className="text-red-500">*</span>
                 </label>
                 <input
                   type="email"
+                  id="contact-email"
                   name="email"
                   value={formData.email}
                   required
@@ -226,11 +257,12 @@ const ContactForm = () => {
               {/* Location Fields Row */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="group">
-                  <label className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
+                  <label htmlFor="contact-country" className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
                     Country
                   </label>
                   <input
                     type="text"
+                    id="contact-country"
                     name="country"
                     value={formData.country}
                     onChange={handleChange}
@@ -240,11 +272,12 @@ const ContactForm = () => {
                 </div>
 
                 <div className="group">
-                  <label className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
+                  <label htmlFor="contact-city" className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
                     City
                   </label>
                   <input
                     type="text"
+                    id="contact-city"
                     name="city"
                     value={formData.city}
                     onChange={handleChange}
@@ -256,11 +289,12 @@ const ContactForm = () => {
 
               {/* Company Field */}
               <div className="group">
-                <label className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
+                <label htmlFor="contact-company" className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
                   Company Name
                 </label>
                 <input
                   type="text"
+                  id="contact-company"
                   name="company"
                   value={formData.company}
                   onChange={handleChange}
@@ -269,12 +303,34 @@ const ContactForm = () => {
                 />
               </div>
 
+              {laboratoryEnquiry && (
+                <fieldset className="rounded-xl border border-orange-200 p-4 sm:p-5">
+                  <legend className="px-2 font-bold text-gray-900">Laboratory Enquiry Details</legend>
+                  <div className="grid gap-4 md:grid-cols-2">
+                    {laboratoryFields.map(({ name, label, type }) => (
+                      <div key={name}>
+                        <label htmlFor={`contact-${name}`} className="mb-2 block text-sm font-semibold text-gray-700">{label}</label>
+                        {type ? (
+                          <input id={`contact-${name}`} name={name} type={type} className={inputClass} />
+                        ) : (
+                          <select id={`contact-${name}`} name={name} className={inputClass} defaultValue={laboratoryService?.title ?? ''}>
+                            <option value="">Select a service</option>
+                            {laboratoryEnquirySubjects.map(({ id, title }) => <option key={id}>{title}</option>)}
+                          </select>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </fieldset>
+              )}
+
               {/* Message Field */}
               <div className="group">
-                <label className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
-                  Message
+                <label htmlFor="contact-message" className="block text-sm font-semibold text-gray-700 mb-2 group-hover:text-blue-600 transition-colors duration-200">
+                  {laboratoryEnquiry ? 'Requirements' : 'Message'}
                 </label>
                 <textarea
+                  id="contact-message"
                   name="message"
                   rows="6"
                   value={formData.message}
@@ -287,7 +343,7 @@ const ContactForm = () => {
               {/* Submit Button */}
               <div className="flex justify-center pt-6">
                 <button
-                  onClick={handleSubmit}
+                  type="submit"
                   disabled={isSubmitting}
                   className="group relative bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-700 hover:via-indigo-700 hover:to-purple-700 disabled:from-gray-400 disabled:via-gray-500 disabled:to-gray-600 text-white font-bold py-4 px-12 rounded-2xl transition-all duration-300 transform hover:scale-105 hover:shadow-2xl disabled:hover:scale-100 disabled:hover:shadow-none flex items-center gap-3 text-lg"
                 >
@@ -309,7 +365,7 @@ const ContactForm = () => {
                   </div>
                 </button>
               </div>
-            </div>
+            </form>
           </div>
         </div>
 
@@ -348,7 +404,7 @@ const ContactForm = () => {
         </div>
       </div>
 
-      <style jsx>{`
+      <style>{`
         @keyframes fade-in {
           from { opacity: 0; transform: translateY(20px); }
           to { opacity: 1; transform: translateY(0); }

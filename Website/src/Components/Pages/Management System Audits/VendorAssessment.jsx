@@ -1,6 +1,7 @@
 /* eslint-disable react/prop-types -- Presentational helpers use the unchanged local page content. */
 import { useEffect, useRef, useId, useState } from "react";
 import { Link } from "react-router-dom";
+import Breadcrumbs from "../../Breadcrumbs";
 import SEO from "../../SEO";
 import PageSchema from "../../PageSchema";
 
@@ -9,7 +10,6 @@ const page = {
   "metaTitle": "Vendor Assessment & Supplier Audit Services in Saudi Arabia",
   "description": "GLOBAQ provides vendor assessments and supplier audits in Saudi Arabia, including QMS and technical evaluations for Aramco and non-Aramco projects.",
   "path": "/services/management-system-audits-saudi-arabia/vendor-assessment/",
-  "label": "Vendor Assessment",
   "sections": [
     {
       "title": "Evaluate Supplier Capabilities, Compliance and Performance with Confidence",
@@ -506,7 +506,6 @@ const page = {
     }
   ]
 };
-const parentPath = "/services/management-system-audits-saudi-arabia/";
 
 function Copy({ blocks }) {
   return blocks.map((block, index) => {
@@ -1159,7 +1158,7 @@ export default function VendorAssessment() {
       <header data-landing-section className="overflow-hidden border-b border-orange-100 bg-gradient-to-br from-orange-50 via-white to-gray-50 py-12 lg:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.2fr_0.85fr] lg:gap-14">
           <div>
-            <nav aria-label="Breadcrumb" className="mb-7 flex flex-wrap items-center gap-2 text-xs text-gray-500"><Link to={parentPath} className="hover:text-orange-700">Management System Audits</Link><span aria-hidden="true">/</span><span aria-current="page">{page.label}</span></nav>
+            <Breadcrumbs path={page.path} className="mb-7" />
             <h1 data-reveal className="mb-6 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl">{page.title.slice(0, page.title.indexOf("in Saudi Arabia"))}<span className="text-orange-700">{page.title.slice(page.title.indexOf("in Saudi Arabia"))}</span></h1>
             <h2 data-reveal data-delay="120" className="mb-5 max-w-2xl text-lg font-semibold leading-relaxed">{hero.title}</h2>
             <div data-reveal data-delay="220"><Copy blocks={hero.intro.filter((block) => block.type !== "cta")} /></div>

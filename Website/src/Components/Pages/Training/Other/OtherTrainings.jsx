@@ -1,5 +1,6 @@
 import { useLocation } from "react-router-dom";
 import "../../../styles/routes.css";
+import Breadcrumbs from "../../../Breadcrumbs";
 import SEO from "../../../SEO";
 import PageSchema from "../../../PageSchema";
 
@@ -27,6 +28,7 @@ function OtherTrainings() {
             />
 
             <div className="textbox">
+                <Breadcrumbs path="/Trainings/OtherTrainings" label="Other Trainings" parentPath="/services/trainings/" className="mb-5" />
                 <h1>Other Trainings</h1>
                 <p>
                     Beyond ISO standards, GLOBAQ offers a diverse portfolio of training programs designed to

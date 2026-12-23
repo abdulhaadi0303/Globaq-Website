@@ -2,13 +2,18 @@
   "iso-9001": {
     "title": "ISO 9001 Consultancy in Saudi Arabia",
     "metaTitle": "ISO 9001 Consultancy in Saudi Arabia | QMS | GLOBAQ",
-    "tagline": "Build a quality management system that supports tenders and earns customer trust",
-    "intro": "GLOBAQ helps contractors, manufacturers and service companies build a quality management system (QMS) that fits their operations. We support you from gap analysis through implementation and readiness for an independent certification audit.",
+    "tagline": "Build a quality management system that wins tenders and satisfies customers",
+    "intro": "GLOBAQ provides ISO 9001 consultancy in Saudi Arabia for contractors, manufacturers and service companies that need a practical quality management system (QMS). We take you from gap analysis to ISO 9001 certification readiness, with a system built around how your business actually works, not a stack of generic documents.",
+    "consultation": {
+      "label": "Get a Free ISO 9001 Gap Call",
+      "subject": "ISO 9001 gap assessment"
+    },
+    "quote": "Request a Quote",
     "overview": {
       "title": "What is ISO 9001?",
       "paragraphs": [
         "ISO 9001 is the world's most widely used international standard for quality management systems. It sets requirements for understanding customer needs, controlling processes, managing risks and opportunities, measuring performance and driving continual improvement. Certification is granted by an independent, accredited certification body after a successful audit.",
-        "In Saudi Arabia, certification is often requested during vendor registration or tender prequalification. A well-implemented QMS also helps you prepare for client-led project quality audits."
+        "In Saudi Arabia, ISO 9001 certification is commonly requested in vendor registration and tender prequalification by major clients, including Saudi Aramco, SABIC, Ma'aden, government entities and large EPC contractors. A well-implemented QMS also prepares you for client-led project quality audits."
       ],
       "reference": {
         "label": "ISO 9001:2026 standard",
@@ -20,23 +25,23 @@
       "items": [
         {
           "title": "EPC contractors and subcontractors",
-          "body": "Working on large industrial, infrastructure and EPC projects."
+          "body": "working on Saudi Aramco, SABIC, Ma'aden and giga-projects."
         },
         {
           "title": "Manufacturers and fabrication shops",
-          "body": "Supplying materials, equipment and fabricated items."
+          "body": "supplying materials, equipment and fabricated items."
         },
         {
           "title": "Service companies",
-          "body": "In engineering, inspection, logistics, facilities management and IT."
+          "body": "in engineering, inspection, logistics, facilities management and IT."
         },
         {
           "title": "SMEs and startups",
-          "body": "That need ISO 9001 certification for vendor registration or tenders."
+          "body": "that need ISO 9001 certification for vendor registration or tenders."
         },
         {
           "title": "Certified organizations",
-          "body": "Looking to improve an existing QMS or transition to ISO 9001:2026."
+          "body": "that want to revive an ineffective QMS or prepare for the revised ISO 9001 edition."
         }
       ]
     },
@@ -122,9 +127,8 @@
     },
     "timeline": {
       "title": "How long does ISO 9001 certification take in Saudi Arabia?",
-      "estimate": "2–4 months",
-      "context": "Typical implementation for a small or mid-sized organization",
-      "body": "Larger, multi-site organizations may need 4–6 months. Timing depends on your existing practices, team availability and how quickly you can generate records before the certification audit."
+      "estimate": "2 to 4 months",
+      "body": "For a small or mid-sized organization, ISO 9001 implementation typically takes 2 to 4 months. Larger, multi-site organizations may need 4 to 6 months. The timeline depends on your existing practices, the availability of your team and how quickly records can be generated before the certification audit."
     },
     "benefits": {
       "title": "Benefits of ISO 9001 certification",
@@ -155,35 +159,47 @@
       "title": "Why choose GLOBAQ for ISO 9001 consultancy?",
       "items": [
         {
-          "title": "Saudi Aramco audit experience",
-          "body": "Our team includes Saudi Aramco–approved auditors with experience assessing quality systems and project controls against applicable client requirements."
+          "title": "Saudi Aramco–approved lead auditor",
+          "body": "Our team includes a Saudi Aramco–approved lead auditor who has led Schedule Q project quality audits for leading EPC contractors on major projects."
         },
         {
-          "title": "Lead auditor qualifications",
-          "body": "Our consultants include IRCA-registered QMS lead auditors, with lead auditor qualifications in ISO 9001, ISO 14001 and ISO 45001."
+          "title": "Certified lead auditors",
+          "body": "IRCA-registered QMS lead auditor, with lead auditor qualifications in ISO 9001, ISO 14001 and ISO 45001."
         },
         {
-          "title": "EPC project experience",
-          "body": "Quality and management system assessment experience across design, procurement and construction."
+          "title": "Mega-project experience",
+          "body": "Approved QMS auditor for Ma'aden project audits across design, procurement and construction phases."
         },
         {
-          "title": "Practical implementation",
-          "body": "Our Simple, Effective and Timely (SET) approach builds systems your team can use in daily operations."
+          "title": "Practical, not paperwork",
+          "body": "Our Simple, Effective and Timely (SET) approach builds systems your team will actually use."
         },
         {
-          "title": "Based in Al Khobar",
-          "body": "We support organizations in Dammam, Jubail, Riyadh, Jeddah and across Saudi Arabia."
+          "title": "Local presence",
+          "body": "Based in Al Khobar, supporting clients in Dammam, Jubail, Riyadh, Jeddah and across the Kingdom."
         }
       ]
     },
     "related": {
       "title": "Related services",
-      "intro": "Combine quality, environmental management and occupational health and safety in one integrated management system. We also support enterprise risk management and laboratory accreditation.",
-      "services": [
-        "iso-45001",
-        "iso-14001",
-        "iso-31000",
-        "iso-17025"
+      "intro": "Integrate ISO 9001 with ISO 14001 Environmental Management and ISO 45001 Occupational Health and Safety in one integrated management system (IMS), or strengthen risk-based thinking with ISO 31000 Risk Management. Laboratories can explore our ISO/IEC 17025 Laboratory Accreditation support.",
+      "links": [
+        {
+          "id": "iso-14001",
+          "label": "ISO 14001 Environmental Management"
+        },
+        {
+          "id": "iso-45001",
+          "label": "ISO 45001 Occupational Health and Safety"
+        },
+        {
+          "id": "iso-31000",
+          "label": "ISO 31000 Risk Management"
+        },
+        {
+          "id": "iso-17025",
+          "label": "ISO/IEC 17025 Laboratory Accreditation"
+        }
       ]
     },
     "faqs": {
@@ -191,15 +207,15 @@
       "items": [
         {
           "question": "How much does ISO 9001 certification cost in Saudi Arabia?",
-          "answer": "Consultancy fees and the certification body’s audit fees are quoted separately. Both depend on staff numbers, sites, scope and the maturity of your QMS. GLOBAQ provides a fixed consultancy quotation after a short scoping call."
+          "answer": "The total cost has two parts: consultancy fees and the certification body's audit fees. Both depend on employee numbers, sites, scope complexity and how mature your current system is. GLOBAQ provides a fixed, transparent consultancy quotation after a short scoping call."
         },
         {
           "question": "Is ISO 9001 certification mandatory in Saudi Arabia?",
-          "answer": "ISO 9001 certification is generally voluntary. Some tenders and supplier registration programmes require it, so check the specific conditions for the work you are pursuing."
+          "answer": "ISO 9001 is voluntary by law, but many clients and tenders require it. Saudi Aramco, SABIC and many EPC contractors commonly ask suppliers for a certified QMS during vendor registration or prequalification."
         },
         {
           "question": "Does GLOBAQ issue the ISO 9001 certificate?",
-          "answer": "An independent, accredited certification body issues the certificate. GLOBAQ prepares your team for the audit and can help you select a certification body."
+          "answer": "No. Consultants cannot certify the systems they help build. Your certificate is issued by an independent, accredited certification body. GLOBAQ prepares you for the audit and can help you choose a credible, accredited certification body."
         },
         {
           "question": "What documents does ISO 9001 require?",
@@ -207,7 +223,7 @@
         },
         {
           "question": "What does ISO 9001:2026 mean for organizations certified to ISO 9001:2015?",
-          "answer": "ISO published ISO 9001:2026 in September 2026. Organizations certified to ISO 9001:2015 can use the transition period to review their QMS against the new requirements and plan updates with their certification body. GLOBAQ can help with the transition gap assessment and implementation.",
+          "answer": "ISO published ISO 9001:2026 in September 2026. Organizations certified to ISO 9001:2015 can use the transition period to review their QMS against the new requirements and plan updates with their certification body. GLOBAQ can help with the transition gap assessment and implementation. The 2015 edition included the 2024 climate change amendment.",
           "reference": {
             "label": "ISO guidance on the 2026 edition",
             "href": "https://www.iso.org/quality-management/iso-9001-2026"
@@ -221,9 +237,11 @@
     },
     "enquiry": {
       "title": "Start your ISO 9001 journey",
-      "intro": "Speak to a GLOBAQ consultant or request a proposal tailored to your organization."
+      "intro": "Speak to a GLOBAQ ISO consultant today. Email info@globaqksa.com, call or WhatsApp +966 53 076 7286, or use the enquiry form to request a tailored proposal.",
+      "proposal": "Request ISO 9001 Proposal",
+      "whatsapp": "WhatsApp Us"
     },
-    "metaDescription": "ISO 9001 consultancy in Saudi Arabia. GLOBAQ supports QMS gap analysis, implementation, internal audits and ISO 9001:2026 certification readiness.",
+    "metaDescription": "ISO 9001 consultancy in Saudi Arabia: gap analysis, QMS implementation, internal audit and certification readiness from Aramco-experienced auditors.",
     "heroImage": {
       "src": "/home-media/iso-9001-quality-management.webp",
       "mobileSrc": "/home-media/iso-9001-quality-management-mobile.webp",
@@ -235,14 +253,19 @@
   },
   "iso-45001": {
     "title": "ISO 45001 Consultancy in Saudi Arabia",
-    "metaTitle": "ISO 45001 Consultancy in Saudi Arabia | GLOBAQ",
+    "metaTitle": "ISO 45001 Consultancy in Saudi Arabia | OHSMS | GLOBAQ",
     "tagline": "Protect your people, meet client HSE requirements and reduce incidents",
-    "intro": "GLOBAQ helps organizations in Saudi Arabia build an occupational health and safety management system (OHSMS) that reduces workplace risk. From identifying hazards to preparing for an independent certification audit, we help your team put effective controls into everyday use.",
+    "intro": "GLOBAQ provides ISO 45001 consultancy in Saudi Arabia to help organizations build an occupational health and safety management system (OHSMS) that prevents injuries and ill health. From hazard identification to ISO 45001 certification readiness, we help you turn safety commitments into controls that work on site.",
+    "consultation": {
+      "label": "Get a Free ISO 45001 Gap Call",
+      "subject": "ISO 45001 gap assessment"
+    },
+    "quote": "Request a Quote",
     "overview": {
       "title": "What is ISO 45001?",
       "paragraphs": [
         "ISO 45001 is the international standard for occupational health and safety management systems. It sets requirements for leadership commitment, worker consultation and participation, hazard identification, risk assessment, legal compliance, emergency preparedness, incident investigation and continual improvement. It replaced OHSAS 18001 and is certified by independent, accredited certification bodies.",
-        "In Saudi Arabia, the framework helps organizations manage applicable labour and occupational safety obligations alongside project and client HSE requirements, including Schedule D where it applies."
+        "In Saudi Arabia, ISO 45001 helps organizations manage obligations under Saudi labour and occupational safety regulations and client HSE requirements, such as Saudi Aramco's Schedule D and Construction Safety Manual, in one structured system."
       ],
       "reference": {
         "label": "ISO 45001:2018 standard",
@@ -254,23 +277,23 @@
       "items": [
         {
           "title": "Construction and EPC contractors",
-          "body": "Working on high-risk industrial, oil and gas and infrastructure projects."
+          "body": "working on high-risk industrial, oil and gas and infrastructure projects."
         },
         {
           "title": "Fabrication shops and manufacturers",
-          "body": "Managing machinery, lifting, hot work and chemical hazards."
+          "body": "managing machinery, lifting, hot work and chemical hazards."
         },
         {
           "title": "Oil and gas service companies",
-          "body": "Supporting operations, maintenance and shutdowns."
+          "body": "supporting operations, maintenance and shutdowns."
         },
         {
           "title": "Logistics and facilities management companies",
-          "body": "With large workforces and vehicle operations."
+          "body": "with large workforces and vehicle operations."
         },
         {
-          "title": "Organizations updating an existing system",
-          "body": "Improving a mature safety system or replacing legacy OHSAS 18001 processes."
+          "title": "Organizations moving from OHSAS 18001",
+          "body": "or improving an existing safety system."
         }
       ]
     },
@@ -356,9 +379,8 @@
     },
     "timeline": {
       "title": "How long does ISO 45001 implementation take?",
-      "estimate": "3–5 months",
-      "context": "Typical time to prepare for a certification audit",
-      "body": "Multiple sites, higher-risk activities and limited HSE records can extend the timeline. Organizations with ISO 9001 can integrate shared processes where practical."
+      "estimate": "3 to 5 months",
+      "body": "Most organizations are ready for ISO 45001 certification within 3 to 5 months. Companies with multiple sites, high-risk activities or limited existing HSE records may need longer. Where ISO 9001 is already in place, integration can shorten the timeline."
     },
     "benefits": {
       "title": "Benefits of ISO 45001 certification",
@@ -372,8 +394,8 @@
           "body": "Meet HSE prequalification requirements on major projects."
         },
         {
-          "title": "Clearer compliance obligations",
-          "body": "Keep applicable requirements and evidence of how you meet them in one place."
+          "title": "Legal confidence",
+          "body": "Clear visibility of applicable obligations and compliance status."
         },
         {
           "title": "Stronger safety culture",
@@ -389,34 +411,43 @@
       "title": "Why choose GLOBAQ for ISO 45001 consultancy?",
       "items": [
         {
-          "title": "Saudi Aramco audit experience",
-          "body": "Our team includes Saudi Aramco–approved auditors with experience assessing quality systems and project controls against applicable client requirements."
+          "title": "Saudi Aramco–approved lead auditor",
+          "body": "Our team includes a Saudi Aramco–approved lead auditor who has led Schedule Q project quality audits for leading EPC contractors on major projects."
         },
         {
-          "title": "Lead auditor qualifications",
-          "body": "Our consultants include IRCA-registered QMS lead auditors, with lead auditor qualifications in ISO 9001, ISO 14001 and ISO 45001."
+          "title": "Certified lead auditors",
+          "body": "IRCA-registered QMS lead auditor, with lead auditor qualifications in ISO 9001, ISO 14001 and ISO 45001."
         },
         {
-          "title": "EPC project experience",
-          "body": "Quality and management system assessment experience across design, procurement and construction."
+          "title": "Mega-project experience",
+          "body": "Approved QMS auditor for Ma'aden project audits across design, procurement and construction phases."
         },
         {
-          "title": "Practical implementation",
-          "body": "Our Simple, Effective and Timely (SET) approach builds systems your team can use in daily operations."
+          "title": "Practical, not paperwork",
+          "body": "Our Simple, Effective and Timely (SET) approach builds systems your team will actually use."
         },
         {
-          "title": "Based in Al Khobar",
-          "body": "We support organizations in Dammam, Jubail, Riyadh, Jeddah and across Saudi Arabia."
+          "title": "Local presence",
+          "body": "Based in Al Khobar, supporting clients in Dammam, Jubail, Riyadh, Jeddah and across the Kingdom."
         }
       ]
     },
     "related": {
       "title": "Related services",
-      "intro": "Bring safety, quality and environmental management together in an integrated system, or strengthen fleet controls with ISO 39001 Road Traffic Safety Management.",
-      "services": [
-        "iso-9001",
-        "iso-14001",
-        "iso-39001"
+      "intro": "Combine ISO 45001 with ISO 9001 Quality Management and ISO 14001 Environmental Management in an integrated management system (IMS), or reduce fleet risk with ISO 39001 Road Traffic Safety Management.",
+      "links": [
+        {
+          "id": "iso-9001",
+          "label": "ISO 9001 Quality Management"
+        },
+        {
+          "id": "iso-14001",
+          "label": "ISO 14001 Environmental Management"
+        },
+        {
+          "id": "iso-39001",
+          "label": "ISO 39001 Road Traffic Safety Management"
+        }
       ]
     },
     "faqs": {
@@ -428,7 +459,7 @@
         },
         {
           "question": "Does ISO 45001 replace Saudi safety regulations or client HSE requirements?",
-          "answer": "You still need to meet all applicable Saudi regulations and client requirements, including Saudi Aramco Schedule D where it applies. ISO 45001 helps you identify those obligations, implement controls and document evidence."
+          "answer": "No. ISO 45001 provides the management framework; you must still comply with applicable Saudi regulations and client requirements such as Saudi Aramco Schedule D. A good OHSMS helps you identify, meet and evidence those obligations."
         },
         {
           "question": "What is the difference between OHSAS 18001 and ISO 45001?",
@@ -436,7 +467,7 @@
         },
         {
           "question": "Does GLOBAQ issue the ISO 45001 certificate?",
-          "answer": "An independent, accredited certification body issues the certificate. GLOBAQ supports system implementation and helps your team prepare for the audit."
+          "answer": "No. Certification is issued by an independent, accredited certification body. GLOBAQ supports implementation and readiness so you can approach the audit with confidence."
         },
         {
           "question": "Can small companies get ISO 45001 certified?",
@@ -446,7 +477,9 @@
     },
     "enquiry": {
       "title": "Start your ISO 45001 journey",
-      "intro": "Speak to a GLOBAQ consultant or request a proposal tailored to your organization."
+      "intro": "Speak to a GLOBAQ ISO consultant today. Email info@globaqksa.com, call or WhatsApp +966 53 076 7286, or use the enquiry form to request a tailored proposal.",
+      "proposal": "Request ISO 45001 Proposal",
+      "whatsapp": "WhatsApp Us"
     },
     "metaDescription": "ISO 45001 consultancy in Saudi Arabia: hazard identification, risk assessment, OH&S system implementation and certification readiness. Talk to GLOBAQ.",
     "heroImage": {
@@ -463,12 +496,16 @@
     "metaTitle": "ISO 14001 Consultancy in Saudi Arabia | EMS | GLOBAQ",
     "tagline": "Control environmental impacts, meet compliance obligations and support sustainability goals",
     "intro": "GLOBAQ provides ISO 14001 consultancy in Saudi Arabia to help organizations implement an environmental management system (EMS) that controls environmental impacts, manages compliance obligations and supports sustainability commitments. We guide you from gap analysis to ISO 14001 certification readiness.",
-    "interactiveCards": true,
+    "consultation": {
+      "label": "Get a Free ISO 14001 Gap Call",
+      "subject": "ISO 14001 gap assessment"
+    },
+    "quote": "Request a Quote",
     "overview": {
       "title": "What is ISO 14001?",
       "paragraphs": [
         "ISO 14001 is the international standard for environmental management systems. It requires organizations to identify their environmental aspects and impacts, determine compliance obligations, set environmental objectives, control operations, prepare for emergencies and monitor performance. Certification is issued by independent, accredited certification bodies.",
-        "In Saudi Arabia, an EMS helps organizations keep track of environmental permits, applicable National Center for Environmental Compliance (NCEC) requirements and client obligations. It also supports environmental objectives aligned with Saudi Vision 2030 and the Saudi Green Initiative."
+        "In Saudi Arabia, an effective EMS helps organizations manage obligations such as environmental permits and requirements from the National Center for Environmental Compliance (NCEC), meet client expectations on major projects and contribute to Saudi Vision 2030 and Saudi Green Initiative goals."
       ],
       "reference": {
         "label": "ISO 14001:2026 standard",
@@ -480,23 +517,23 @@
       "items": [
         {
           "title": "Industrial and petrochemical facilities",
-          "body": "Managing emissions, effluents and hazardous waste."
+          "body": "managing emissions, effluents and hazardous waste."
         },
         {
           "title": "Construction and EPC contractors",
-          "body": "Controlling dust, waste, spills and site impacts."
+          "body": "controlling dust, waste, spills and site impacts."
         },
         {
           "title": "Manufacturers and fabrication shops",
-          "body": "Using chemicals, energy and raw materials."
+          "body": "using chemicals, energy and raw materials."
         },
         {
           "title": "Service and logistics companies",
-          "body": "Addressing client, tender or ESG requirements."
+          "body": "seeking client, tender or ESG requirements."
         },
         {
           "title": "Organizations with sustainability goals",
-          "body": "Establishing a structured environmental baseline."
+          "body": "that need a structured environmental baseline."
         }
       ]
     },
@@ -578,9 +615,8 @@
     },
     "timeline": {
       "title": "How long does ISO 14001 implementation take?",
-      "estimate": "3–5 months",
-      "context": "Typical time to implement an environmental management system",
-      "body": "Timing depends on the size and complexity of your operations, the number of sites and the maturity of your existing environmental controls."
+      "estimate": "3 to 5 months",
+      "body": "ISO 14001 implementation typically takes 3 to 5 months, depending on the size and complexity of your operations, the number of sites and the maturity of your existing environmental controls."
     },
     "benefits": {
       "title": "Benefits of ISO 14001 certification",
@@ -611,32 +647,51 @@
       "title": "Why choose GLOBAQ for ISO 14001 consultancy?",
       "items": [
         {
-          "title": "Lead auditor qualifications",
-          "body": "Our consultants include IRCA-registered QMS lead auditors with lead auditor qualifications in ISO 9001, ISO 14001 and ISO 45001."
+          "title": "Saudi Aramco–approved lead auditor",
+          "body": "Our team includes a Saudi Aramco–approved lead auditor who has led Schedule Q project quality audits for leading EPC contractors on major projects."
         },
         {
-          "title": "EPC project experience",
-          "body": "Management system and project assessment experience across design, procurement and construction."
+          "title": "Certified lead auditors",
+          "body": "IRCA-registered QMS lead auditor, with lead auditor qualifications in ISO 9001, ISO 14001 and ISO 45001."
         },
         {
-          "title": "Practical implementation",
-          "body": "We help your team put the EMS into daily use, from operational controls to monitoring and internal audits."
+          "title": "Mega-project experience",
+          "body": "Approved QMS auditor for Ma'aden project audits across design, procurement and construction phases."
         },
         {
-          "title": "Based in Al Khobar",
-          "body": "We support organizations in Dammam, Jubail, Riyadh, Jeddah and across Saudi Arabia."
+          "title": "Practical, not paperwork",
+          "body": "Our Simple, Effective and Timely (SET) approach builds systems your team will actually use."
+        },
+        {
+          "title": "Local presence",
+          "body": "Based in Al Khobar, supporting clients in Dammam, Jubail, Riyadh, Jeddah and across the Kingdom."
         }
       ]
     },
     "related": {
       "title": "Related services",
-      "intro": "Extend your EMS into energy management, greenhouse gas accounting or carbon neutrality. You can also integrate environmental management with ISO 9001 and ISO 45001.",
-      "services": [
-        "iso-14064",
-        "iso-50001",
-        "iso-14068",
-        "iso-9001",
-        "iso-45001"
+      "intro": "Build on ISO 14001 with ISO 14064 Greenhouse Gas Management, ISO 50001 Energy Management or ISO 14068 Carbon Neutrality, or integrate it with ISO 9001 and ISO 45001 in an integrated management system (IMS).",
+      "links": [
+        {
+          "id": "iso-14064",
+          "label": "ISO 14064 Greenhouse Gas Management"
+        },
+        {
+          "id": "iso-50001",
+          "label": "ISO 50001 Energy Management"
+        },
+        {
+          "id": "iso-14068",
+          "label": "ISO 14068 Carbon Neutrality"
+        },
+        {
+          "id": "iso-9001",
+          "label": "ISO 9001"
+        },
+        {
+          "id": "iso-45001",
+          "label": "ISO 45001"
+        }
       ]
     },
     "faqs": {
@@ -648,7 +703,7 @@
         },
         {
           "question": "Does ISO 14001 guarantee legal compliance?",
-          "answer": "Your organization remains responsible for meeting its applicable obligations. ISO 14001 provides a framework for identifying those obligations, managing them and evaluating compliance."
+          "answer": "No. ISO 14001 provides a framework to identify and manage compliance obligations, including evaluation of compliance. The organization remains responsible for meeting them."
         },
         {
           "question": "What does ISO 14001:2026 mean for organizations certified to ISO 14001:2015?",
@@ -664,13 +719,15 @@
         },
         {
           "question": "Does GLOBAQ issue the ISO 14001 certificate?",
-          "answer": "An independent, accredited certification body issues the certificate. GLOBAQ supports implementation and helps your team prepare for the certification audit."
+          "answer": "No. Certification is issued by an independent, accredited certification body. GLOBAQ supports implementation and certification readiness."
         }
       ]
     },
     "enquiry": {
       "title": "Start your ISO 14001 journey",
-      "intro": "Speak to a GLOBAQ ISO consultant or request a proposal tailored to your environmental management objectives."
+      "intro": "Speak to a GLOBAQ ISO consultant today. Email info@globaqksa.com, call or WhatsApp +966 53 076 7286, or use the enquiry form to request a tailored proposal.",
+      "proposal": "Request ISO 14001 Proposal",
+      "whatsapp": "WhatsApp Us"
     },
     "metaDescription": "ISO 14001 consultancy in Saudi Arabia: aspects and impacts, compliance obligations, EMS implementation and certification readiness. Talk to GLOBAQ.",
     "heroImage": {
@@ -679,112 +736,49 @@
       "alt": "Two environmental professionals reviewing a monitoring checklist beside an industrial water-treatment basin",
       "width": 1280,
       "height": 960
-    }
+    },
+    "interactiveCards": true
   },
   "iso-22000": {
     "title": "ISO 22000 Food Safety Management System Consultancy in Saudi Arabia",
     "metaTitle": "ISO 22000 Food Safety Consultancy in Saudi Arabia | GLOBAQ",
     "tagline": "Strengthen food safety controls throughout your operations.",
     "intro": "GLOBAQ provides ISO 22000 consultancy tailored to your organization’s operations, objectives and applicable requirements. Our practical approach helps your team establish effective processes and identify improvement priorities.",
-    "interactiveCards": true,
     "consultation": {
       "label": "Request ISO 22000 Consultancy",
       "subject": "ISO 22000 food safety consultancy"
     },
-    "overview": {
-      "title": "What is ISO 22000?",
-      "paragraphs": [
-        "ISO 22000 sets requirements for a food safety management system across the food chain. It brings prerequisite programmes, hazard analysis, operational controls and management system practices into one framework.",
-        "GLOBAQ helps you review how those controls work in your own operations and prepare evidence for an independent certification audit."
-      ],
-      "reference": {
-        "label": "ISO 22000:2018 standard",
-        "href": "https://www.iso.org/standard/22000"
-      }
-    },
     "audience": {
       "title": "Who needs this service?",
-      "items": [
-        {
-          "title": "Food manufacturers and processors",
-          "body": "Manage hazards and controls across your products and production processes."
-        },
-        {
-          "title": "Catering businesses",
-          "body": "Build consistent food safety practices across preparation and service."
-        },
-        {
-          "title": "Other food-chain organizations",
-          "body": "Set up controls suited to your activities and role in the supply chain."
-        }
-      ]
+      "body": "Food manufacturers, processors, catering businesses and other organizations in the food chain."
     },
     "scope": {
-      "title": "Our ISO 22000 consultancy services",
+      "title": "Our consultancy services",
       "items": [
         {
-          "title": "Food safety gap assessment",
-          "body": "Review your current food safety practices and identify the gaps to address."
+          "title": "Food safety gap assessment."
         },
         {
-          "title": "Hazard analysis and HACCP-based controls",
-          "body": "Identify relevant hazards and define controls with your food safety team."
+          "title": "Hazard analysis and HACCP-based controls."
         },
         {
-          "title": "Prerequisite programme review",
-          "body": "Review prerequisite programmes that support day-to-day food safety."
+          "title": "Prerequisite programme review."
         },
         {
-          "title": "Documentation, training and implementation",
-          "body": "Develop documentation, train your team and put the agreed processes into use."
+          "title": "Documentation, training and implementation."
         },
         {
-          "title": "Internal audit and certification readiness",
-          "body": "Evaluate records and implementation, then prepare for an independent certification audit."
+          "title": "Internal audit and certification readiness."
         }
       ]
     },
     "process": {
       "title": "Our implementation approach",
-      "steps": [
-        {
-          "title": "Review products and processes",
-          "body": "Define the products, activities and processes the system needs to cover."
-        },
-        {
-          "title": "Assess food safety hazards",
-          "body": "Review hazards across those processes and identify where controls are needed."
-        },
-        {
-          "title": "Establish controls and monitoring",
-          "body": "Agree the control measures and how your team will monitor them."
-        },
-        {
-          "title": "Evaluate records and effectiveness",
-          "body": "Review the monitoring records and check how the system is performing."
-        }
-      ],
-      "note": {
-        "title": "HACCP within your food safety system",
-        "body": "HACCP addresses food safety hazards. ISO 22000 places those controls within a broader system that includes prerequisite programmes, staff responsibilities and checks on effectiveness."
-      }
+      "body": "Review products and processes, assess food safety hazards, establish appropriate control measures and monitoring, and evaluate records and system effectiveness."
     },
     "benefits": {
       "title": "Business benefits",
-      "items": [
-        {
-          "title": "Consistent food safety practices",
-          "body": "Put agreed processes into use across your operations."
-        },
-        {
-          "title": "Clearer hazard controls",
-          "body": "Give your team defined controls and monitoring responsibilities."
-        },
-        {
-          "title": "Stronger audit readiness",
-          "body": "Build practical records that demonstrate how the system works."
-        }
-      ]
+      "body": "More consistent food safety practices, clearer hazard controls and stronger audit readiness."
     },
     "credentials": {
       "title": "Why choose GLOBAQ?",
@@ -792,10 +786,15 @@
     },
     "related": {
       "title": "Related services",
-      "intro": "Explore quality management for your wider operations or accreditation support for testing and calibration laboratories.",
-      "services": [
-        "iso-9001",
-        "iso-17025"
+      "links": [
+        {
+          "id": "iso-9001",
+          "label": "ISO 9001 Quality Management"
+        },
+        {
+          "id": "iso-17025",
+          "label": "ISO/IEC 17025 Laboratory Accreditation"
+        }
       ]
     },
     "faqs": {
@@ -803,17 +802,17 @@
       "items": [
         {
           "question": "Is HACCP the same as ISO 22000?",
-          "answer": "HACCP principles help identify and control food safety hazards. ISO 22000 incorporates those principles into a broader food safety management system."
+          "answer": "No. HACCP principles support hazard control; ISO 22000 provides a broader food safety management system framework."
         },
         {
           "question": "Can GLOBAQ prepare us for ISO 22000 certification?",
-          "answer": "GLOBAQ supports implementation, internal audit and readiness for an independent certification audit."
+          "answer": "Yes. We support implementation and readiness for independent certification."
         }
       ]
     },
     "enquiry": {
-      "title": "Request an ISO 22000 consultation",
-      "intro": "Discuss your products, operations and food safety requirements with GLOBAQ for a tailored proposal."
+      "title": "Request a consultation",
+      "intro": "Discuss your ISO 22000 requirements with GLOBAQ. Request a tailored proposal at info@globaqksa.com or call +966 53 076 7286."
     },
     "metaDescription": "ISO 22000 consultancy in Saudi Arabia: food safety gap analysis, HACCP, prerequisite programmes and certification readiness. Talk to GLOBAQ.",
     "heroImage": {
@@ -829,106 +828,41 @@
     "metaTitle": "ISO 13053 Six Sigma Consultancy in Saudi Arabia | GLOBAQ",
     "tagline": "Reduce process variation and improve performance using data-driven methods.",
     "intro": "GLOBAQ provides ISO 13053 Six Sigma consultancy in Saudi Arabia, helping organizations reduce process variation, defects and cost through structured DMAIC improvement projects.",
-    "standard": "ISO 13053",
-    "interactiveCards": true,
     "consultation": {
       "label": "Request a Consultation",
       "subject": "ISO 13053 Six Sigma consultancy"
     },
-    "overview": {
-      "title": "What is ISO 13053?",
-      "paragraphs": [
-        "ISO 13053 gives organizations a structured approach to Six Sigma improvement projects. Part 1 describes the DMAIC methodology. Part 2 covers the tools and techniques available at each phase.",
-        "GLOBAQ helps you select improvement projects, measure current performance and address the causes of variation, defects and rework."
-      ],
-      "reference": {
-        "label": "ISO 13053-1 DMAIC methodology",
-        "href": "https://www.iso.org/standard/52901.html"
-      }
-    },
     "audience": {
       "title": "Who needs this service?",
-      "items": [
-        {
-          "title": "Manufacturers",
-          "body": "Improve production processes where variation, defects or rework affect performance."
-        },
-        {
-          "title": "Service organizations",
-          "body": "Improve workflows where inconsistency or long cycle times affect service delivery."
-        }
-      ]
+      "body": "Manufacturers and service organizations seeking process improvement."
     },
     "scope": {
-      "title": "Our ISO 13053 consultancy services",
+      "title": "Our consultancy services",
       "items": [
         {
-          "title": "ISO 13053-1 DMAIC methodology",
-          "body": "Structure your improvement project around the five DMAIC phases."
+          "title": "ISO 13053-1 DMAIC methodology."
         },
         {
-          "title": "ISO 13053-2 tools and techniques",
-          "body": "Select analysis and improvement tools that fit each DMAIC phase."
+          "title": "ISO 13053-2 tools and techniques."
         },
         {
-          "title": "Project selection",
-          "body": "Choose a project with a clear process problem and measurable objectives."
+          "title": "Project selection."
         },
         {
-          "title": "Measurement and root cause analysis",
-          "body": "Measure baseline performance and investigate the causes of variation."
+          "title": "Measurement and root cause analysis."
         },
         {
-          "title": "Improvement and control plans",
-          "body": "Agree practical changes and establish controls to sustain improvements."
+          "title": "Improvement and control plans."
         }
       ]
     },
     "process": {
-      "title": "Our DMAIC implementation approach",
-      "steps": [
-        {
-          "title": "Define",
-          "body": "Define the process problem, scope and improvement objectives."
-        },
-        {
-          "title": "Measure",
-          "body": "Build a baseline using relevant process performance data."
-        },
-        {
-          "title": "Analyze",
-          "body": "Use the evidence to investigate the causes of defects and variation."
-        },
-        {
-          "title": "Improve",
-          "body": "Identify changes that address the causes and evaluate their effect."
-        },
-        {
-          "title": "Control",
-          "body": "Establish controls and monitoring to sustain the improvements."
-        }
-      ],
-      "note": {
-        "title": "Measure what matters to your project",
-        "body": "Use measures such as defects, rework, cycle time or process cost to establish a baseline and track results after changes are introduced."
-      }
+      "title": "Our implementation approach",
+      "body": "Define the problem, measure baseline performance, analyze causes, improve processes and establish controls."
     },
     "benefits": {
       "title": "Business benefits",
-      "items": [
-        {
-          "title": "Fewer defects and less rework",
-          "body": "Focus improvement efforts on the causes of variation."
-        },
-        {
-          "title": "Lower process cost and faster cycles",
-          "body": "Target steps that contribute to delays or unnecessary work."
-        },
-        {
-          "title": "A data-driven improvement culture",
-          "body": "Use shared measures to guide decisions and monitor progress."
-        }
-      ]
+      "body": "Fewer defects and less rework, lower process cost, faster cycle times and a data-driven improvement culture."
     },
     "credentials": {
       "title": "Why choose GLOBAQ?",
@@ -936,10 +870,15 @@
     },
     "related": {
       "title": "Related services",
-      "intro": "Support your Six Sigma projects with consistent quality processes and a practical approach to managing risk.",
-      "services": [
-        "iso-9001",
-        "iso-31000"
+      "links": [
+        {
+          "id": "iso-9001",
+          "label": "ISO 9001 Quality Management"
+        },
+        {
+          "id": "iso-31000",
+          "label": "ISO 31000 Risk Management"
+        }
       ]
     },
     "faqs": {
@@ -951,19 +890,1685 @@
         },
         {
           "question": "Can my organization be certified to ISO 13053?",
-          "answer": "ISO 13053 provides guidance for running Six Sigma projects. Organizations seeking certification of a quality management system can consider ISO 9001."
+          "answer": "No. ISO 13053 describes a quantitative improvement methodology rather than certifiable organizational requirements."
         }
       ]
     },
     "enquiry": {
-      "title": "Discuss your Six Sigma project",
-      "intro": "Tell GLOBAQ about the process you want to improve and the results you want to achieve."
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
     },
     "metaDescription": "ISO 13053 Six Sigma consultancy in Saudi Arabia: DMAIC projects, root cause analysis and process improvement to cut variation and cost.",
     "heroImage": {
       "src": "/home-media/iso-13053-six-sigma.webp",
       "mobileSrc": "/home-media/iso-13053-six-sigma-mobile.webp",
       "alt": "Two colleagues reviewing a process map and control chart beside a manufacturing floor",
+      "width": 1280,
+      "height": 960
+    },
+    "standard": "ISO 13053"
+  },
+  "iso-31000": {
+    "title": "ISO 31000 Risk Management Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 31000 Risk Management Consultancy in KSA | GLOBAQ",
+    "tagline": "Make better decisions with a practical enterprise risk management framework",
+    "intro": "GLOBAQ provides ISO 31000 risk management consultancy in Saudi Arabia to help organizations design and implement an enterprise risk management (ERM) framework. We help boards, management teams and project leaders identify, assess and treat risks consistently, so risk management supports strategy rather than sitting in a spreadsheet.",
+    "consultation": {
+      "label": "Book a Risk Management Consultation",
+      "subject": "ISO 31000 risk management consultation"
+    },
+    "metaDescription": "ISO 31000 risk management consultancy in Saudi Arabia: ERM framework design, risk assessment, treatment plans and reporting. Talk to GLOBAQ.",
+    "heroImage": {
+      "src": "/home-media/iso-31000-risk-management.webp",
+      "mobileSrc": "/home-media/iso-31000-risk-management-mobile.webp",
+      "alt": "A Saudi business team reviewing a risk matrix and planning documents together",
+      "width": 1280,
+      "height": 960
+    },
+    "quote": "Request a Quote",
+    "interactiveCards": true,
+    "overview": {
+      "title": "What is ISO 31000?",
+      "paragraphs": [
+        "ISO 31000 is the international standard that provides principles, a framework and a process for managing risk. It applies to any organization, sector or type of risk, including strategic, operational, financial, project, compliance and HSE risks. Unlike ISO 9001 or ISO 45001, ISO 31000 is a guidance standard, so organizations implement it rather than certify against it.",
+        "In Saudi Arabia, boards, regulators, investors and major clients increasingly expect structured risk governance. ISO 31000 gives you a recognized basis for that governance and links naturally to the risk-based thinking required in ISO 9001, ISO 14001 and ISO 45001."
+      ],
+      "reference": {
+        "label": "ISO 31000:2018 guidelines",
+        "href": "https://www.iso.org/standard/31000"
+      }
+    },
+    "audience": {
+      "title": "Who needs ISO 31000 consultancy?",
+      "items": [
+        {
+          "title": "Boards and executive management",
+          "body": "seeking a structured ERM framework and risk appetite."
+        },
+        {
+          "title": "Contractors and project organizations",
+          "body": "managing project, commercial and delivery risks."
+        },
+        {
+          "title": "Family businesses and growing companies",
+          "body": "preparing for investment, expansion or listing."
+        },
+        {
+          "title": "Government-linked and regulated entities",
+          "body": "strengthening risk governance and reporting."
+        },
+        {
+          "title": "Organizations with ISO management systems",
+          "body": "wanting to strengthen risk-based thinking across the business."
+        }
+      ]
+    },
+    "scope": {
+      "title": "Our ISO 31000 consultancy services",
+      "items": [
+        {
+          "title": "Risk maturity assessment",
+          "body": "Review current risk practices, governance and culture against ISO 31000."
+        },
+        {
+          "title": "ERM framework design",
+          "body": "Risk management policy, roles and responsibilities, risk appetite and risk criteria."
+        },
+        {
+          "title": "Risk assessment workshops",
+          "body": "Facilitated identification, analysis and evaluation of risks using recognized techniques, such as those in IEC 31010."
+        },
+        {
+          "title": "Risk registers and treatment plans",
+          "body": "Practical registers with owners, controls, actions and deadlines."
+        },
+        {
+          "title": "Monitoring and reporting",
+          "body": "Key risk indicators, risk dashboards and board-level reporting."
+        },
+        {
+          "title": "Integration",
+          "body": "Embed risk management into strategy, projects, procurement and management systems."
+        },
+        {
+          "title": "Training",
+          "body": "ISO 31000 awareness and risk owner training for leaders and staff."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our ISO 31000 implementation process",
+      "steps": [
+        {
+          "title": "Consultation",
+          "body": "Understand objectives, structure and decision-making."
+        },
+        {
+          "title": "Maturity assessment",
+          "body": "Identify gaps in governance and risk practices."
+        },
+        {
+          "title": "Framework design",
+          "body": "Define policy, roles, risk appetite and criteria."
+        },
+        {
+          "title": "Risk assessment",
+          "body": "Run workshops to identify, analyse and evaluate risks."
+        },
+        {
+          "title": "Treatment planning",
+          "body": "Agree controls, actions and owners."
+        },
+        {
+          "title": "Monitoring and reporting",
+          "body": "Establish key risk indicators and reporting cycles."
+        },
+        {
+          "title": "Review and improvement",
+          "body": "Evaluate framework effectiveness and improve."
+        }
+      ],
+      "image": {
+        "src": "/blog-media/audit-desk.webp",
+        "alt": "Documents and review materials on a desk",
+        "width": 1152,
+        "height": 768
+      }
+    },
+    "timeline": {
+      "title": "How long does ISO 31000 implementation take?",
+      "body": "A focused ERM framework and first risk register can typically be established within 2 to 4 months. Embedding risk management across departments and projects is an ongoing process that GLOBAQ can support through periodic reviews.",
+      "estimate": "2 to 4 months"
+    },
+    "benefits": {
+      "title": "Benefits of ISO 31000 risk management",
+      "items": [
+        {
+          "title": "Better decisions",
+          "body": "Risk information supports strategy, investment and project choices."
+        },
+        {
+          "title": "Fewer surprises",
+          "body": "Early warning of threats to objectives, cash flow and delivery."
+        },
+        {
+          "title": "Stronger governance",
+          "body": "Clear accountability that boards, investors and regulators expect."
+        },
+        {
+          "title": "Seized opportunities",
+          "body": "Risk management identifies upside as well as threats."
+        },
+        {
+          "title": "Integrated compliance",
+          "body": "Supports risk-based requirements in ISO 9001, ISO 14001 and ISO 45001."
+        }
+      ]
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ for ISO 31000 consultancy?",
+      "items": [
+        {
+          "title": "Saudi Aramco–approved lead auditor",
+          "body": "Our team includes a Saudi Aramco–approved lead auditor who has led Schedule Q project quality audits for leading EPC contractors on major projects."
+        },
+        {
+          "title": "Certified lead auditors",
+          "body": "IRCA-registered QMS lead auditor, with lead auditor qualifications in ISO 9001, ISO 14001 and ISO 45001."
+        },
+        {
+          "title": "Mega-project experience",
+          "body": "Approved QMS auditor for Ma'aden project audits across design, procurement and construction phases."
+        },
+        {
+          "title": "Practical, not paperwork",
+          "body": "Our Simple, Effective and Timely (SET) approach builds systems your team will actually use."
+        },
+        {
+          "title": "Local presence",
+          "body": "Based in Al Khobar, supporting clients in Dammam, Jubail, Riyadh, Jeddah and across the Kingdom."
+        }
+      ]
+    },
+    "related": {
+      "title": "Related services",
+      "intro": "Strengthen risk-based thinking in ISO 9001 Quality Management, ISO 45001 Occupational Health and Safety and ISO 14001 Environmental Management, or embed responsible business practices with ISO 26000 Social Responsibility. Organizations using AI can manage AI-specific risks with ISO/IEC 42001.",
+      "links": [
+        {
+          "id": "iso-9001",
+          "label": "ISO 9001 Quality Management"
+        },
+        {
+          "id": "iso-45001",
+          "label": "ISO 45001 Occupational Health and Safety"
+        },
+        {
+          "id": "iso-14001",
+          "label": "ISO 14001 Environmental Management"
+        },
+        {
+          "id": "iso-26000",
+          "label": "ISO 26000 Social Responsibility"
+        },
+        {
+          "id": "iso-42001",
+          "label": "ISO/IEC 42001"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "ISO 31000 frequently asked questions",
+      "items": [
+        {
+          "question": "Can my organization get ISO 31000 certified?",
+          "answer": "No. ISO 31000 provides guidelines rather than certifiable requirements, so there is no accredited organizational certification against it. Organizations implement ISO 31000 to strengthen risk governance and can have their framework independently reviewed."
+        },
+        {
+          "question": "What is the difference between ISO 31000 and enterprise risk management (ERM)?",
+          "answer": "ERM is the practice of managing risks across the whole organization. ISO 31000 is an internationally recognized standard that describes how to do it, through principles, a framework and a risk management process."
+        },
+        {
+          "question": "How does ISO 31000 relate to ISO 9001, ISO 14001 and ISO 45001?",
+          "answer": "These management system standards require risk-based thinking but do not prescribe a method. ISO 31000 provides a consistent method that can be applied across all of them."
+        },
+        {
+          "question": "What is IEC 31010?",
+          "answer": "IEC 31010 is a companion standard describing risk assessment techniques, such as bow-tie analysis, FMEA and HAZOP. We select techniques suited to your risks and team."
+        },
+        {
+          "question": "How much does ISO 31000 consultancy cost?",
+          "answer": "Fees depend on organization size, the number of business units or projects in scope and the level of workshop and training support required. GLOBAQ provides a tailored proposal after a short scoping call."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Start your risk management journey",
+      "intro": "Speak to a GLOBAQ ISO consultant today. Email info@globaqksa.com, call or WhatsApp +966 53 076 7286, or use the enquiry form to request a tailored proposal.",
+      "proposal": "Request ISO 31000 Proposal",
+      "whatsapp": "WhatsApp Us"
+    }
+  },
+  "iso-42001": {
+    "title": "ISO/IEC 42001 Artificial Intelligence Management System Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 42001 AI Management System Consultancy KSA | GLOBAQ",
+    "tagline": "Establish responsible AI governance and manage AI-related risks.",
+    "intro": "GLOBAQ provides ISO/IEC 42001 consultancy in Saudi Arabia, helping organizations that develop, provide or use AI to implement an artificial intelligence management system (AIMS) through practical assessment, planning and implementation tailored to the agreed scope.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO/IEC 42001 AI management system consultancy"
+    },
+    "metaDescription": "ISO/IEC 42001 consultancy in Saudi Arabia: AI governance, AI risk and impact assessment, AIMS implementation and certification readiness.",
+    "heroImage": {
+      "src": "/home-media/iso-42001-ai-governance.webp",
+      "mobileSrc": "/home-media/iso-42001-ai-governance-mobile.webp",
+      "alt": "Saudi technology and governance professionals reviewing an AI workflow diagram together",
+      "width": 1280,
+      "height": 960
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations developing, providing or using AI systems."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "AI system inventory and scope."
+        },
+        {
+          "title": "AI risk and impact assessment."
+        },
+        {
+          "title": "Governance roles and policies."
+        },
+        {
+          "title": "Lifecycle controls."
+        },
+        {
+          "title": "Monitoring and certification readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Identify AI use cases and stakeholders, assess impacts, establish governance controls and review evidence of implementation."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Responsible, transparent AI use; clearer accountability for AI risks; stronger trust from clients and regulators; and a certifiable framework aligned with emerging AI governance expectations."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-31000",
+          "label": "ISO 31000 Risk Management"
+        },
+        {
+          "id": "iso-9001",
+          "label": "ISO 9001 Quality Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Is ISO/IEC 42001 certifiable?",
+          "answer": "Yes. ISO/IEC 42001 is a certifiable management system standard. Certification is issued by an independent, accredited certification body; GLOBAQ supports implementation and readiness."
+        },
+        {
+          "question": "Does ISO/IEC 42001 apply if we only use AI tools and do not develop them?",
+          "answer": "Yes. It applies to organizations that develop, provide or use AI systems. The scope and controls are tailored to how you use AI, including third-party AI tools."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    }
+  },
+  "iso-39001": {
+    "title": "ISO 39001 Road Traffic Safety Management System Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 39001 Road Traffic Safety Consultancy KSA | GLOBAQ",
+    "tagline": "Strengthen road traffic safety and fleet risk management.",
+    "intro": "GLOBAQ provides ISO 39001 consultancy in Saudi Arabia, helping organizations with vehicle fleets and road transport operations implement a road traffic safety (RTS) management system that reduces crashes and injuries.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 39001 road traffic safety consultancy"
+    },
+    "metaDescription": "ISO 39001 consultancy in Saudi Arabia: road traffic safety and fleet risk management system implementation and certification readiness.",
+    "heroImage": {
+      "src": "/home-media/iso-39001-road-traffic-safety.webp",
+      "mobileSrc": "/home-media/iso-39001-road-traffic-safety-mobile.webp",
+      "alt": "A fleet safety supervisor reviewing a checklist beside a parked delivery truck",
+      "width": 1280,
+      "height": 960
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Fleet operators, logistics providers and organizations influencing road traffic safety."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Road traffic safety gap assessment."
+        },
+        {
+          "title": "Exposure and risk factors."
+        },
+        {
+          "title": "Safety objectives."
+        },
+        {
+          "title": "Operational controls."
+        },
+        {
+          "title": "Incident review and audit readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Assess road exposure and safety performance, establish controls and monitor relevant indicators."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Fewer road traffic crashes and injuries, lower fleet costs, better driver behaviour and stronger performance in client transport safety audits."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-45001",
+          "label": "ISO 45001 Occupational Health and Safety"
+        },
+        {
+          "id": "iso-31000",
+          "label": "ISO 31000 Risk Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Is ISO 39001 certifiable?",
+          "answer": "Yes. ISO 39001 is a certifiable management system standard. GLOBAQ supports implementation and readiness; certification is issued by an independent, accredited body."
+        },
+        {
+          "question": "Which organizations benefit most from ISO 39001?",
+          "answer": "Organizations with vehicle fleets or road transport exposure, such as contractors, logistics, oil and gas service and facilities management companies."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    }
+  },
+  "iso-50001": {
+    "title": "ISO 50001 Energy Management System Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 50001 Energy Management Consultancy KSA | GLOBAQ",
+    "tagline": "Improve energy performance and identify energy efficiency opportunities.",
+    "intro": "GLOBAQ provides ISO 50001 consultancy in Saudi Arabia, helping organizations implement an energy management system (EnMS) that reduces energy costs and improves energy performance through practical assessment, planning and implementation.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 50001 energy management consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Industrial facilities, utilities and energy-intensive businesses."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Energy review."
+        },
+        {
+          "title": "Significant energy uses."
+        },
+        {
+          "title": "Energy baselines and indicators."
+        },
+        {
+          "title": "Energy objectives and action plans."
+        },
+        {
+          "title": "Monitoring and certification readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Review energy data, identify significant uses, establish baselines and indicators, and monitor improvement actions."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Lower energy bills, measurable energy performance improvement, better data for decisions and support for national energy efficiency and decarbonization goals."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-14001",
+          "label": "ISO 14001 Environmental Management"
+        },
+        {
+          "id": "iso-55001",
+          "label": "ISO 55001 Asset Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Is ISO 50001 certification mandatory in Saudi Arabia?",
+          "answer": "ISO 50001 is generally voluntary, but it helps energy-intensive organizations structure energy efficiency efforts and support national energy efficiency programmes."
+        },
+        {
+          "question": "Can ISO 50001 be integrated with ISO 14001?",
+          "answer": "Yes. Both share the same high-level structure, so energy management can be integrated with your environmental management system."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO 50001 consultancy in Saudi Arabia: energy review, baselines, EnPIs and energy management system implementation. Cut energy costs with GLOBAQ.",
+    "heroImage": {
+      "src": "/home-media/iso-50001-energy-management.webp",
+      "mobileSrc": "/home-media/iso-50001-energy-management-mobile.webp",
+      "alt": "Energy specialists reviewing monitoring data in an industrial plant",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-55001": {
+    "title": "ISO 55001 Asset Management System Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 55001 Asset Management Consultancy in KSA | GLOBAQ",
+    "tagline": "Align asset performance, lifecycle decisions and business objectives.",
+    "intro": "GLOBAQ provides ISO 55001 consultancy tailored to your organization’s operations, objectives and applicable requirements. Our practical approach helps your team establish effective processes and identify improvement priorities.",
+    "consultation": {
+      "label": "Request ISO 55001 Consultancy",
+      "subject": "ISO 55001 asset management consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Asset-intensive organizations such as industrial facilities, utilities and infrastructure operators."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Asset management gap assessment."
+        },
+        {
+          "title": "Framework and objectives."
+        },
+        {
+          "title": "Lifecycle planning."
+        },
+        {
+          "title": "Risk and performance controls."
+        },
+        {
+          "title": "Implementation and audit readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Review asset information and business priorities, define asset management objectives, align lifecycle plans with risk and performance criteria, and evaluate implementation."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Clearer asset decisions, improved performance management and better alignment with business objectives."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our industry-focused quality and compliance professionals tailor support to your scope, existing practices and business objectives, with emphasis on practical implementation and continual improvement."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-50001",
+          "label": "ISO 50001 Energy Management"
+        },
+        {
+          "id": "iso-31000",
+          "label": "ISO 31000 Risk Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Is ISO 55001 only for maintenance?",
+          "answer": "No. It addresses an asset management system that supports value across the asset lifecycle."
+        },
+        {
+          "question": "Can we improve an existing asset management system?",
+          "answer": "Yes. Consultancy can focus on identified gaps, objectives, controls and readiness."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your ISO 55001 requirements with GLOBAQ. Request a tailored proposal at info@globaqksa.com or call +966 53 076 7286."
+    },
+    "metaDescription": "ISO 55001 consultancy in Saudi Arabia: asset management gap analysis, SAMP, lifecycle planning and certification readiness. Talk to GLOBAQ.",
+    "heroImage": {
+      "src": "/home-media/iso-55001-asset-management.webp",
+      "mobileSrc": "/home-media/iso-55001-asset-management-mobile.webp",
+      "alt": "Asset management professionals reviewing an equipment record beside industrial pumps",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-26000": {
+    "title": "ISO 26000 Social Responsibility Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 26000 Social Responsibility Consultancy KSA | GLOBAQ",
+    "tagline": "Embed responsible business practices and stakeholder engagement.",
+    "intro": "GLOBAQ provides ISO 26000 consultancy in Saudi Arabia, helping organizations embed social responsibility and CSR practices through practical assessment, stakeholder engagement and action planning tailored to the agreed scope.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 26000 social responsibility consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations developing CSR and responsible business practices."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Social responsibility review."
+        },
+        {
+          "title": "Stakeholder mapping."
+        },
+        {
+          "title": "Human rights and labour practices."
+        },
+        {
+          "title": "Ethical conduct and environmental responsibility."
+        },
+        {
+          "title": "Action planning."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Assess relevant social responsibility issues, engage stakeholders, prioritize actions and integrate them into governance."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Clearer social responsibility priorities, stronger stakeholder relationships, better ESG and CSR reporting content and improved reputation."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-31000",
+          "label": "ISO 31000 Risk Management"
+        },
+        {
+          "id": "iso-20121",
+          "label": "ISO 20121 Event Sustainability Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Can we get ISO 26000 certified?",
+          "answer": "No. ISO 26000 provides guidance on social responsibility and is not intended for certification. Organizations use it to structure and improve their social responsibility practices."
+        },
+        {
+          "question": "What are the core subjects of ISO 26000?",
+          "answer": "Organizational governance, human rights, labour practices, the environment, fair operating practices, consumer issues, and community involvement and development."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO 26000 consultancy in Saudi Arabia: CSR and social responsibility review, stakeholder engagement and action planning across the 7 core subjects.",
+    "heroImage": {
+      "src": "/home-media/iso-26000-social-responsibility.webp",
+      "mobileSrc": "/home-media/iso-26000-social-responsibility-mobile.webp",
+      "alt": "Business and community representatives discussing priorities around a table",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-20121": {
+    "title": "ISO 20121 Event Sustainability Management System Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 20121 Sustainable Events Consultancy KSA | GLOBAQ",
+    "tagline": "Integrate sustainability into event planning and delivery.",
+    "intro": "GLOBAQ provides ISO 20121 consultancy in Saudi Arabia, helping event organizers, venues and suppliers implement an event sustainability management system across planning, delivery and post-event review.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 20121 event sustainability consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Event organizers, venues and event service providers."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Event sustainability gap assessment."
+        },
+        {
+          "title": "Stakeholder needs."
+        },
+        {
+          "title": "Environmental, social and economic issues."
+        },
+        {
+          "title": "Supplier controls."
+        },
+        {
+          "title": "Performance evaluation and certification readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Define event scope and sustainability objectives, integrate controls into procurement and delivery, and evaluate outcomes."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Lower event resource use and waste, stronger sponsor and stakeholder confidence, and credible evidence of sustainable event delivery."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-26000",
+          "label": "ISO 26000 Social Responsibility"
+        },
+        {
+          "id": "iso-59004",
+          "label": "ISO 59004 Circular Economy"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Who can use ISO 20121?",
+          "answer": "Event organizers, venues, and suppliers in the event supply chain, from conferences and exhibitions to sports and entertainment events."
+        },
+        {
+          "question": "Is ISO 20121 certifiable?",
+          "answer": "Yes. ISO 20121 is a certifiable management system standard. GLOBAQ supports implementation and readiness for independent certification."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO 20121 consultancy in Saudi Arabia: event sustainability management for organizers, venues and suppliers, with certification readiness.",
+    "heroImage": {
+      "src": "/home-media/iso-20121-event-sustainability.webp",
+      "mobileSrc": "/home-media/iso-20121-event-sustainability-mobile.webp",
+      "alt": "Event organizers reviewing a plan at a venue during setup",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-59004": {
+    "title": "ISO 59004 Circular Economy Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 59004 Circular Economy Consultancy KSA | GLOBAQ",
+    "tagline": "Apply circular economy principles to strategy and operations.",
+    "intro": "GLOBAQ provides ISO 59004 consultancy tailored to your organization’s operations, objectives and applicable requirements. Our practical approach helps your team establish effective processes and identify improvement priorities.",
+    "consultation": {
+      "label": "Request ISO 59004 Consultancy",
+      "subject": "ISO 59004 circular economy consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations seeking resource efficiency, sustainable value creation and circular economy opportunities."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Current-state assessment."
+        },
+        {
+          "title": "Circular economy principles."
+        },
+        {
+          "title": "Resource and opportunity identification."
+        },
+        {
+          "title": "Strategic alignment."
+        },
+        {
+          "title": "Implementation roadmap."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Review current resource flows and practices, identify circular opportunities, prioritize actions against organizational objectives and establish an implementation roadmap."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Clearer circular economy priorities, resource efficiency opportunities and practical sustainability planning."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our industry-focused quality and compliance professionals tailor support to your scope, existing practices and business objectives, with emphasis on practical implementation and continual improvement."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-14001",
+          "label": "ISO 14001 Environmental Management"
+        },
+        {
+          "id": "iso-59010",
+          "label": "ISO 59010 Circular Economy Transition"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is ISO 59004?",
+          "answer": "It provides circular economy vocabulary, principles and guidance for implementation."
+        },
+        {
+          "question": "Does this service provide ISO certification?",
+          "answer": "No. This consultancy supports application of guidance and practical implementation."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your ISO 59004 requirements with GLOBAQ. Request a tailored proposal at info@globaqksa.com or call +966 53 076 7286."
+    },
+    "metaDescription": "ISO 59004 circular economy consultancy in Saudi Arabia: apply circular principles, review resource flows and build an implementation roadmap.",
+    "heroImage": {
+      "src": "/home-media/iso-59004-circular-economy.webp",
+      "mobileSrc": "/home-media/iso-59004-circular-economy-mobile.webp",
+      "alt": "Workshop specialists reviewing reusable equipment components on a workbench",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-59010": {
+    "title": "ISO 59010 Circular Economy Transition Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 59010 Circular Business Model Consultancy KSA | GLOBAQ",
+    "tagline": "Move from linear practices toward circular business models and value networks.",
+    "intro": "GLOBAQ provides ISO 59010 consultancy tailored to your organization’s operations, objectives and applicable requirements. Our practical approach helps your team establish effective processes and identify improvement priorities.",
+    "consultation": {
+      "label": "Request ISO 59010 Consultancy",
+      "subject": "ISO 59010 circular economy transition consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations reviewing business models, supply chains and opportunities for circular value creation."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Business model assessment."
+        },
+        {
+          "title": "Transition opportunity identification."
+        },
+        {
+          "title": "Value chain and network considerations."
+        },
+        {
+          "title": "Action planning."
+        },
+        {
+          "title": "Performance monitoring."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Assess current value creation and resource dependencies, explore circular alternatives with relevant stakeholders, prioritize transition actions and define monitoring responsibilities."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Clearer transition priorities, better understanding of value networks and practical action plans."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our industry-focused quality and compliance professionals tailor support to your scope, existing practices and business objectives, with emphasis on practical implementation and continual improvement."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-59004",
+          "label": "ISO 59004 Circular Economy"
+        },
+        {
+          "id": "iso-59020",
+          "label": "ISO 59020 Circularity Performance Measurement"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How does ISO 59010 differ from ISO 59004?",
+          "answer": "ISO 59004 covers principles and implementation guidance; ISO 59010 focuses on business model and value network transition."
+        },
+        {
+          "question": "Can we start with one business process?",
+          "answer": "The scope can be tailored to an agreed business model, process or value network."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your ISO 59010 requirements with GLOBAQ. Request a tailored proposal at info@globaqksa.com or call +966 53 076 7286."
+    },
+    "metaDescription": "ISO 59010 consultancy in Saudi Arabia: transition to circular business models and value networks with a practical, prioritized action plan.",
+    "heroImage": {
+      "src": "/home-media/iso-59010-circular-economy-transition.webp",
+      "mobileSrc": "/home-media/iso-59010-circular-economy-transition-mobile.webp",
+      "alt": "Business and supply chain colleagues mapping product return and reuse routes",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-59020": {
+    "title": "ISO 59020 Circularity Performance Measurement Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 59020 Circularity Measurement Consultancy KSA | GLOBAQ",
+    "tagline": "Measure circularity performance and identify improvement opportunities.",
+    "intro": "GLOBAQ provides ISO 59020 consultancy tailored to your organization’s operations, objectives and applicable requirements. Our practical approach helps your team establish effective processes and identify improvement priorities.",
+    "consultation": {
+      "label": "Request ISO 59020 Consultancy",
+      "subject": "ISO 59020 circularity performance measurement consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations seeking structured indicators and evidence of circular economy performance."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Measurement framework."
+        },
+        {
+          "title": "Indicator selection."
+        },
+        {
+          "title": "Data availability and quality review."
+        },
+        {
+          "title": "Monitoring and reporting."
+        },
+        {
+          "title": "Improvement planning."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Define measurement boundaries and objectives, select relevant indicators, assess data sources, establish reporting and use results to prioritize improvements."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Better visibility of circularity performance, more consistent measurement and evidence-informed decisions."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our industry-focused quality and compliance professionals tailor support to your scope, existing practices and business objectives, with emphasis on practical implementation and continual improvement."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-59004",
+          "label": "ISO 59004 Circular Economy"
+        },
+        {
+          "id": "iso-59010",
+          "label": "ISO 59010 Circular Economy Transition"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What does ISO 59020 measure?",
+          "answer": "It provides a framework for measuring and assessing circularity performance within a defined system."
+        },
+        {
+          "question": "Do we need a circularity strategy first?",
+          "answer": "Existing objectives help define useful indicators; the consultancy can assess measurement readiness and data gaps."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your ISO 59020 requirements with GLOBAQ. Request a tailored proposal at info@globaqksa.com or call +966 53 076 7286."
+    },
+    "metaDescription": "ISO 59020 consultancy in Saudi Arabia: define boundaries, select circularity indicators and measure circular economy performance.",
+    "heroImage": {
+      "src": "/home-media/iso-59020-circularity-measurement.webp",
+      "mobileSrc": "/home-media/iso-59020-circularity-measurement-mobile.webp",
+      "alt": "Circularity specialists reviewing a measurement dashboard and recovery records",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-14064": {
+    "title": "ISO 14064 Greenhouse Gas Management Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 14064 GHG Consultancy in Saudi Arabia | GLOBAQ",
+    "tagline": "Develop credible greenhouse gas inventories and emissions reduction project accounting.",
+    "intro": "GLOBAQ provides ISO 14064 consultancy in Saudi Arabia, helping organizations quantify, manage and report greenhouse gas (GHG) emissions and prepare for independent verification.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 14064 greenhouse gas management consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Industrial organizations, project developers and sustainability teams."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Organizational boundaries and GHG inventory under ISO 14064-1."
+        },
+        {
+          "title": "Emissions data and calculation methods."
+        },
+        {
+          "title": "ISO 14064-2 project accounting."
+        },
+        {
+          "title": "Reporting and verification readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Define boundaries, gather activity data, document calculation assumptions and prepare evidence for independent verification."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Reliable GHG data, transparent emissions reporting, readiness for third-party verification and a credible basis for reduction targets and ESG disclosures."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-14001",
+          "label": "ISO 14001 Environmental Management"
+        },
+        {
+          "id": "iso-50001",
+          "label": "ISO 50001 Energy Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What is the difference between ISO 14064-1, ISO 14064-2 and ISO 14064-3?",
+          "answer": "ISO 14064-1 covers organizational GHG inventories, ISO 14064-2 covers GHG reduction or removal projects, and ISO 14064-3 covers validation and verification of GHG statements."
+        },
+        {
+          "question": "Can GLOBAQ verify our GHG inventory?",
+          "answer": "No. To protect impartiality, GLOBAQ supports inventory development and verification readiness; independent verification is performed by a separate validation and verification body."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO 14064 consultancy in Saudi Arabia: GHG inventory (ISO 14064-1), project accounting (ISO 14064-2) and verification readiness. Talk to GLOBAQ.",
+    "heroImage": {
+      "src": "/home-media/iso-14064-greenhouse-gas-management.webp",
+      "mobileSrc": "/home-media/iso-14064-greenhouse-gas-management-mobile.webp",
+      "alt": "Environmental reporting specialists reviewing an emissions inventory at an industrial site office",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-14090": {
+    "title": "ISO 14090 Climate Change Adaptation Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 14090 Climate Adaptation Consultancy KSA | GLOBAQ",
+    "tagline": "Build resilience to current and future climate impacts.",
+    "intro": "GLOBAQ provides ISO 14090 consultancy in Saudi Arabia, helping organizations assess climate risks and vulnerabilities using ISO 14091 and plan practical adaptation measures.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 14090 climate change adaptation consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Infrastructure operators, industrial businesses and organizations exposed to climate risks."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Climate context review."
+        },
+        {
+          "title": "Vulnerability and risk assessment using ISO 14091 where relevant."
+        },
+        {
+          "title": "Adaptation priorities."
+        },
+        {
+          "title": "Implementation planning."
+        },
+        {
+          "title": "Monitoring."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Identify climate hazards and vulnerabilities, evaluate adaptation options and establish monitoring and review."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Better understanding of climate risks to assets and operations, prioritized adaptation actions and stronger long-term resilience."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-31000",
+          "label": "ISO 31000 Risk Management"
+        },
+        {
+          "id": "iso-14064",
+          "label": "ISO 14064 Greenhouse Gas Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How do ISO 14090 and ISO 14091 work together?",
+          "answer": "ISO 14090 sets out principles, requirements and guidelines for climate change adaptation; ISO 14091 provides detailed guidance for assessing climate vulnerability, impacts and risk."
+        },
+        {
+          "question": "Is ISO 14090 relevant to companies in Saudi Arabia?",
+          "answer": "Yes. Extreme heat, water stress, dust storms and coastal risks can affect workers, assets and supply chains. ISO 14090 helps organizations plan for these impacts."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO 14090 and ISO 14091 consultancy in Saudi Arabia: climate risk and vulnerability assessment and adaptation planning. Talk to GLOBAQ.",
+    "heroImage": {
+      "src": "/home-media/iso-14090-climate-change-adaptation.webp",
+      "mobileSrc": "/home-media/iso-14090-climate-change-adaptation-mobile.webp",
+      "alt": "Infrastructure specialists reviewing a site plan above a stormwater drainage channel",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-14068": {
+    "title": "ISO 14068 Carbon Neutrality Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 14068 Carbon Neutrality Consultancy KSA | GLOBAQ",
+    "tagline": "Develop a credible approach to carbon neutrality and transparent reporting.",
+    "intro": "GLOBAQ provides ISO 14068-1 consultancy in Saudi Arabia, helping organizations develop a credible carbon neutrality pathway, from footprint quantification and reduction planning to transparent claims.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 14068 carbon neutrality consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations pursuing carbon neutrality for a defined subject."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Carbon footprint boundary review."
+        },
+        {
+          "title": "Emissions reduction priorities."
+        },
+        {
+          "title": "Carbon neutrality management planning."
+        },
+        {
+          "title": "Residual emissions and appropriate credits."
+        },
+        {
+          "title": "Reporting evidence."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Assess emissions, prioritize reductions, document treatment of residual emissions and prepare transparent supporting evidence."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "A credible, transparent carbon neutrality claim, a clear reduction-first plan and reduced risk of greenwashing."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-14064",
+          "label": "ISO 14064 Greenhouse Gas Management"
+        },
+        {
+          "id": "iwa-42",
+          "label": "IWA 42 Net Zero Guidelines"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How does ISO 14068-1 relate to ISO 14064?",
+          "answer": "ISO 14068-1 sets out how to achieve and claim carbon neutrality. The carbon footprint it relies on is typically quantified using ISO 14064-1 or ISO 14067."
+        },
+        {
+          "question": "Can carbon credits be used under ISO 14068-1?",
+          "answer": "Yes, but only after prioritizing emission reductions. Credits used to offset residual emissions must meet defined quality criteria."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO 14068-1 carbon neutrality consultancy in Saudi Arabia: footprint boundaries, reduction plans, residual emissions and credible claims.",
+    "heroImage": {
+      "src": "/home-media/iso-14068-carbon-neutrality.webp",
+      "mobileSrc": "/home-media/iso-14068-carbon-neutrality-mobile.webp",
+      "alt": "Sustainability professionals comparing a carbon footprint workbook with a reduction chart",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iwa-42": {
+    "title": "IWA 42 Net Zero Guidelines Consultancy in Saudi Arabia",
+    "metaTitle": "IWA 42 Net Zero Consultancy in Saudi Arabia | GLOBAQ",
+    "tagline": "Develop a structured pathway toward net zero greenhouse gas emissions.",
+    "intro": "GLOBAQ provides IWA 42 net zero consultancy in Saudi Arabia, helping organizations set credible net zero targets and build a structured decarbonization pathway.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "IWA 42 net zero consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations developing net zero strategies."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Net zero commitment and scope."
+        },
+        {
+          "title": "Emissions baseline."
+        },
+        {
+          "title": "Interim and long-term targets."
+        },
+        {
+          "title": "Reduction roadmap."
+        },
+        {
+          "title": "Progress monitoring."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Review emissions and commitments, prioritize reductions, define milestones and establish accountability for progress."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "A clear net zero target and pathway, stakeholder confidence in climate commitments and readiness for ESG and investor expectations."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-14064",
+          "label": "ISO 14064 Greenhouse Gas Management"
+        },
+        {
+          "id": "climate-transition-planning",
+          "label": "Climate Change Mitigation and Transition Planning"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Is IWA 42 an ISO standard?",
+          "answer": "IWA 42 is an International Workshop Agreement published by ISO. It provides globally recognized net zero guidelines, but it is not a full consensus standard and is not certifiable."
+        },
+        {
+          "question": "How does net zero differ from carbon neutrality?",
+          "answer": "Net zero requires deep emission reductions in line with climate science, with only residual emissions neutralized by removals. Carbon neutrality, as in ISO 14068-1, can allow offsetting earlier in the journey."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "IWA 42 net zero consultancy in Saudi Arabia: emissions baseline, science-aligned targets and a practical decarbonization roadmap.",
+    "heroImage": {
+      "src": "/home-media/iwa-42-net-zero-guidelines.webp",
+      "mobileSrc": "/home-media/iwa-42-net-zero-guidelines-mobile.webp",
+      "alt": "Operations and energy colleagues reviewing a facility plan near rooftop solar panels",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "climate-transition-planning": {
+    "title": "Climate Change Mitigation and Transition Planning Consultancy in Saudi Arabia",
+    "metaTitle": "Climate Transition Planning Consultancy KSA | GLOBAQ",
+    "tagline": "Translate climate commitments into coordinated decarbonization actions.",
+    "intro": "GLOBAQ provides climate change mitigation and transition planning consultancy in Saudi Arabia, helping organizations turn climate commitments into a funded, time-bound decarbonization plan.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "climate change mitigation and transition planning consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Organizations translating climate commitments into operational investment and transition plans."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Transition risk and opportunity review."
+        },
+        {
+          "title": "Decarbonization options."
+        },
+        {
+          "title": "Implementation milestones."
+        },
+        {
+          "title": "Responsibilities and resource planning."
+        },
+        {
+          "title": "Progress reporting."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Use relevant ISO 14068 and IWA 42 guidance to prioritize actions, assign owners and monitor transition milestones."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "A practical decarbonization roadmap with owners and milestones, better management of transition risks and credible progress reporting."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-14068",
+          "label": "ISO 14068 Carbon Neutrality"
+        },
+        {
+          "id": "iwa-42",
+          "label": "IWA 42 Net Zero Guidelines"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How is a transition plan different from a net zero target?",
+          "answer": "A target states where you want to be; a transition plan explains how you will get there, with actions, milestones, responsibilities, investment and progress reporting."
+        },
+        {
+          "question": "Can transition planning align with Saudi national climate goals?",
+          "answer": "Yes. Plans can be aligned with Saudi Arabia's 2060 net zero ambition, the Saudi Green Initiative and client or investor requirements."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "Climate transition planning in Saudi Arabia: decarbonization roadmaps, transition risks, milestones and progress reporting with GLOBAQ.",
+    "heroImage": {
+      "src": "/home-media/climate-transition-planning.webp",
+      "mobileSrc": "/home-media/climate-transition-planning-mobile.webp",
+      "alt": "Operations and finance colleagues reviewing a project timeline and site drawings",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-14065": {
+    "title": "ISO 14065 Environmental Information Validation and Verification Bodies Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 14065 VVB Accreditation Consultancy KSA | GLOBAQ",
+    "tagline": "Strengthen competence and impartiality in environmental information assurance.",
+    "intro": "GLOBAQ provides ISO 14065 consultancy in Saudi Arabia, helping validation and verification bodies (VVBs) for greenhouse gas and other environmental information prepare for accreditation.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO 14065 environmental information validation and verification consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Bodies validating or verifying environmental information."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Applicable programme requirements."
+        },
+        {
+          "title": "Competence criteria."
+        },
+        {
+          "title": "Impartiality controls."
+        },
+        {
+          "title": "Validation and verification processes."
+        },
+        {
+          "title": "Accreditation readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Review programme scope and applicable ISO/IEC 17029 requirements, define competence and controls, and evaluate readiness evidence."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Stronger impartiality and competence controls, consistent verification processes and readiness for accreditation assessments."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-17029",
+          "label": "ISO/IEC 17029 Validation and Verification Bodies"
+        },
+        {
+          "id": "iso-14064",
+          "label": "ISO 14064 Greenhouse Gas Management"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "How does ISO 14065 relate to ISO/IEC 17029?",
+          "answer": "ISO/IEC 17029 sets general requirements for all validation and verification bodies. ISO 14065 applies those requirements specifically to bodies validating and verifying environmental information, such as GHG statements."
+        },
+        {
+          "question": "Who grants ISO 14065 accreditation?",
+          "answer": "Accreditation is granted by an accreditation body, such as the Saudi Accreditation Center (SAC) or another body recognized by the relevant GHG programme. GLOBAQ supports readiness only."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO 14065 consultancy in Saudi Arabia for GHG and environmental validation and verification bodies seeking accreditation. Talk to GLOBAQ.",
+    "heroImage": {
+      "src": "/home-media/iso-14065-environmental-verification.webp",
+      "mobileSrc": "/home-media/iso-14065-environmental-verification-mobile.webp",
+      "alt": "Environmental assurance professionals reviewing emissions evidence at an industrial facility",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-17029": {
+    "title": "ISO/IEC 17029 Validation and Verification Bodies Consultancy in Saudi Arabia",
+    "metaTitle": "ISO/IEC 17029 VVB Accreditation Consultancy | GLOBAQ",
+    "tagline": "Establish competent, consistent and impartial validation and verification processes.",
+    "intro": "GLOBAQ provides ISO/IEC 17029 consultancy in Saudi Arabia, helping validation and verification bodies establish competent, impartial and consistent processes and prepare for accreditation.",
+    "consultation": {
+      "label": "Request a Consultation",
+      "subject": "ISO/IEC 17029 validation and verification body consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Validation and verification bodies across relevant programmes."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Scope and programme review."
+        },
+        {
+          "title": "Impartiality and competence controls."
+        },
+        {
+          "title": "Engagement and evidence procedures."
+        },
+        {
+          "title": "Independent review and decision processes."
+        },
+        {
+          "title": "Accreditation readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Define programme scope, establish process and competence controls, and review records against applicable requirements."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "Consistent, impartial validation and verification processes, clear competence criteria and readiness for accreditation."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our consultancy approach combines practical implementation, collaborative technical guidance and continual improvement tailored to your business objectives."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-14065",
+          "label": "ISO 14065 Environmental Information Validation and Verification Bodies"
+        },
+        {
+          "id": "iso-17020",
+          "label": "ISO/IEC 17020 Inspection Body Accreditation"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What can be validated or verified under ISO/IEC 17029?",
+          "answer": "ISO/IEC 17029 applies to validation and verification of claims across sectors, such as GHG statements, sustainability and ESG reports, and product or environmental claims, depending on the programme."
+        },
+        {
+          "question": "Do we need ISO/IEC 17029 if we already hold ISO/IEC 17020 accreditation?",
+          "answer": "Usually yes. ISO/IEC 17020 covers inspection activities, while ISO/IEC 17029 covers validation and verification of claims. They require different processes and competence."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your requirements with GLOBAQ: info@globaqksa.com | +966 53 076 7286."
+    },
+    "metaDescription": "ISO/IEC 17029 consultancy in Saudi Arabia: impartiality, competence and process controls for validation and verification body accreditation.",
+    "heroImage": {
+      "src": "/home-media/iso-17029-validation-verification.webp",
+      "mobileSrc": "/home-media/iso-17029-validation-verification-mobile.webp",
+      "alt": "An independent review team comparing a process record with supporting evidence",
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "iso-17020": {
+    "title": "ISO/IEC 17020 Inspection Body Consultancy in Saudi Arabia",
+    "metaTitle": "ISO 17020 Inspection Body Accreditation KSA | GLOBAQ",
+    "tagline": "Strengthen impartiality, competence and consistency in inspection activities.",
+    "intro": "GLOBAQ provides ISO/IEC 17020 consultancy tailored to your organization’s operations, objectives and applicable requirements. Our practical approach helps your team establish effective processes and identify improvement priorities.",
+    "consultation": {
+      "label": "Request ISO/IEC 17020 Consultancy",
+      "subject": "ISO/IEC 17020 inspection body consultancy"
+    },
+    "audience": {
+      "title": "Who needs this service?",
+      "body": "Inspection organizations and conformity assessment bodies developing or improving their inspection management systems."
+    },
+    "scope": {
+      "title": "Our consultancy services",
+      "items": [
+        {
+          "title": "Gap assessment."
+        },
+        {
+          "title": "Impartiality and independence controls."
+        },
+        {
+          "title": "Personnel competence criteria."
+        },
+        {
+          "title": "Inspection procedures and records."
+        },
+        {
+          "title": "Internal audit, management review and accreditation readiness."
+        }
+      ]
+    },
+    "process": {
+      "title": "Our implementation approach",
+      "body": "Review the inspection scope and applicable requirements, assess impartiality risks, define competence and process controls, then review inspection records and readiness evidence."
+    },
+    "benefits": {
+      "title": "Business benefits",
+      "body": "More consistent inspection practices, clearer responsibilities and stronger evidence of impartiality and competence."
+    },
+    "credentials": {
+      "title": "Why choose GLOBAQ?",
+      "body": "Our industry-focused quality and compliance professionals tailor support to your scope, existing practices and business objectives, with emphasis on practical implementation and continual improvement."
+    },
+    "related": {
+      "title": "Related services",
+      "links": [
+        {
+          "id": "iso-17029",
+          "label": "ISO/IEC 17029 Validation and Verification Bodies"
+        },
+        {
+          "id": "iso-17025",
+          "label": "ISO/IEC 17025 Laboratory Accreditation Support"
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "question": "Who needs ISO/IEC 17020?",
+          "answer": "Inspection bodies seeking to demonstrate competence and consistent inspection activities."
+        },
+        {
+          "question": "Can GLOBAQ help with accreditation?",
+          "answer": "We support system implementation and readiness; the independent accreditation body determines accreditation."
+        }
+      ]
+    },
+    "enquiry": {
+      "title": "Request a consultation",
+      "intro": "Discuss your ISO/IEC 17020 requirements with GLOBAQ. Request a tailored proposal at info@globaqksa.com or call +966 53 076 7286."
+    },
+    "metaDescription": "ISO/IEC 17020 consultancy in Saudi Arabia: impartiality, competence and inspection procedures for inspection body accreditation.",
+    "heroImage": {
+      "src": "/home-media/iso-17020-inspection-body.webp",
+      "mobileSrc": "/home-media/iso-17020-inspection-body-mobile.webp",
+      "alt": "Two industrial inspectors reviewing a tablet beside equipment at an industrial facility",
       "width": 1280,
       "height": 960
     }

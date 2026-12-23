@@ -4,7 +4,7 @@ import { FiChevronDown } from "react-icons/fi";
 import "./styles/MobileMenu.css";
 import { useState } from "react";
 import dropdownData from "./data.jsx";
-import { getNavigationCurrent, getNavigationHref, headerLinks } from "./navigation";
+import { getDropdownCurrent, getNavigationCurrent, getNavigationHref, getNavigationLinkState, headerLinks } from "./navigation";
 
 const unstyledButton = {
   background: "none",
@@ -27,11 +27,11 @@ function MobileGroupedItems({ groups, closeMenu }) {
             <FiChevronDown aria-hidden="true" className="h-4 w-4 shrink-0 group-open:rotate-180 motion-safe:transition-transform" />
           </summary>
           <ul className="mobile-grouped-links border-t border-white/10 px-2 py-1">
-            {subItems.map(({ label: service, standard, route }) => (
+            {subItems.map(({ label: service, standard, route, sectionOrigin }) => (
               <li key={route}>
-                <Link to={getNavigationHref(route)} onClick={closeMenu}>
+                <Link to={getNavigationHref(route)} state={getNavigationLinkState(route, sectionOrigin)} onClick={closeMenu}>
                   {standard && <span className="block font-semibold">{standard}</span>}
-                  {service}
+                  <span className={standard ? undefined : "block font-semibold"}>{service}</span>
                 </Link>
               </li>
             ))}
@@ -126,7 +126,8 @@ function MobileDropdown({ title, items, route, current, closeMenu, grouped = fal
 
 function MobileMenu() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const { pathname } = useLocation();
+  const location = useLocation();
+  const { pathname } = location;
 
   const closeMenu = () => {
     setMenuOpen(false); // Close the mobile menu
@@ -157,7 +158,7 @@ function MobileMenu() {
             <MobileDropdown
               key={dropdown.title}
               {...dropdown}
-              current={getNavigationCurrent(pathname, dropdown)}
+              current={getDropdownCurrent(location, dropdown)}
               closeMenu={closeMenu}
             />
           ))}

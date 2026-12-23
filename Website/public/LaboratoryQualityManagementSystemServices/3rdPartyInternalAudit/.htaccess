@@ -1,0 +1,2 @@
+# Preserve bookmarks and backlinks to the previous laboratory service URL.
+RedirectMatch 301 ^/LaboratoryQualityManagementSystemServices/3rdPartyInternalAudit(?:/index\.html|/)?$ /services/laboratory-management/laboratory-internal-audit-support/

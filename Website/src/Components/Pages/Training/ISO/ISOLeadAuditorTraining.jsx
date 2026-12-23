@@ -2,6 +2,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { FaCheck, FaChevronDown, FaClipboardCheck, FaGraduationCap } from "react-icons/fa";
+import Breadcrumbs from "../../../Breadcrumbs";
 import SEO from "../../../SEO";
 import PageSchema from "../../../PageSchema";
 
@@ -405,6 +406,7 @@ export default function ISOLeadAuditorTraining() {
             <Link to={isoCoursesPath} data-reveal className="mb-5 inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-orange-800 underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700">
               <span aria-hidden="true">←</span> ISO Training Courses
             </Link>
+            <Breadcrumbs path={content.path} className="mb-5" />
             <h1 data-reveal data-delay="65" className="mb-6 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl">
               {content.title.slice(0, -titleAccent.length)}
               <span className="text-orange-700">{titleAccent}</span>

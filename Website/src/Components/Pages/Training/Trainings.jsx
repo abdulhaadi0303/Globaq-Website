@@ -36,7 +36,8 @@ const content = {
       "items": [
         "ISO Awareness and Foundation Training: Understand management system principles, terminology, requirements and responsibilities.",
         "ISO Lead Auditor Training: Develop the skills to plan, lead, conduct and report management system audits.",
-        "ISO Internal Auditor Training: Learn to evaluate management system implementation through structured internal audits."
+        "ISO Internal Auditor Training: Learn to evaluate management system implementation through structured internal audits.",
+        "ISO Implementation Training: Translate ISO requirements into practical organisational processes, procedures and controls."
       ],
       "link": "Explore ISO Training Courses",
       "path": "/services/trainings/iso-training-courses/"
@@ -136,7 +137,7 @@ const content = {
   "questions": [
     {
       "question": "What professional training courses does GLOBAQ offer?",
-      "answer": "GLOBAQ offers ISO awareness, internal auditor and lead auditor training, alongside programmes covering Six Sigma, Lean Six Sigma, ESG, sustainability, risk assessment, HIRAC, HACCP and Saudi Aramco-related awareness."
+      "answer": "GLOBAQ offers ISO awareness, implementation, internal auditor and lead auditor training, alongside programmes covering Six Sigma, Lean Six Sigma, ESG, sustainability, risk assessment, HIRAC, root cause analysis, HACCP and Saudi Aramco-related awareness."
     },
     {
       "question": "Can ISO training be customised for an organisation?",
@@ -159,7 +160,8 @@ const courseIcons = [FaBookOpen, FaChartLine, FaLeaf, FaShieldAlt, FaUtensils, F
 const isoCourses = [
   ["ISO Lead Auditor Training", "/services/trainings/iso-lead-auditor-training/"],
   ["ISO Internal Auditor Training", "/services/trainings/iso-internal-auditor-training/"],
-  ["ISO Awareness Training", "/services/trainings/iso-awareness-training/"],
+  ["ISO Awareness and Foundation Training", "/services/trainings/iso-awareness-training/"],
+  ["ISO Implementation Training", "/services/trainings/iso-implementation-training/"],
 ];
 
 const primaryButton = "inline-flex items-center justify-center rounded-lg border border-orange-700 bg-orange-700 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700";
@@ -249,9 +251,9 @@ export default function TrainingsHub() {
   const pageRef = useServiceReveals();
 
   useEffect(() => {
-    if (hash !== "#iso-training-options") return;
+    if (hash !== "#iso-training-options" && hash !== "#root-cause-analysis-training") return;
 
-    const courseOptions = document.getElementById("iso-training-options");
+    const courseOptions = document.getElementById(hash.slice(1));
     courseOptions?.focus({ preventScroll: true });
     courseOptions?.scrollIntoView({ block: "start" });
   }, [hash]);
@@ -273,6 +275,7 @@ export default function TrainingsHub() {
       />
 
       <ServiceHero
+        breadcrumbPath={pagePath}
         title={content.title}
         tagline={content.hero}
         image={{ src: "/consultancy.webp", width: 1280, height: 853, alt: "" }}
@@ -315,6 +318,12 @@ export default function TrainingsHub() {
             <Link key={path} to={path} className={secondaryButton}>{label}</Link>
           ))}
         </nav>
+        <section id="root-cause-analysis-training" tabIndex={-1} aria-labelledby="root-cause-analysis-title" className="mt-8 scroll-mt-44 rounded-2xl border border-orange-200 bg-white p-5 sm:p-6">
+          <h3 id="root-cause-analysis-title" className="mb-4 text-2xl font-bold text-gray-900">Root Cause Analysis Training</h3>
+          <p>Learn structured approaches to investigating problems, identifying underlying causes and developing effective corrective actions.</p>
+          <p>Training covers root cause analysis principles, evidence gathering, common RCA methods and recurrence prevention.</p>
+          <Link to="/ContactUs" className={primaryButton}>Request Root Cause Analysis Training</Link>
+        </section>
       </ServiceSection>
 
       <ServiceSection id="training-benefits" title={content.benefits}>

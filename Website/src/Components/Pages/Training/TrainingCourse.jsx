@@ -2,6 +2,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { FaCheck, FaClipboardCheck } from "react-icons/fa";
+import Breadcrumbs from "../../Breadcrumbs";
 import SEO from "../../SEO";
 import PageSchema from "../../PageSchema";
 import CoverageCards from "../CoverageCards";
@@ -255,9 +256,7 @@ export default function TrainingCourse({
       <header className="overflow-hidden border-b border-orange-100 bg-gradient-to-br from-orange-50 via-white to-gray-50 py-12 lg:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.2fr_0.85fr] lg:gap-14">
           <div>
-            <nav aria-label="Breadcrumb" className={`mb-5 text-sm font-semibold text-orange-800 ${entrance}`}>
-              <Link to="/services/trainings/" className="rounded-sm underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-700"><span aria-hidden="true">←</span> Trainings</Link>
-            </nav>
+            <Breadcrumbs path={content.path} className={`mb-5 ${entrance}`} />
             <h1 className={`mb-6 text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl xl:text-6xl ${entrance} motion-safe:[animation-delay:65ms]`}>
               {content.title.slice(0, accentStart)}<span className="text-orange-700">{content.title.slice(accentStart)}</span>
             </h1>
